@@ -1,4 +1,4 @@
-/* aGolden for Fluxer: the Fluxer desktop app's start file, put in Fluxer's resources\app folder by setup.cjs, which also
+/* aGolden for Fluxer: the Fluxer desktop app's start file, put in Fluxer's resources\app folder by setup.cjs or by hand, which also
  * renames Fluxer's app.asar to _app.asar so that Fluxer starts here. It adds the plugins and then starts Fluxer's own,
  * unchanged _app.asar. If anything goes wrong here, Fluxer starts without the plugins. */
 "use strict";

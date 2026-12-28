@@ -1,4 +1,4 @@
-<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
+<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
 
 # aGolden for Fluxer
 
@@ -46,6 +46,16 @@
 Fluxer 更新後會把外掛去掉。`Open Fluxer with plugins.cmd` 會把它們放回去並開啟 Fluxer：請為它建立捷徑，用它開啟 Fluxer。它在您使用者資料夾的 `aGolden\aGoldenForFluxer` 裡。
 
 Fluxer 自己的檔案保持原樣：只有 `app.asar` 在外掛裝入期間換了名字。
+
+### 手動裝入桌面應用程式，不用 .cmd 檔案（Windows）
+
+1. 結束 Fluxer：在時鐘旁的圖示上按右鍵，選擇結束。
+2. 在您的使用者資料夾中新增 `aGolden\aGoldenForFluxer` 資料夾，把解壓縮後資料夾裡的所有內容複製進去。
+3. 把 `%LOCALAPPDATA%\fluxer_desktop\current\resources` 貼到檔案總管的網址列，再把下載內容 `desktop` 資料夾裡的 `app` 資料夾複製到開啟的資料夾中。如果那裡已經有 `app` 資料夾，請停下：另一個附加元件正在使用它。
+4. 在同一個資料夾中，把檔案 `app.asar` 改名為 `_app.asar`，把資料夾 `app.asar.unpacked` 改名為 `_app.asar.unpacked`。
+5. 開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在**第一步**裡選擇您想要的內容。
+
+Fluxer 更新後，請結束 Fluxer，再做一遍第 3 步和第 4 步。要手動去掉外掛：結束 Fluxer，刪除那個 `app` 資料夾，並把 `_app.asar` 和 `_app.asar.unpacked` 改回原來的名字。
 
 ### 在瀏覽器中
 

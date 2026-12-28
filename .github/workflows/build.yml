@@ -48,7 +48,7 @@ jobs:
               for at, _, names in os.walk(d):
                   for n in names:
                       p = os.path.join(at, n).replace(os.sep, "/")
-                      files[n if n.endswith(".cmd") else p] = p      # the .cmd files stand beside the two folders
+                      files[n if n.endswith((".cmd", ".html")) and d == "desktop" else p] = p      # the .cmd files and the page on installing stand beside the two folders
           with zipfile.ZipFile(os.environ["ZIP"], "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
               for name in sorted(files):
                   i = zipfile.ZipInfo(top + name, (2026, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; i.external_attr = 0o644 << 16
@@ -58,7 +58,7 @@ jobs:
           print(len(files), "files,", os.path.getsize(os.environ["ZIP"]), "bytes")
           PY
           python3 -m zipfile -t "$ZIP" && sha256sum "$ZIP"
-          for f in "Install in Fluxer.cmd" "Open Fluxer with plugins.cmd" "Remove from Fluxer.cmd" desktop/setup.cjs extension/manifest.json; do unzip -l "$ZIP" "aGolden for Fluxer/$f" >/dev/null || { echo "::error::$f is missing in the zip"; exit 1; }; done
+          for f in "How to install.html" desktop/app/index.cjs desktop/app/package.json "Install in Fluxer.cmd" "Open Fluxer with plugins.cmd" "Remove from Fluxer.cmd" desktop/setup.cjs extension/manifest.json; do unzip -l "$ZIP" "aGolden for Fluxer/$f" >/dev/null || { echo "::error::$f is missing in the zip"; exit 1; }; done
       - name: Release page (what changed, SHA-256, VirusTotal, attestation)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -78,7 +78,7 @@ jobs:
             echo "VirusTotal upload: $code"; [ "$code" = "200" ] && VT=1
           else echo "::warning::No VIRUSTOTAL_API_KEY secret: the file was not sent to VirusTotal."; fi
           {
-            if [ -f RELEASE-NOTES.md ]; then cat RELEASE-NOTES.md; echo; fi
+            if [ -f RELEASE-NOTES.md ]; then sed -E "s#\]\(([A-Z]+\.md)\)#](${{ github.server_url }}/$R/blob/main/\1)#g" RELEASE-NOTES.md; echo; fi
             if [ -n "$PREV" ]; then
               echo "**Files changed since ${PREV#v} (from the code itself):**"
               echo '```'
@@ -89,7 +89,7 @@ jobs:
             fi
             echo "## Download"
             echo
-            echo "One file for both: download \`$ZIP\` and unzip it. The [README](${{ github.server_url }}/$R#install) shows each step."
+            echo "One file for both: download \`$ZIP\` and unzip it. \`How to install.html\` in it and the [README](${{ github.server_url }}/$R#install) show each step, also by hand."
             echo
             echo "- **Fluxer desktop app (Windows):** quit Fluxer, then double-click \`Install in Fluxer.cmd\`."
             echo "- **Chrome, Edge, Brave, Opera, Vivaldi:** load the \`extension\` folder on your browser's extensions page."

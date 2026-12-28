@@ -25,8 +25,7 @@ function check() {
 }
 function put() {
     check(); fs.mkdirSync(P.app, { recursive: true });
-    fs.writeFileSync(path.join(P.app, "index.cjs"), fs.readFileSync(path.join(HOME, "desktop", "loader.cjs")));
-    fs.writeFileSync(path.join(P.app, "package.json"), JSON.stringify({ name: "fluxer_desktop", private: true, main: "index.cjs", agolden: MARK }, null, 2) + "\n");
+    for (const n of ["index.cjs", "package.json"]) fs.writeFileSync(path.join(P.app, n), fs.readFileSync(path.join(HOME, "desktop", "app", n)));
     if (!there(P.asar)) return;                                   // it is in already
     if (there(P.files) && !there(P.link)) fs.symlinkSync(P.files, P.link, "junction");
     if (there(P.moved)) fs.rmSync(P.moved, { force: true });      // left from an older Fluxer: the new one counts
@@ -36,12 +35,13 @@ function copy() {
     if (path.resolve(HERE).toLowerCase() === path.resolve(HOME).toLowerCase()) return;
     fs.mkdirSync(HOME, { recursive: true });
     for (const n of ["extension", "desktop"]) { const to = path.join(HOME, n); fs.rmSync(to + ".new", { recursive: true, force: true }); fs.cpSync(path.join(HERE, n), to + ".new", { recursive: true }); fs.rmSync(to, { recursive: true, force: true }); fs.renameSync(to + ".new", to); }
-    for (const n of fs.readdirSync(HERE)) if (/\.cmd$|^LICENSE$/.test(n)) fs.copyFileSync(path.join(HERE, n), path.join(HOME, n));
+    for (const n of fs.readdirSync(HERE)) if (/\.(cmd|html)$|^LICENSE$/.test(n)) fs.copyFileSync(path.join(HERE, n), path.join(HOME, n));
 }
 function out() {
     if (there(P.app) && !ours()) return check();
     if (!there(P.asar) && there(P.moved)) try { fs.renameSync(P.moved, P.asar); } catch (e) { throw BUSY.test(e.code) ? OPEN : e; }
     try { if (fs.lstatSync(P.link).isSymbolicLink()) fs.rmdirSync(P.link); } catch (e) { }      // only the link, never Fluxer's folder
+    if (there(P.link) && !there(P.files)) fs.renameSync(P.link, P.files);      // put in by hand: Fluxer's folder itself got the other name
     fs.rmSync(P.app, { recursive: true, force: true });
 }
 const what = process.argv[2]; let code = 0;

@@ -1,0 +1,6 @@
+{
+  "name": "fluxer_desktop",
+  "private": true,
+  "main": "index.cjs",
+  "agolden": "agolden-for-fluxer"
+}

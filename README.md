@@ -1,6 +1,6 @@
 # aGolden for Fluxer
 
-Plugins for Fluxer for its desktop app and for your browser: a bigger GIF picker, a media viewer, translation, chat summaries, every server's emoji and stickers in one place, server tools and fun GIFs. A gold aG button beside the message box opens the menu.
+Plugins for Fluxer, in its desktop app and in your browser: a bigger GIF picker, a media viewer, translation, chat summaries, every server's emoji and stickers in one place, server tools and fun GIFs. A gold aG button beside the message box opens the menu.
 
 Free and open source. The download is built from the code in this repository by GitHub, and you can check that yourself (see [Checking it yourself](#check)).
 
@@ -44,6 +44,16 @@ Download **`aGolden-for-Fluxer-….zip`** from the [latest release](https://gith
 A Fluxer update takes the plugins out again. `Open Fluxer with plugins.cmd` puts them back and opens Fluxer: make a shortcut to it and start Fluxer with that. It is in `aGolden\aGoldenForFluxer` in your user folder.
 
 Fluxer's own files stay as they are: only its `app.asar` gets another name while the plugins are in.
+
+### In the desktop app by hand, without the .cmd files (Windows)
+
+1. Quit Fluxer: right-click its icon beside the clock and choose Quit.
+2. Make the folder `aGolden\aGoldenForFluxer` in your user folder and copy everything from the unzipped folder into it.
+3. Paste `%LOCALAPPDATA%\fluxer_desktop\current\resources` into File Explorer's address bar and copy the folder `app` from the download's `desktop` folder into the folder that opens. If an `app` folder is there already, stop: another add-on uses it.
+4. In that same folder, rename the file `app.asar` to `_app.asar` and the folder `app.asar.unpacked` to `_app.asar.unpacked`.
+5. Open or reload Fluxer and press the gold aG button beside the message box. **First steps** lets you pick what you want.
+
+After a Fluxer update, quit Fluxer and do steps 3 and 4 again. To take the plugins out by hand: quit Fluxer, delete that `app` folder and give `_app.asar` and `_app.asar.unpacked` their old names back.
 
 ### In a browser
 

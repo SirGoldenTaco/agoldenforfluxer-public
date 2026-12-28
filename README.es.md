@@ -1,4 +1,4 @@
-<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
+<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
 
 # aGolden for Fluxer
 
@@ -46,6 +46,16 @@ Descarga **`aGolden-for-Fluxer-….zip`** de la [última versión](https://githu
 Una actualización de Fluxer vuelve a quitar los plugins. `Open Fluxer with plugins.cmd` los pone otra vez y abre Fluxer: crea un acceso directo y abre Fluxer con él. Está en `aGolden\aGoldenForFluxer`, en tu carpeta de usuario.
 
 Los archivos de Fluxer se quedan como están: solo `app.asar` tiene otro nombre mientras los plugins están puestos.
+
+### En la aplicación de escritorio a mano, sin los archivos .cmd (Windows)
+
+1. Cierra Fluxer: clic derecho en su icono junto al reloj y elige Salir.
+2. Crea la carpeta `aGolden\aGoldenForFluxer` en tu carpeta de usuario y copia dentro todo lo que hay en la carpeta descomprimida.
+3. Pega `%LOCALAPPDATA%\fluxer_desktop\current\resources` en la barra de direcciones del Explorador de archivos y copia la carpeta `app`, que está en la carpeta `desktop` de la descarga, en la carpeta que se abre. Si ya hay una carpeta `app`, no sigas: la usa otro complemento.
+4. En esa misma carpeta, cambia el nombre del archivo `app.asar` a `_app.asar` y el de la carpeta `app.asar.unpacked` a `_app.asar.unpacked`.
+5. Abre o recarga Fluxer y pulsa el botón dorado aG junto al cuadro de mensaje. **Primeros pasos** te deja elegir lo que quieres.
+
+Después de una actualización de Fluxer, ciérralo y repite los pasos 3 y 4. Para quitar los plugins a mano: cierra Fluxer, borra esa carpeta `app` y devuelve a `_app.asar` y `_app.asar.unpacked` sus nombres de antes.
 
 ### En un navegador
 

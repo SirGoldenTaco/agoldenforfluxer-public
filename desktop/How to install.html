@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>aGolden for Fluxer: how to install</title>
+<style>:root{color-scheme:dark}body{margin:0;background:#000;color:#ececee;font:16px/1.55 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:24px 18px 60px}header{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}h1{margin:0;font-size:24px}h2{margin:32px 0 8px;font-size:20px;color:#e3b341}h3{margin:26px 0 6px;font-size:16.5px;border-top:1px solid #262626;padding-top:18px}p{margin:8px 0}ol{margin:8px 0;padding-inline-start:24px}li{margin:6px 0}code{background:#141414;border:1px solid #262626;border-radius:5px;padding:1px 5px;font:14px ui-monospace,Consolas,monospace;overflow-wrap:anywhere}a{color:#e3b341}select{background:#141414;color:inherit;border:1px solid #262626;border-radius:7px;padding:8px 12px;font:inherit}select:focus-visible,a:focus-visible{outline:2px solid #e3b341;outline-offset:2px}</style></head>
+<body><main><header><h1>aGolden for Fluxer</h1><select aria-label="Language"><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="tr">Türkçe</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option></select></header>
+<section lang="en">
+<h2>Install</h2>
+<p>Works in the <b>Fluxer desktop app on Windows</b>, and in <b>Chrome, Edge, Brave, Opera and Vivaldi</b> on a computer (Chromium 120 or newer). It is one download for both. Not in Firefox or the phone app, and not tried in the desktop app on a Mac or Linux.</p>
+<p>Download <b><code>aGolden-for-Fluxer-….zip</code></b> from the <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">latest release</a> and unzip it into a folder you keep.</p>
+<h3>In the Fluxer desktop app (Windows)</h3>
+<ol><li>Quit Fluxer: right-click its icon beside the clock and choose Quit.</li><li>Double-click <code>Install in Fluxer.cmd</code> in that folder. Windows may ask first, because the file came from the internet; it is plain text, so you can read it before you run it.</li><li>Open or reload Fluxer and press the gold aG button beside the message box. <b>First steps</b> lets you pick what you want.</li></ol>
+<p>A Fluxer update takes the plugins out again. <code>Open Fluxer with plugins.cmd</code> puts them back and opens Fluxer: make a shortcut to it and start Fluxer with that. It is in <code>aGolden\aGoldenForFluxer</code> in your user folder.</p>
+<p>Fluxer's own files stay as they are: only its <code>app.asar</code> gets another name while the plugins are in.</p>
+<h3>In the desktop app by hand, without the .cmd files (Windows)</h3>
+<ol><li>Quit Fluxer: right-click its icon beside the clock and choose Quit.</li><li>Make the folder <code>aGolden\aGoldenForFluxer</code> in your user folder and copy everything from the unzipped folder into it.</li><li>Paste <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> into File Explorer's address bar and copy the folder <code>app</code> from the download's <code>desktop</code> folder into the folder that opens. If an <code>app</code> folder is there already, stop: another add-on uses it.</li><li>In that same folder, rename the file <code>app.asar</code> to <code>_app.asar</code> and the folder <code>app.asar.unpacked</code> to <code>_app.asar.unpacked</code>.</li><li>Open or reload Fluxer and press the gold aG button beside the message box. <b>First steps</b> lets you pick what you want.</li></ol>
+<p>After a Fluxer update, quit Fluxer and do steps 3 and 4 again. To take the plugins out by hand: quit Fluxer, delete that <code>app</code> folder and give <code>_app.asar</code> and <code>_app.asar.unpacked</code> their old names back.</p>
+<h3>In a browser</h3>
+<ol><li>Open <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) and switch on <b>Developer mode</b>.</li><li>Press <b>Load unpacked</b> and choose the folder that has <code>manifest.json</code> in it.</li><li>Open or reload Fluxer and press the gold aG button beside the message box. <b>First steps</b> lets you pick what you want.</li></ol>
+<p>It works on fluxer.com. For your own Fluxer server: right-click the extension's icon → Options → <b>Add your own server</b>; your browser asks first.</p>
+<p>To update: do the same with the new version (in a browser: unzip it over the same folder and press ⟳ on the extensions page). Your settings stay.</p>
+<h2>Removing it</h2>
+<p><b>Settings → Danger zone → Forget everything</b> empties what it keeps. Then, in the desktop app: quit Fluxer, double-click <code>Remove from Fluxer.cmd</code> and delete the <code>aGolden\aGoldenForFluxer</code> folder. In a browser: press <b>Remove</b> on the extensions page and delete the folder.
+</p>
+</section>
+<section lang="fr" hidden>
+<h2>Installer</h2>
+<p>Fonctionne dans <b>l'application de bureau Fluxer sous Windows</b> et dans <b>Chrome, Edge, Brave, Opera et Vivaldi</b> sur ordinateur (Chromium 120 ou plus récent). Un seul téléchargement pour les deux. Pas dans Firefox ni dans l'application mobile, et pas essayé dans l'application de bureau sur Mac ou Linux.</p>
+<p>Téléchargez <b><code>aGolden-for-Fluxer-….zip</code></b> depuis la <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">dernière version</a> et décompressez-le dans un dossier que vous gardez.</p>
+<h3>Dans l'application de bureau Fluxer (Windows)</h3>
+<ol><li>Quittez Fluxer : clic droit sur son icône près de l'horloge, puis Quitter.</li><li>Double-cliquez sur <code>Install in Fluxer.cmd</code> dans ce dossier. Windows peut d'abord poser une question, car le fichier vient d'Internet ; c'est du texte simple, vous pouvez donc le lire avant de le lancer.</li><li>Ouvrez ou rechargez Fluxer et appuyez sur le bouton doré aG à côté de la zone de message. <b>Premiers pas</b> vous laisse choisir ce que vous voulez.</li></ol>
+<p>Une mise à jour de Fluxer retire à nouveau les plugins. <code>Open Fluxer with plugins.cmd</code> les remet et ouvre Fluxer : créez un raccourci vers ce fichier et ouvrez Fluxer avec. Il est dans <code>aGolden\aGoldenForFluxer</code>, dans votre dossier utilisateur.</p>
+<p>Les fichiers de Fluxer restent tels quels : seul <code>app.asar</code> porte un autre nom tant que les plugins sont en place.</p>
+<h3>Dans l'application de bureau à la main, sans les fichiers .cmd (Windows)</h3>
+<ol><li>Quittez Fluxer : clic droit sur son icône près de l'horloge, puis Quitter.</li><li>Créez le dossier <code>aGolden\aGoldenForFluxer</code> dans votre dossier utilisateur et copiez-y tout le contenu du dossier décompressé.</li><li>Collez <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> dans la barre d'adresse de l'Explorateur de fichiers et copiez le dossier <code>app</code>, qui est dans le dossier <code>desktop</code> du téléchargement, dans le dossier qui s'ouvre. S'il y a déjà un dossier <code>app</code>, arrêtez-vous : un autre module l'utilise.</li><li>Dans ce même dossier, renommez le fichier <code>app.asar</code> en <code>_app.asar</code> et le dossier <code>app.asar.unpacked</code> en <code>_app.asar.unpacked</code>.</li><li>Ouvrez ou rechargez Fluxer et appuyez sur le bouton doré aG à côté de la zone de message. <b>Premiers pas</b> vous laisse choisir ce que vous voulez.</li></ol>
+<p>Après une mise à jour de Fluxer, quittez Fluxer et refaites les étapes 3 et 4. Pour retirer les plugins à la main : quittez Fluxer, supprimez ce dossier <code>app</code> et redonnez à <code>_app.asar</code> et <code>_app.asar.unpacked</code> leurs anciens noms.</p>
+<h3>Dans un navigateur</h3>
+<ol><li>Ouvrez <code>chrome://extensions</code> (Edge : <code>edge://extensions</code>) et activez le <b>mode développeur</b>.</li><li>Appuyez sur <b>Charger l'extension non empaquetée</b> et choisissez le dossier qui contient <code>manifest.json</code>.</li><li>Ouvrez ou rechargez Fluxer et appuyez sur le bouton doré aG à côté de la zone de message. <b>Premiers pas</b> vous laisse choisir ce que vous voulez.</li></ol>
+<p>Fonctionne sur fluxer.com. Pour votre propre serveur Fluxer : clic droit sur l'icône de l'extension → Options → <b>Ajouter votre propre serveur</b> ; votre navigateur demande d'abord.</p>
+<p>Pour mettre à jour : faites la même chose avec la nouvelle version (dans un navigateur : décompressez-la dans le même dossier et appuyez sur ⟳ sur la page des extensions). Vos réglages restent.</p>
+<h2>Le supprimer</h2>
+<p><b>Réglages → Zone de danger → Tout oublier</b> vide ce qui est gardé. Ensuite, dans l'application de bureau : quittez Fluxer, double-cliquez sur <code>Remove from Fluxer.cmd</code> et supprimez le dossier <code>aGolden\aGoldenForFluxer</code>. Dans un navigateur : appuyez sur <b>Supprimer</b> sur la page des extensions et supprimez le dossier.
+</p>
+</section>
+<section lang="es" hidden>
+<h2>Instalar</h2>
+<p>Funciona en la <b>aplicación de escritorio de Fluxer en Windows</b> y en <b>Chrome, Edge, Brave, Opera y Vivaldi</b> en un ordenador (Chromium 120 o posterior). Es una sola descarga para ambos. No en Firefox ni en la aplicación de móvil, y sin probar en la de escritorio en Mac o Linux.</p>
+<p>Descarga <b><code>aGolden-for-Fluxer-….zip</code></b> de la <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">última versión</a> y descomprímelo en una carpeta que vayas a conservar.</p>
+<h3>En la aplicación de escritorio de Fluxer (Windows)</h3>
+<ol><li>Cierra Fluxer: clic derecho en su icono junto al reloj y elige Salir.</li><li>Haz doble clic en <code>Install in Fluxer.cmd</code> en esa carpeta. Puede que Windows pregunte antes, porque el archivo viene de internet; es texto simple, así que puedes leerlo antes de ejecutarlo.</li><li>Abre o recarga Fluxer y pulsa el botón dorado aG junto al cuadro de mensaje. <b>Primeros pasos</b> te deja elegir lo que quieres.</li></ol>
+<p>Una actualización de Fluxer vuelve a quitar los plugins. <code>Open Fluxer with plugins.cmd</code> los pone otra vez y abre Fluxer: crea un acceso directo y abre Fluxer con él. Está en <code>aGolden\aGoldenForFluxer</code>, en tu carpeta de usuario.</p>
+<p>Los archivos de Fluxer se quedan como están: solo <code>app.asar</code> tiene otro nombre mientras los plugins están puestos.</p>
+<h3>En la aplicación de escritorio a mano, sin los archivos .cmd (Windows)</h3>
+<ol><li>Cierra Fluxer: clic derecho en su icono junto al reloj y elige Salir.</li><li>Crea la carpeta <code>aGolden\aGoldenForFluxer</code> en tu carpeta de usuario y copia dentro todo lo que hay en la carpeta descomprimida.</li><li>Pega <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> en la barra de direcciones del Explorador de archivos y copia la carpeta <code>app</code>, que está en la carpeta <code>desktop</code> de la descarga, en la carpeta que se abre. Si ya hay una carpeta <code>app</code>, no sigas: la usa otro complemento.</li><li>En esa misma carpeta, cambia el nombre del archivo <code>app.asar</code> a <code>_app.asar</code> y el de la carpeta <code>app.asar.unpacked</code> a <code>_app.asar.unpacked</code>.</li><li>Abre o recarga Fluxer y pulsa el botón dorado aG junto al cuadro de mensaje. <b>Primeros pasos</b> te deja elegir lo que quieres.</li></ol>
+<p>Después de una actualización de Fluxer, ciérralo y repite los pasos 3 y 4. Para quitar los plugins a mano: cierra Fluxer, borra esa carpeta <code>app</code> y devuelve a <code>_app.asar</code> y <code>_app.asar.unpacked</code> sus nombres de antes.</p>
+<h3>En un navegador</h3>
+<ol><li>Abre <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) y activa el <b>Modo de desarrollador</b>.</li><li>Pulsa <b>Cargar descomprimida</b> y elige la carpeta que contiene <code>manifest.json</code>.</li><li>Abre o recarga Fluxer y pulsa el botón dorado aG junto al cuadro de mensaje. <b>Primeros pasos</b> te deja elegir lo que quieres.</li></ol>
+<p>Funciona en fluxer.com. Para tu propio servidor de Fluxer: clic derecho en el icono de la extensión → Opciones → <b>Añadir tu propio servidor</b>; tu navegador pregunta antes.</p>
+<p>Para actualizar: haz lo mismo con la nueva versión (en un navegador: descomprímela en la misma carpeta y pulsa ⟳ en la página de extensiones). Tus ajustes se quedan.</p>
+<h2>Eliminarlo</h2>
+<p><b>Ajustes → Zona de peligro → Olvidar todo</b> vacía lo que guarda. Después, en la aplicación de escritorio: cierra Fluxer, haz doble clic en <code>Remove from Fluxer.cmd</code> y borra la carpeta <code>aGolden\aGoldenForFluxer</code>. En un navegador: pulsa <b>Quitar</b> en la página de extensiones y borra la carpeta.
+</p>
+</section>
+<section lang="de" hidden>
+<h2>Installieren</h2>
+<p>Läuft in der <b>Fluxer-Desktop-App unter Windows</b> und in <b>Chrome, Edge, Brave, Opera und Vivaldi</b> am Computer (Chromium 120 oder neuer). Ein Download für beides. Nicht in Firefox oder der Handy-App, und in der Desktop-App auf Mac oder Linux nicht ausprobiert.</p>
+<p>Lade <b><code>aGolden-for-Fluxer-….zip</code></b> von der <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">neuesten Version</a> herunter und entpacke es in einen Ordner, den du behältst.</p>
+<h3>In der Fluxer-Desktop-App (Windows)</h3>
+<ol><li>Beende Fluxer: Rechtsklick auf sein Symbol neben der Uhr und Beenden wählen.</li><li>Doppelklicke <code>Install in Fluxer.cmd</code> in dem Ordner. Windows fragt vielleicht erst nach, weil die Datei aus dem Internet kommt; sie ist reiner Text, du kannst sie also vorher lesen.</li><li>Öffne Fluxer oder lade es neu und drücke den goldenen aG-Knopf neben dem Nachrichtenfeld. Unter <b>Erste Schritte</b> wählst du, was du möchtest.</li></ol>
+<p>Ein Fluxer-Update nimmt die Plugins wieder heraus. <code>Open Fluxer with plugins.cmd</code> setzt sie wieder ein und öffnet Fluxer: Lege eine Verknüpfung dazu an und starte Fluxer damit. Die Datei liegt in <code>aGolden\aGoldenForFluxer</code> in deinem Benutzerordner.</p>
+<p>Fluxers eigene Dateien bleiben, wie sie sind: Nur <code>app.asar</code> heißt anders, solange die Plugins drin sind.</p>
+<h3>In der Desktop-App von Hand, ohne die .cmd-Dateien (Windows)</h3>
+<ol><li>Beende Fluxer: Rechtsklick auf sein Symbol neben der Uhr und Beenden wählen.</li><li>Lege in deinem Benutzerordner den Ordner <code>aGolden\aGoldenForFluxer</code> an und kopiere alles aus dem entpackten Ordner hinein.</li><li>Füge <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> in die Adressleiste des Explorers ein und kopiere den Ordner <code>app</code> aus dem Ordner <code>desktop</code> des Downloads in den Ordner, der sich öffnet. Ist dort schon ein Ordner <code>app</code>, hör auf: Eine andere Erweiterung benutzt ihn.</li><li>Benenne im selben Ordner die Datei <code>app.asar</code> in <code>_app.asar</code> um und den Ordner <code>app.asar.unpacked</code> in <code>_app.asar.unpacked</code>.</li><li>Öffne Fluxer oder lade es neu und drücke den goldenen aG-Knopf neben dem Nachrichtenfeld. Unter <b>Erste Schritte</b> wählst du, was du möchtest.</li></ol>
+<p>Nach einem Fluxer-Update: Fluxer beenden und die Schritte 3 und 4 wiederholen. So nimmst du die Plugins von Hand heraus: Fluxer beenden, diesen Ordner <code>app</code> löschen und <code>_app.asar</code> und <code>_app.asar.unpacked</code> ihre alten Namen zurückgeben.</p>
+<h3>In einem Browser</h3>
+<ol><li>Öffne <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) und schalte den <b>Entwicklermodus</b> ein.</li><li>Drücke <b>Entpackte Erweiterung laden</b> und wähle den Ordner, in dem <code>manifest.json</code> liegt.</li><li>Öffne Fluxer oder lade es neu und drücke den goldenen aG-Knopf neben dem Nachrichtenfeld. Unter <b>Erste Schritte</b> wählst du, was du möchtest.</li></ol>
+<p>Es läuft auf fluxer.com. Für deinen eigenen Fluxer-Server: Rechtsklick auf das Symbol der Erweiterung → Optionen → <b>Eigenen Server hinzufügen</b>; dein Browser fragt vorher.</p>
+<p>Zum Aktualisieren: Mach dasselbe mit der neuen Version (im Browser: in denselben Ordner entpacken und ⟳ auf der Erweiterungsseite drücken). Deine Einstellungen bleiben.</p>
+<h2>Entfernen</h2>
+<p><b>Einstellungen → Gefahrenbereich → Alles vergessen</b> leert, was es speichert. Danach in der Desktop-App: Fluxer beenden, <code>Remove from Fluxer.cmd</code> doppelklicken und den Ordner <code>aGolden\aGoldenForFluxer</code> löschen. In einem Browser: <b>Entfernen</b> auf der Erweiterungsseite drücken und den Ordner löschen.
+</p>
+</section>
+<section lang="pt-BR" hidden>
+<h2>Instalar</h2>
+<p>Funciona no <b>aplicativo do Fluxer para Windows</b> e no <b>Chrome, Edge, Brave, Opera e Vivaldi</b> em um computador (Chromium 120 ou mais novo). É um só download para os dois. Não no Firefox nem no aplicativo de celular, e não testado no aplicativo para Mac ou Linux.</p>
+<p>Baixe <b><code>aGolden-for-Fluxer-….zip</code></b> da <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">versão mais recente</a> e descompacte em uma pasta que você vai manter.</p>
+<h3>No aplicativo do Fluxer (Windows)</h3>
+<ol><li>Feche o Fluxer: clique com o botão direito no ícone ao lado do relógio e escolha Sair.</li><li>Clique duas vezes em <code>Install in Fluxer.cmd</code> nessa pasta. O Windows pode perguntar antes, porque o arquivo veio da internet; é texto simples, então você pode lê-lo antes de executar.</li><li>Abra ou recarregue o Fluxer e pressione o botão dourado aG ao lado da caixa de mensagem. <b>Primeiros passos</b> deixa você escolher o que quer.</li></ol>
+<p>Uma atualização do Fluxer tira os plugins de novo. <code>Open Fluxer with plugins.cmd</code> os coloca de volta e abre o Fluxer: crie um atalho para ele e abra o Fluxer assim. Fica em <code>aGolden\aGoldenForFluxer</code>, na sua pasta de usuário.</p>
+<p>Os arquivos do próprio Fluxer ficam como estão: só <code>app.asar</code> tem outro nome enquanto os plugins estão dentro.</p>
+<h3>No aplicativo de computador à mão, sem os arquivos .cmd (Windows)</h3>
+<ol><li>Feche o Fluxer: clique com o botão direito no ícone ao lado do relógio e escolha Sair.</li><li>Crie a pasta <code>aGolden\aGoldenForFluxer</code> na sua pasta de usuário e copie para ela tudo o que está na pasta descompactada.</li><li>Cole <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> na barra de endereço do Explorador de Arquivos e copie a pasta <code>app</code>, que está na pasta <code>desktop</code> do download, para a pasta que se abre. Se já houver uma pasta <code>app</code>, pare: outro complemento a usa.</li><li>Nessa mesma pasta, renomeie o arquivo <code>app.asar</code> para <code>_app.asar</code> e a pasta <code>app.asar.unpacked</code> para <code>_app.asar.unpacked</code>.</li><li>Abra ou recarregue o Fluxer e pressione o botão dourado aG ao lado da caixa de mensagem. <b>Primeiros passos</b> deixa você escolher o que quer.</li></ol>
+<p>Depois de uma atualização do Fluxer, feche-o e repita os passos 3 e 4. Para tirar os plugins à mão: feche o Fluxer, apague essa pasta <code>app</code> e devolva a <code>_app.asar</code> e <code>_app.asar.unpacked</code> os nomes antigos.</p>
+<h3>Em um navegador</h3>
+<ol><li>Abra <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) e ligue o <b>Modo do desenvolvedor</b>.</li><li>Pressione <b>Carregar sem compactação</b> e escolha a pasta que tem o <code>manifest.json</code>.</li><li>Abra ou recarregue o Fluxer e pressione o botão dourado aG ao lado da caixa de mensagem. <b>Primeiros passos</b> deixa você escolher o que quer.</li></ol>
+<p>Funciona em fluxer.com. Para o seu próprio servidor Fluxer: clique com o botão direito no ícone da extensão → Opções → <b>Adicionar seu próprio servidor</b>; o navegador pergunta antes.</p>
+<p>Para atualizar: faça o mesmo com a nova versão (em um navegador: descompacte-a na mesma pasta e pressione ⟳ na página de extensões). Suas configurações ficam.</p>
+<h2>Removendo</h2>
+<p><b>Configurações → Zona de perigo → Esquecer tudo</b> esvazia o que ele guarda. Depois, no aplicativo de computador: feche o Fluxer, clique duas vezes em <code>Remove from Fluxer.cmd</code> e apague a pasta <code>aGolden\aGoldenForFluxer</code>. Em um navegador: pressione <b>Remover</b> na página de extensões e apague a pasta.
+</p>
+</section>
+<section lang="it" hidden>
+<h2>Installare</h2>
+<p>Funziona nell'<b>app desktop di Fluxer su Windows</b> e in <b>Chrome, Edge, Brave, Opera e Vivaldi</b> su un computer (Chromium 120 o più recente). Un solo download per entrambi. Non in Firefox né nell'app per telefono, e non provato nell'app desktop su Mac o Linux.</p>
+<p>Scarica <b><code>aGolden-for-Fluxer-….zip</code></b> dall'<a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">ultima versione</a> ed estrailo in una cartella che terrai.</p>
+<h3>Nell'app desktop di Fluxer (Windows)</h3>
+<ol><li>Chiudi Fluxer: clic destro sulla sua icona vicino all'orologio e scegli Esci.</li><li>Fai doppio clic su <code>Install in Fluxer.cmd</code> in quella cartella. Windows potrebbe chiedere prima, perché il file viene da internet; è testo semplice, quindi puoi leggerlo prima di avviarlo.</li><li>Apri o ricarica Fluxer e premi il pulsante dorato aG accanto alla casella del messaggio. <b>Primi passi</b> ti fa scegliere quello che vuoi.</li></ol>
+<p>Un aggiornamento di Fluxer toglie di nuovo i plugin. <code>Open Fluxer with plugins.cmd</code> li rimette e apre Fluxer: crea un collegamento e apri Fluxer con quello. Si trova in <code>aGolden\aGoldenForFluxer</code>, nella tua cartella utente.</p>
+<p>I file di Fluxer restano come sono: solo <code>app.asar</code> ha un altro nome finché i plugin sono dentro.</p>
+<h3>Nell'app desktop a mano, senza i file .cmd (Windows)</h3>
+<ol><li>Chiudi Fluxer: clic destro sulla sua icona vicino all'orologio e scegli Esci.</li><li>Crea la cartella <code>aGolden\aGoldenForFluxer</code> nella tua cartella utente e copiaci dentro tutto ciò che c'è nella cartella estratta.</li><li>Incolla <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> nella barra degli indirizzi di Esplora file e copia la cartella <code>app</code>, che è nella cartella <code>desktop</code> del download, nella cartella che si apre. Se c'è già una cartella <code>app</code>, fermati: la usa un altro componente aggiuntivo.</li><li>In quella stessa cartella, rinomina il file <code>app.asar</code> in <code>_app.asar</code> e la cartella <code>app.asar.unpacked</code> in <code>_app.asar.unpacked</code>.</li><li>Apri o ricarica Fluxer e premi il pulsante dorato aG accanto alla casella del messaggio. <b>Primi passi</b> ti fa scegliere quello che vuoi.</li></ol>
+<p>Dopo un aggiornamento di Fluxer, chiudi Fluxer e ripeti i passaggi 3 e 4. Per togliere i plugin a mano: chiudi Fluxer, elimina quella cartella <code>app</code> e ridai a <code>_app.asar</code> e <code>_app.asar.unpacked</code> i loro vecchi nomi.</p>
+<h3>In un browser</h3>
+<ol><li>Apri <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) e attiva la <b>Modalità sviluppatore</b>.</li><li>Premi <b>Carica estensione non pacchettizzata</b> e scegli la cartella che contiene <code>manifest.json</code>.</li><li>Apri o ricarica Fluxer e premi il pulsante dorato aG accanto alla casella del messaggio. <b>Primi passi</b> ti fa scegliere quello che vuoi.</li></ol>
+<p>Funziona su fluxer.com. Per il tuo server Fluxer: clic destro sull'icona dell'estensione → Opzioni → <b>Aggiungi il tuo server</b>; il browser chiede prima.</p>
+<p>Per aggiornare: fai lo stesso con la nuova versione (in un browser: estraila nella stessa cartella e premi ⟳ nella pagina delle estensioni). Le tue impostazioni restano.</p>
+<h2>Rimuoverlo</h2>
+<p><b>Impostazioni → Zona pericolosa → Dimentica tutto</b> svuota ciò che conserva. Poi, nell'app desktop: chiudi Fluxer, fai doppio clic su <code>Remove from Fluxer.cmd</code> ed elimina la cartella <code>aGolden\aGoldenForFluxer</code>. In un browser: premi <b>Rimuovi</b> nella pagina delle estensioni ed elimina la cartella.
+</p>
+</section>
+<section lang="nl" hidden>
+<h2>Installeren</h2>
+<p>Werkt in de <b>Fluxer-desktopapp op Windows</b> en in <b>Chrome, Edge, Brave, Opera en Vivaldi</b> op een computer (Chromium 120 of nieuwer). Eén download voor allebei. Niet in Firefox of de telefoonapp, en niet geprobeerd in de desktopapp op een Mac of Linux.</p>
+<p>Download <b><code>aGolden-for-Fluxer-….zip</code></b> van de <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">nieuwste versie</a> en pak het uit in een map die je bewaart.</p>
+<h3>In de Fluxer-desktopapp (Windows)</h3>
+<ol><li>Sluit Fluxer af: klik met rechts op het pictogram naast de klok en kies Afsluiten.</li><li>Dubbelklik op <code>Install in Fluxer.cmd</code> in die map. Windows vraagt misschien eerst iets, omdat het bestand van internet komt; het is gewone tekst, dus je kunt het eerst lezen.</li><li>Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij <b>Eerste stappen</b> kies je wat je wilt.</li></ol>
+<p>Een Fluxer-update haalt de plug-ins er weer uit. <code>Open Fluxer with plugins.cmd</code> zet ze terug en opent Fluxer: maak er een snelkoppeling naar en open Fluxer daarmee. Het staat in <code>aGolden\aGoldenForFluxer</code> in je gebruikersmap.</p>
+<p>De eigen bestanden van Fluxer blijven zoals ze zijn: alleen <code>app.asar</code> heet anders zolang de plug-ins erin zitten.</p>
+<h3>In de desktopapp met de hand, zonder de .cmd-bestanden (Windows)</h3>
+<ol><li>Sluit Fluxer af: klik met rechts op het pictogram naast de klok en kies Afsluiten.</li><li>Maak de map <code>aGolden\aGoldenForFluxer</code> in je gebruikersmap en kopieer alles uit de uitgepakte map erin.</li><li>Plak <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> in de adresbalk van Verkenner en kopieer de map <code>app</code> uit de map <code>desktop</code> van de download naar de map die opengaat. Staat er al een map <code>app</code>, stop dan: een andere add-on gebruikt die.</li><li>Hernoem in diezelfde map het bestand <code>app.asar</code> naar <code>_app.asar</code> en de map <code>app.asar.unpacked</code> naar <code>_app.asar.unpacked</code>.</li><li>Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij <b>Eerste stappen</b> kies je wat je wilt.</li></ol>
+<p>Na een Fluxer-update: sluit Fluxer af en doe stap 3 en 4 opnieuw. De plug-ins er met de hand uithalen: sluit Fluxer af, verwijder die map <code>app</code> en geef <code>_app.asar</code> en <code>_app.asar.unpacked</code> hun oude naam terug.</p>
+<h3>In een browser</h3>
+<ol><li>Open <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) en zet de <b>Ontwikkelaarsmodus</b> aan.</li><li>Druk op <b>Uitgepakte extensie laden</b> en kies de map met <code>manifest.json</code> erin.</li><li>Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij <b>Eerste stappen</b> kies je wat je wilt.</li></ol>
+<p>Het werkt op fluxer.com. Voor je eigen Fluxer-server: klik met rechts op het pictogram van de extensie → Opties → <b>Je eigen server toevoegen</b>; je browser vraagt het eerst.</p>
+<p>Bijwerken: doe hetzelfde met de nieuwe versie (in een browser: pak die uit in dezelfde map en druk op ⟳ op de extensiepagina). Je instellingen blijven.</p>
+<h2>Het verwijderen</h2>
+<p><b>Instellingen → Gevarenzone → Alles vergeten</b> maakt leeg wat het bewaart. Daarna, in de desktopapp: sluit Fluxer af, dubbelklik op <code>Remove from Fluxer.cmd</code> en verwijder de map <code>aGolden\aGoldenForFluxer</code>. In een browser: druk op <b>Verwijderen</b> op de extensiepagina en verwijder de map.
+</p>
+</section>
+<section lang="pl" hidden>
+<h2>Instalacja</h2>
+<p>Działa w <b>aplikacji Fluxer na Windows</b> oraz w <b>Chrome, Edge, Brave, Operze i Vivaldi</b> na komputerze (Chromium 120 lub nowszy). Jeden plik do pobrania dla obu. Nie działa w Firefoksie ani w aplikacji na telefon, a w aplikacji na Maca i Linuksa nie było sprawdzane.</p>
+<p>Pobierz <b><code>aGolden-for-Fluxer-….zip</code></b> z <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">najnowszego wydania</a> i rozpakuj do folderu, który zachowasz.</p>
+<h3>W aplikacji Fluxer (Windows)</h3>
+<ol><li>Zamknij Fluxera: kliknij prawym przyciskiem jego ikonę obok zegara i wybierz Zakończ.</li><li>Kliknij dwukrotnie <code>Install in Fluxer.cmd</code> w tym folderze. Windows może najpierw zapytać, bo plik pochodzi z internetu; to zwykły tekst, więc możesz go przeczytać przed uruchomieniem.</li><li>Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. <b>Pierwsze kroki</b> pozwala wybrać, co chcesz.</li></ol>
+<p>Aktualizacja Fluxera wyjmuje wtyczki. <code>Open Fluxer with plugins.cmd</code> wkłada je z powrotem i otwiera Fluxera: utwórz do niego skrót i otwieraj nim Fluxera. Plik jest w <code>aGolden\aGoldenForFluxer</code> w Twoim folderze użytkownika.</p>
+<p>Pliki samego Fluxera zostają bez zmian: tylko <code>app.asar</code> ma inną nazwę, dopóki wtyczki są włożone.</p>
+<h3>W aplikacji na komputer ręcznie, bez plików .cmd (Windows)</h3>
+<ol><li>Zamknij Fluxera: kliknij prawym przyciskiem jego ikonę obok zegara i wybierz Zakończ.</li><li>Utwórz folder <code>aGolden\aGoldenForFluxer</code> w swoim folderze użytkownika i skopiuj do niego wszystko z rozpakowanego folderu.</li><li>Wklej <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> w pasku adresu Eksploratora plików i skopiuj folder <code>app</code> z folderu <code>desktop</code> pobranego pliku do folderu, który się otworzy. Jeśli jest tam już folder <code>app</code>, przerwij: używa go inny dodatek.</li><li>W tym samym folderze zmień nazwę pliku <code>app.asar</code> na <code>_app.asar</code>, a folderu <code>app.asar.unpacked</code> na <code>_app.asar.unpacked</code>.</li><li>Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. <b>Pierwsze kroki</b> pozwala wybrać, co chcesz.</li></ol>
+<p>Po aktualizacji Fluxera zamknij go i powtórz kroki 3 i 4. Aby wyjąć wtyczki ręcznie: zamknij Fluxera, usuń ten folder <code>app</code> i przywróć <code>_app.asar</code> i <code>_app.asar.unpacked</code> ich dawne nazwy.</p>
+<h3>W przeglądarce</h3>
+<ol><li>Otwórz <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) i włącz <b>Tryb dewelopera</b>.</li><li>Naciśnij <b>Załaduj rozpakowane</b> i wybierz folder, w którym jest <code>manifest.json</code>.</li><li>Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. <b>Pierwsze kroki</b> pozwala wybrać, co chcesz.</li></ol>
+<p>Działa na fluxer.com. Dla własnego serwera Fluxera: kliknij prawym ikonę rozszerzenia → Opcje → <b>Dodaj własny serwer</b>; przeglądarka najpierw zapyta.</p>
+<p>Aktualizacja: zrób to samo z nową wersją (w przeglądarce: rozpakuj ją do tego samego folderu i naciśnij ⟳ na stronie rozszerzeń). Twoje ustawienia zostają.</p>
+<h2>Usuwanie</h2>
+<p><b>Ustawienia → Strefa zagrożenia → Zapomnij wszystko</b> czyści to, co przechowuje. Potem w aplikacji na komputer: zamknij Fluxera, kliknij dwukrotnie <code>Remove from Fluxer.cmd</code> i usuń folder <code>aGolden\aGoldenForFluxer</code>. W przeglądarce: naciśnij <b>Usuń</b> na stronie rozszerzeń i usuń folder.
+</p>
+</section>
+<section lang="ru" hidden>
+<h2>Установка</h2>
+<p>Работает в <b>приложении Fluxer для Windows</b> и в <b>Chrome, Edge, Brave, Opera и Vivaldi</b> на компьютере (Chromium 120 или новее). Одна загрузка для обоих. Не работает в Firefox и в приложении для телефона; в приложении для Mac и Linux не проверялось.</p>
+<p>Скачайте <b><code>aGolden-for-Fluxer-….zip</code></b> из <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">последнего выпуска</a> и распакуйте в папку, которую сохраните.</p>
+<h3>В приложении Fluxer (Windows)</h3>
+<ol><li>Закройте Fluxer: щёлкните правой кнопкой по его значку возле часов и выберите выход.</li><li>Дважды щёлкните <code>Install in Fluxer.cmd</code> в этой папке. Windows может сначала спросить, потому что файл из интернета; это обычный текст, его можно прочитать до запуска.</li><li>Откройте или обновите Fluxer и нажмите золотую кнопку aG рядом с полем сообщения. <b>Первые шаги</b> позволит выбрать нужное.</li></ol>
+<p>Обновление Fluxer снова убирает плагины. <code>Open Fluxer with plugins.cmd</code> возвращает их и открывает Fluxer: сделайте на него ярлык и открывайте Fluxer так. Файл лежит в <code>aGolden\aGoldenForFluxer</code> в вашей папке пользователя.</p>
+<p>Файлы самого Fluxer остаются как есть: только <code>app.asar</code> называется иначе, пока плагины внутри.</p>
+<h3>В приложение на компьютере вручную, без файлов .cmd (Windows)</h3>
+<ol><li>Закройте Fluxer: щёлкните правой кнопкой по его значку возле часов и выберите выход.</li><li>Создайте папку <code>aGolden\aGoldenForFluxer</code> в своей папке пользователя и скопируйте в неё всё из распакованной папки.</li><li>Вставьте <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> в адресную строку Проводника и скопируйте папку <code>app</code> из папки <code>desktop</code> загрузки в открывшуюся папку. Если папка <code>app</code> там уже есть, остановитесь: её использует другое дополнение.</li><li>В той же папке переименуйте файл <code>app.asar</code> в <code>_app.asar</code>, а папку <code>app.asar.unpacked</code> в <code>_app.asar.unpacked</code>.</li><li>Откройте или обновите Fluxer и нажмите золотую кнопку aG рядом с полем сообщения. <b>Первые шаги</b> позволит выбрать нужное.</li></ol>
+<p>После обновления Fluxer закройте его и повторите шаги 3 и 4. Чтобы убрать плагины вручную: закройте Fluxer, удалите эту папку <code>app</code> и верните <code>_app.asar</code> и <code>_app.asar.unpacked</code> прежние имена.</p>
+<h3>В браузере</h3>
+<ol><li>Откройте <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) и включите <b>Режим разработчика</b>.</li><li>Нажмите <b>Загрузить распакованное расширение</b> и выберите папку, где лежит <code>manifest.json</code>.</li><li>Откройте или обновите Fluxer и нажмите золотую кнопку aG рядом с полем сообщения. <b>Первые шаги</b> позволит выбрать нужное.</li></ol>
+<p>Работает на fluxer.com. Для своего сервера Fluxer: правый щелчок по значку расширения → Параметры → <b>Добавить свой сервер</b>; браузер сначала спросит.</p>
+<p>Чтобы обновить: сделайте то же самое с новой версией (в браузере: распакуйте её в ту же папку и нажмите ⟳ на странице расширений). Настройки останутся.</p>
+<h2>Удаление</h2>
+<p><b>Настройки → Опасная зона → Забыть всё</b> очищает всё сохранённое. Затем в приложении на компьютере: закройте Fluxer, дважды щёлкните <code>Remove from Fluxer.cmd</code> и удалите папку <code>aGolden\aGoldenForFluxer</code>. В браузере: нажмите <b>Удалить</b> на странице расширений и удалите папку.
+</p>
+</section>
+<section lang="uk" hidden>
+<h2>Встановлення</h2>
+<p>Працює в <b>застосунку Fluxer для Windows</b> і в <b>Chrome, Edge, Brave, Opera та Vivaldi</b> на комп'ютері (Chromium 120 або новіший). Одне завантаження для обох. Не працює у Firefox і в застосунку для телефона; у застосунку для Mac і Linux не перевірялося.</p>
+<p>Завантажте <b><code>aGolden-for-Fluxer-….zip</code></b> з <a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">останнього випуску</a> і розпакуйте в папку, яку збережете.</p>
+<h3>У застосунку Fluxer (Windows)</h3>
+<ol><li>Закрийте Fluxer: клацніть правою кнопкою його значок біля годинника й виберіть вихід.</li><li>Двічі клацніть <code>Install in Fluxer.cmd</code> у цій папці. Windows може спершу запитати, бо файл з інтернету; це звичайний текст, його можна прочитати перед запуском.</li><li>Відкрийте або оновіть Fluxer і натисніть золоту кнопку aG біля поля повідомлення. <b>Перші кроки</b> дає вибрати потрібне.</li></ol>
+<p>Оновлення Fluxer знову прибирає плагіни. <code>Open Fluxer with plugins.cmd</code> повертає їх і відкриває Fluxer: зробіть на нього ярлик і відкривайте Fluxer так. Файл лежить у <code>aGolden\aGoldenForFluxer</code> у вашій папці користувача.</p>
+<p>Файли самого Fluxer лишаються як є: лише <code>app.asar</code> має іншу назву, доки плагіни всередині.</p>
+<h3>У застосунок на комп'ютері вручну, без файлів .cmd (Windows)</h3>
+<ol><li>Закрийте Fluxer: клацніть правою кнопкою його значок біля годинника й виберіть вихід.</li><li>Створіть папку <code>aGolden\aGoldenForFluxer</code> у своїй папці користувача й скопіюйте в неї все з розпакованої папки.</li><li>Вставте <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> в адресний рядок Провідника й скопіюйте папку <code>app</code> з папки <code>desktop</code> завантаження в папку, що відкриється. Якщо папка <code>app</code> там уже є, зупиніться: її використовує інше доповнення.</li><li>У тій самій папці перейменуйте файл <code>app.asar</code> на <code>_app.asar</code>, а папку <code>app.asar.unpacked</code> на <code>_app.asar.unpacked</code>.</li><li>Відкрийте або оновіть Fluxer і натисніть золоту кнопку aG біля поля повідомлення. <b>Перші кроки</b> дає вибрати потрібне.</li></ol>
+<p>Після оновлення Fluxer закрийте його й повторіть кроки 3 і 4. Щоб прибрати плагіни вручну: закрийте Fluxer, видаліть цю папку <code>app</code> і поверніть <code>_app.asar</code> та <code>_app.asar.unpacked</code> попередні назви.</p>
+<h3>У браузері</h3>
+<ol><li>Відкрийте <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) і ввімкніть <b>Режим розробника</b>.</li><li>Натисніть <b>Завантажити розпаковане розширення</b> і виберіть папку, де лежить <code>manifest.json</code>.</li><li>Відкрийте або оновіть Fluxer і натисніть золоту кнопку aG біля поля повідомлення. <b>Перші кроки</b> дає вибрати потрібне.</li></ol>
+<p>Працює на fluxer.com. Для власного сервера Fluxer: клацніть правою кнопкою значок розширення → Параметри → <b>Додати свій сервер</b>; браузер спершу запитає.</p>
+<p>Щоб оновити: зробіть те саме з новою версією (у браузері: розпакуйте її в ту саму папку й натисніть ⟳ на сторінці розширень). Налаштування залишаться.</p>
+<h2>Видалення</h2>
+<p><b>Налаштування → Небезпечна зона → Забути все</b> очищає все збережене. Потім у застосунку на комп'ютері: закрийте Fluxer, двічі клацніть <code>Remove from Fluxer.cmd</code> і видаліть папку <code>aGolden\aGoldenForFluxer</code>. У браузері: натисніть <b>Вилучити</b> на сторінці розширень і видаліть папку.
+</p>
+</section>
+<section lang="tr" hidden>
+<h2>Kurulum</h2>
+<p><b>Windows'taki Fluxer masaüstü uygulamasında</b> ve bilgisayarda <b>Chrome, Edge, Brave, Opera ve Vivaldi</b>'de çalışır (Chromium 120 veya daha yeni). İkisi için tek indirme. Firefox'ta ve telefon uygulamasında çalışmaz; Mac veya Linux masaüstü uygulamasında denenmedi.</p>
+<p><a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">En son sürümden</a> <b><code>aGolden-for-Fluxer-….zip</code></b> dosyasını indirin ve saklayacağınız bir klasöre çıkarın.</p>
+<h3>Fluxer masaüstü uygulamasında (Windows)</h3>
+<ol><li>Fluxer'dan çıkın: saatin yanındaki simgesine sağ tıklayıp Çıkış'ı seçin.</li><li>O klasördeki <code>Install in Fluxer.cmd</code> dosyasına çift tıklayın. Dosya internetten geldiği için Windows önce sorabilir; düz metindir, çalıştırmadan önce okuyabilirsiniz.</li><li>Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. <b>İlk adımlar</b> ne istediğinizi seçmenizi sağlar.</li></ol>
+<p>Bir Fluxer güncellemesi eklentileri yeniden çıkarır. <code>Open Fluxer with plugins.cmd</code> onları geri koyar ve Fluxer'ı açar: ona bir kısayol yapın ve Fluxer'ı onunla açın. Kullanıcı klasörünüzdeki <code>aGolden\aGoldenForFluxer</code> içindedir.</p>
+<p>Fluxer'ın kendi dosyaları olduğu gibi kalır: eklentiler içerideyken yalnızca <code>app.asar</code> başka bir ad taşır.</p>
+<h3>Masaüstü uygulamasına elle, .cmd dosyaları olmadan (Windows)</h3>
+<ol><li>Fluxer'dan çıkın: saatin yanındaki simgesine sağ tıklayıp Çıkış'ı seçin.</li><li>Kullanıcı klasörünüzde <code>aGolden\aGoldenForFluxer</code> klasörünü oluşturun ve çıkarılan klasördeki her şeyi içine kopyalayın.</li><li>Dosya Gezgini'nin adres çubuğuna <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> yapıştırın ve indirmenin <code>desktop</code> klasöründeki <code>app</code> klasörünü açılan klasöre kopyalayın. Orada zaten bir <code>app</code> klasörü varsa durun: başka bir eklenti onu kullanıyor.</li><li>Aynı klasörde <code>app.asar</code> dosyasının adını <code>_app.asar</code>, <code>app.asar.unpacked</code> klasörünün adını <code>_app.asar.unpacked</code> yapın.</li><li>Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. <b>İlk adımlar</b> ne istediğinizi seçmenizi sağlar.</li></ol>
+<p>Bir Fluxer güncellemesinden sonra Fluxer'dan çıkın ve 3. ve 4. adımları yeniden yapın. Eklentileri elle çıkarmak için: Fluxer'dan çıkın, o <code>app</code> klasörünü silin ve <code>_app.asar</code> ile <code>_app.asar.unpacked</code> için eski adlarını geri verin.</p>
+<h3>Tarayıcıda</h3>
+<ol><li><code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) sayfasını açın ve <b>Geliştirici modu</b>nu açın.</li><li><b>Paketlenmemiş öğe yükle</b>ye basın ve içinde <code>manifest.json</code> olan klasörü seçin.</li><li>Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. <b>İlk adımlar</b> ne istediğinizi seçmenizi sağlar.</li></ol>
+<p>fluxer.com'da çalışır. Kendi Fluxer sunucunuz için: uzantının simgesine sağ tıklayın → Seçenekler → <b>Kendi sunucunu ekle</b>; tarayıcınız önce sorar.</p>
+<p>Güncellemek için: yeni sürümle aynısını yapın (tarayıcıda: aynı klasöre çıkarın ve uzantılar sayfasında ⟳ düğmesine basın). Ayarlarınız kalır.</p>
+<h2>Kaldırma</h2>
+<p><b>Ayarlar → Tehlikeli bölge → Her şeyi unut</b> sakladıklarını boşaltır. Sonra masaüstü uygulamasında: Fluxer'dan çıkın, <code>Remove from Fluxer.cmd</code> dosyasına çift tıklayın ve <code>aGolden\aGoldenForFluxer</code> klasörünü silin. Tarayıcıda: uzantılar sayfasında <b>Kaldır</b>a basın ve klasörü silin.
+</p>
+</section>
+<section lang="ja" hidden>
+<h2>インストール</h2>
+<p><b>Windows版のFluxerデスクトップアプリ</b>と、パソコンの<b>Chrome、Edge、Brave、Opera、Vivaldi</b>（Chromium 120以降）で動きます。ダウンロードは両方で同じです。Firefoxとスマホアプリでは動かず、MacやLinuxのデスクトップアプリでは試していません。</p>
+<p><a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">最新リリース</a>から <b><code>aGolden-for-Fluxer-….zip</code></b> をダウンロードし、残しておくフォルダーに展開します。</p>
+<h3>Fluxerデスクトップアプリ（Windows）</h3>
+<ol><li>Fluxerを終了します：時計の横のアイコンを右クリックして終了を選びます。</li><li>そのフォルダーの <code>Install in Fluxer.cmd</code> をダブルクリックします。インターネットから来たファイルなので、Windowsが先に確認することがあります。中身はただのテキストなので、実行する前に読めます。</li><li>Fluxerを開くか再読み込みし、メッセージ欄の横にある金色のaGボタンを押します。<b>最初の手順</b>で欲しいものを選べます。</li></ol>
+<p>Fluxerが更新されるとプラグインは外れます。<code>Open Fluxer with plugins.cmd</code> を使うと、入れ直してからFluxerを開きます。ショートカットを作り、それでFluxerを起動してください。場所はユーザーフォルダーの <code>aGolden\aGoldenForFluxer</code> です。</p>
+<p>Fluxer自身のファイルはそのままです。プラグインが入っている間、<code>app.asar</code> の名前だけが変わります。</p>
+<h3>デスクトップアプリに手作業で入れる（.cmdファイルを使わない、Windows）</h3>
+<ol><li>Fluxerを終了します：時計の横のアイコンを右クリックして終了を選びます。</li><li>ユーザーフォルダーに <code>aGolden\aGoldenForFluxer</code> フォルダーを作り、展開したフォルダーの中身をすべてコピーします。</li><li>エクスプローラーのアドレスバーに <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> を貼り付けて開き、ダウンロードの <code>desktop</code> フォルダーにある <code>app</code> フォルダーをそこへコピーします。すでに <code>app</code> フォルダーがある場合は、別のアドオンが使っているので中止してください。</li><li>同じフォルダーで、ファイル <code>app.asar</code> の名前を <code>_app.asar</code> に、フォルダー <code>app.asar.unpacked</code> の名前を <code>_app.asar.unpacked</code> に変えます。</li><li>Fluxerを開くか再読み込みし、メッセージ欄の横にある金色のaGボタンを押します。<b>最初の手順</b>で欲しいものを選べます。</li></ol>
+<p>Fluxerが更新されたら、Fluxerを終了して手順3と4をもう一度行います。手作業で外すには：Fluxerを終了し、その <code>app</code> フォルダーを消して、<code>_app.asar</code> と <code>_app.asar.unpacked</code> を元の名前に戻します。</p>
+<h3>ブラウザー</h3>
+<ol><li><code>chrome://extensions</code>（Edgeは <code>edge://extensions</code>）を開き、<b>デベロッパー モード</b>をオンにします。</li><li><b>パッケージ化されていない拡張機能を読み込む</b>を押し、<code>manifest.json</code> が入っているフォルダーを選びます。</li><li>Fluxerを開くか再読み込みし、メッセージ欄の横にある金色のaGボタンを押します。<b>最初の手順</b>で欲しいものを選べます。</li></ol>
+<p>fluxer.comで動きます。自分のFluxerサーバーの場合：拡張機能のアイコンを右クリック → オプション → <b>自分のサーバーを追加</b>。先にブラウザーが確認します。</p>
+<p>更新するには：新しいバージョンで同じことをします（ブラウザーでは、同じフォルダーに展開し、拡張機能のページで ⟳ を押します）。設定は残ります。</p>
+<h2>削除方法</h2>
+<p><b>設定 → 危険な操作 → すべて消去</b>で保存内容を空にします。その後、デスクトップアプリでは：Fluxerを終了し、<code>Remove from Fluxer.cmd</code> をダブルクリックして、<code>aGolden\aGoldenForFluxer</code> フォルダーを消します。ブラウザーでは：拡張機能のページで<b>削除</b>を押し、フォルダーを消します。
+</p>
+</section>
+<section lang="ko" hidden>
+<h2>설치</h2>
+<p><b>Windows용 Fluxer 데스크톱 앱</b>과 컴퓨터의 <b>Chrome, Edge, Brave, Opera, Vivaldi</b>(Chromium 120 이상)에서 작동합니다. 내려받는 파일은 하나입니다. Firefox와 휴대폰 앱에서는 작동하지 않으며, Mac이나 Linux의 데스크톱 앱에서는 시험하지 않았습니다.</p>
+<p><a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">최신 릴리스</a>에서 <b><code>aGolden-for-Fluxer-….zip</code></b> 을 내려받아 계속 보관할 폴더에 압축을 풉니다.</p>
+<h3>Fluxer 데스크톱 앱 (Windows)</h3>
+<ol><li>Fluxer를 종료합니다: 시계 옆 아이콘을 오른쪽 클릭하고 종료를 고릅니다.</li><li>그 폴더의 <code>Install in Fluxer.cmd</code> 를 두 번 클릭합니다. 인터넷에서 온 파일이라 Windows가 먼저 물을 수 있습니다. 일반 텍스트이므로 실행하기 전에 읽어 볼 수 있습니다.</li><li>Fluxer를 열거나 새로 고친 뒤 메시지 입력란 옆의 금색 aG 버튼을 누릅니다. <b>첫 단계</b> 화면에서 원하는 것을 고릅니다.</li></ol>
+<p>Fluxer가 업데이트되면 플러그인이 다시 빠집니다. <code>Open Fluxer with plugins.cmd</code> 는 플러그인을 다시 넣고 Fluxer를 엽니다. 바로 가기를 만들어 그것으로 Fluxer를 여세요. 위치는 사용자 폴더의 <code>aGolden\aGoldenForFluxer</code> 입니다.</p>
+<p>Fluxer 자체 파일은 그대로입니다. 플러그인이 들어 있는 동안 <code>app.asar</code> 의 이름만 바뀝니다.</p>
+<h3>데스크톱 앱에 직접 넣기, .cmd 파일 없이 (Windows)</h3>
+<ol><li>Fluxer를 종료합니다: 시계 옆 아이콘을 오른쪽 클릭하고 종료를 고릅니다.</li><li>사용자 폴더에 <code>aGolden\aGoldenForFluxer</code> 폴더를 만들고 압축을 푼 폴더의 내용을 모두 그 안에 복사합니다.</li><li>파일 탐색기의 주소 표시줄에 <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> 를 붙여 넣어 열고, 내려받은 파일의 <code>desktop</code> 폴더에 있는 <code>app</code> 폴더를 그곳에 복사합니다. 이미 <code>app</code> 폴더가 있으면 다른 추가 기능이 쓰는 것이니 멈추세요.</li><li>같은 폴더에서 파일 <code>app.asar</code> 의 이름을 <code>_app.asar</code> 로, 폴더 <code>app.asar.unpacked</code> 의 이름을 <code>_app.asar.unpacked</code> 로 바꿉니다.</li><li>Fluxer를 열거나 새로 고친 뒤 메시지 입력란 옆의 금색 aG 버튼을 누릅니다. <b>첫 단계</b> 화면에서 원하는 것을 고릅니다.</li></ol>
+<p>Fluxer가 업데이트된 뒤에는 Fluxer를 종료하고 3단계와 4단계를 다시 하세요. 직접 빼려면: Fluxer를 종료하고 그 <code>app</code> 폴더를 지운 다음 <code>_app.asar</code> 와 <code>_app.asar.unpacked</code> 의 이름을 원래대로 돌려놓습니다.</p>
+<h3>브라우저</h3>
+<ol><li><code>chrome://extensions</code>(Edge: <code>edge://extensions</code>)를 열고 <b>개발자 모드</b>를 켭니다.</li><li><b>압축해제된 확장 프로그램을 로드합니다</b>를 누르고 <code>manifest.json</code>이 있는 폴더를 고릅니다.</li><li>Fluxer를 열거나 새로 고친 뒤 메시지 입력란 옆의 금색 aG 버튼을 누릅니다. <b>첫 단계</b> 화면에서 원하는 것을 고릅니다.</li></ol>
+<p>fluxer.com에서 작동합니다. 자체 Fluxer 서버라면: 확장 프로그램 아이콘을 오른쪽 클릭 → 옵션 → <b>내 서버 추가</b>. 브라우저가 먼저 묻습니다.</p>
+<p>업데이트하려면: 새 버전으로 똑같이 하세요(브라우저: 같은 폴더에 풀고 확장 프로그램 페이지에서 ⟳ 를 누릅니다). 설정은 그대로 남습니다.</p>
+<h2>제거하기</h2>
+<p><b>설정 → 위험 구역 → 모두 지우기</b>로 저장된 것을 비웁니다. 그런 다음 데스크톱 앱에서는: Fluxer를 종료하고 <code>Remove from Fluxer.cmd</code> 를 두 번 클릭한 뒤 <code>aGolden\aGoldenForFluxer</code> 폴더를 지웁니다. 브라우저에서는: 확장 프로그램 페이지에서 <b>삭제</b>를 누르고 폴더를 지웁니다.
+</p>
+</section>
+<section lang="zh-CN" hidden>
+<h2>安装</h2>
+<p>适用于 <b>Windows 上的 Fluxer 桌面应用</b>，以及电脑上的 <b>Chrome、Edge、Brave、Opera 和 Vivaldi</b>（Chromium 120 或更新）。两者用同一个下载。不适用于 Firefox 和手机应用；未在 Mac 或 Linux 的桌面应用中试过。</p>
+<p>从<a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">最新版本</a>下载 <b><code>aGolden-for-Fluxer-….zip</code></b>，解压到一个您会保留的文件夹。</p>
+<h3>在 Fluxer 桌面应用中（Windows）</h3>
+<ol><li>退出 Fluxer：右键点按时钟旁的图标，选择退出。</li><li>双击该文件夹里的 <code>Install in Fluxer.cmd</code>。文件来自互联网，Windows 可能会先询问；它是纯文本，您可以先读一遍再运行。</li><li>打开或刷新 Fluxer，点按消息框旁边的金色 aG 按钮。在<b>第一步</b>里选择您想要的内容。</li></ol>
+<p>Fluxer 更新后会把插件去掉。<code>Open Fluxer with plugins.cmd</code> 会把它们放回去并打开 Fluxer：请为它建一个快捷方式，用它打开 Fluxer。它在您用户文件夹的 <code>aGolden\aGoldenForFluxer</code> 里。</p>
+<p>Fluxer 自己的文件保持原样：只有 <code>app.asar</code> 在插件装入期间换了名字。</p>
+<h3>手动装入桌面应用，不用 .cmd 文件（Windows）</h3>
+<ol><li>退出 Fluxer：右键点按时钟旁的图标，选择退出。</li><li>在您的用户文件夹中新建 <code>aGolden\aGoldenForFluxer</code> 文件夹，把解压后文件夹里的所有内容复制进去。</li><li>把 <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> 粘贴到文件资源管理器的地址栏，再把下载内容 <code>desktop</code> 文件夹里的 <code>app</code> 文件夹复制到打开的文件夹中。如果那里已经有 <code>app</code> 文件夹，请停下：另一个附加组件正在使用它。</li><li>在同一个文件夹中，把文件 <code>app.asar</code> 改名为 <code>_app.asar</code>，把文件夹 <code>app.asar.unpacked</code> 改名为 <code>_app.asar.unpacked</code>。</li><li>打开或刷新 Fluxer，点按消息框旁边的金色 aG 按钮。在<b>第一步</b>里选择您想要的内容。</li></ol>
+<p>Fluxer 更新后，请退出 Fluxer，再做一遍第 3 步和第 4 步。要手动去掉插件：退出 Fluxer，删除那个 <code>app</code> 文件夹，并把 <code>_app.asar</code> 和 <code>_app.asar.unpacked</code> 改回原来的名字。</p>
+<h3>在浏览器中</h3>
+<ol><li>打开 <code>chrome://extensions</code>（Edge：<code>edge://extensions</code>），开启<b>开发者模式</b>。</li><li>点按<b>加载已解压的扩展程序</b>，选择包含 <code>manifest.json</code> 的文件夹。</li><li>打开或刷新 Fluxer，点按消息框旁边的金色 aG 按钮。在<b>第一步</b>里选择您想要的内容。</li></ol>
+<p>可在 fluxer.com 使用。如果是您自己的 Fluxer 服务器：右键点按扩展图标 → 选项 → <b>添加你自己的服务器</b>；浏览器会先询问。</p>
+<p>更新方法：用新版本再做一遍同样的步骤（在浏览器中：解压到同一个文件夹，在扩展页面点按 ⟳）。您的设置会保留。</p>
+<h2>移除它</h2>
+<p><b>设置 → 危险区域 → 清除全部</b>会清空它保存的内容。然后，在桌面应用中：退出 Fluxer，双击 <code>Remove from Fluxer.cmd</code>，并删除 <code>aGolden\aGoldenForFluxer</code> 文件夹。在浏览器中：在扩展页面点按<b>移除</b>，并删除该文件夹。
+</p>
+</section>
+<section lang="zh-TW" hidden>
+<h2>安裝</h2>
+<p>適用於 <b>Windows 上的 Fluxer 桌面應用程式</b>，以及電腦上的 <b>Chrome、Edge、Brave、Opera 和 Vivaldi</b>（Chromium 120 或更新）。兩者用同一個下載。不適用於 Firefox 和手機應用程式；未在 Mac 或 Linux 的桌面應用程式中試過。</p>
+<p>從<a href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest">最新版本</a>下載 <b><code>aGolden-for-Fluxer-….zip</code></b>，解壓縮到一個您會保留的資料夾。</p>
+<h3>在 Fluxer 桌面應用程式中（Windows）</h3>
+<ol><li>結束 Fluxer：在時鐘旁的圖示上按右鍵，選擇結束。</li><li>按兩下該資料夾裡的 <code>Install in Fluxer.cmd</code>。檔案來自網際網路，Windows 可能會先詢問；它是純文字，您可以先讀一遍再執行。</li><li>開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在<b>第一步</b>裡選擇您想要的內容。</li></ol>
+<p>Fluxer 更新後會把外掛去掉。<code>Open Fluxer with plugins.cmd</code> 會把它們放回去並開啟 Fluxer：請為它建立捷徑，用它開啟 Fluxer。它在您使用者資料夾的 <code>aGolden\aGoldenForFluxer</code> 裡。</p>
+<p>Fluxer 自己的檔案保持原樣：只有 <code>app.asar</code> 在外掛裝入期間換了名字。</p>
+<h3>手動裝入桌面應用程式，不用 .cmd 檔案（Windows）</h3>
+<ol><li>結束 Fluxer：在時鐘旁的圖示上按右鍵，選擇結束。</li><li>在您的使用者資料夾中新增 <code>aGolden\aGoldenForFluxer</code> 資料夾，把解壓縮後資料夾裡的所有內容複製進去。</li><li>把 <code>%LOCALAPPDATA%\fluxer_desktop\current\resources</code> 貼到檔案總管的網址列，再把下載內容 <code>desktop</code> 資料夾裡的 <code>app</code> 資料夾複製到開啟的資料夾中。如果那裡已經有 <code>app</code> 資料夾，請停下：另一個附加元件正在使用它。</li><li>在同一個資料夾中，把檔案 <code>app.asar</code> 改名為 <code>_app.asar</code>，把資料夾 <code>app.asar.unpacked</code> 改名為 <code>_app.asar.unpacked</code>。</li><li>開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在<b>第一步</b>裡選擇您想要的內容。</li></ol>
+<p>Fluxer 更新後，請結束 Fluxer，再做一遍第 3 步和第 4 步。要手動去掉外掛：結束 Fluxer，刪除那個 <code>app</code> 資料夾，並把 <code>_app.asar</code> 和 <code>_app.asar.unpacked</code> 改回原來的名字。</p>
+<h3>在瀏覽器中</h3>
+<ol><li>開啟 <code>chrome://extensions</code>（Edge：<code>edge://extensions</code>），開啟<b>開發人員模式</b>。</li><li>按<b>載入未封裝項目</b>，選擇包含 <code>manifest.json</code> 的資料夾。</li><li>開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在<b>第一步</b>裡選擇您想要的內容。</li></ol>
+<p>可在 fluxer.com 使用。如果是您自己的 Fluxer 伺服器：在擴充功能圖示上按右鍵 → 選項 → <b>新增你自己的伺服器</b>；瀏覽器會先詢問。</p>
+<p>更新方法：用新版本再做一遍同樣的步驟（在瀏覽器中：解壓縮到同一個資料夾，在擴充功能頁面按 ⟳）。您的設定會保留。</p>
+<h2>移除它</h2>
+<p><b>設定 → 危險區域 → 清除全部</b>會清空它保存的內容。然後，在桌面應用程式中：結束 Fluxer，按兩下 <code>Remove from Fluxer.cmd</code>，並刪除 <code>aGolden\aGoldenForFluxer</code> 資料夾。在瀏覽器中：在擴充功能頁面按<b>移除</b>，並刪除該資料夾。
+</p>
+</section>
+</main><script>
+const s = document.querySelector("select"), all = [...document.querySelectorAll("section")], show = (c) => { for (const x of all) x.hidden = x.lang !== c; s.value = c; document.documentElement.lang = c; };
+const l = navigator.language, b = l.toLowerCase().split("-")[0], c = b === "zh" ? (/hant|tw|hk|mo/i.test(l) ? "zh-TW" : "zh-CN") : b === "pt" ? "pt-BR" : b;
+if (all.some((x) => x.lang === c)) show(c); s.onchange = () => show(s.value);
+</script></body></html>

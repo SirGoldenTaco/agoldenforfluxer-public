@@ -1,4 +1,4 @@
-<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
+<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
 
 # aGolden for Fluxer
 
@@ -46,6 +46,16 @@ Pobierz **`aGolden-for-Fluxer-….zip`** z [najnowszego wydania](https://github.
 Aktualizacja Fluxera wyjmuje wtyczki. `Open Fluxer with plugins.cmd` wkłada je z powrotem i otwiera Fluxera: utwórz do niego skrót i otwieraj nim Fluxera. Plik jest w `aGolden\aGoldenForFluxer` w Twoim folderze użytkownika.
 
 Pliki samego Fluxera zostają bez zmian: tylko `app.asar` ma inną nazwę, dopóki wtyczki są włożone.
+
+### W aplikacji na komputer ręcznie, bez plików .cmd (Windows)
+
+1. Zamknij Fluxera: kliknij prawym przyciskiem jego ikonę obok zegara i wybierz Zakończ.
+2. Utwórz folder `aGolden\aGoldenForFluxer` w swoim folderze użytkownika i skopiuj do niego wszystko z rozpakowanego folderu.
+3. Wklej `%LOCALAPPDATA%\fluxer_desktop\current\resources` w pasku adresu Eksploratora plików i skopiuj folder `app` z folderu `desktop` pobranego pliku do folderu, który się otworzy. Jeśli jest tam już folder `app`, przerwij: używa go inny dodatek.
+4. W tym samym folderze zmień nazwę pliku `app.asar` na `_app.asar`, a folderu `app.asar.unpacked` na `_app.asar.unpacked`.
+5. Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. **Pierwsze kroki** pozwala wybrać, co chcesz.
+
+Po aktualizacji Fluxera zamknij go i powtórz kroki 3 i 4. Aby wyjąć wtyczki ręcznie: zamknij Fluxera, usuń ten folder `app` i przywróć `_app.asar` i `_app.asar.unpacked` ich dawne nazwy.
 
 ### W przeglądarce
 

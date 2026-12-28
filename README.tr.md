@@ -1,4 +1,4 @@
-<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
+<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
 
 # aGolden for Fluxer
 
@@ -46,6 +46,16 @@ Fluxer'ın masaüstü uygulaması ve tarayıcınız için eklentiler: daha büy�
 Bir Fluxer güncellemesi eklentileri yeniden çıkarır. `Open Fluxer with plugins.cmd` onları geri koyar ve Fluxer'ı açar: ona bir kısayol yapın ve Fluxer'ı onunla açın. Kullanıcı klasörünüzdeki `aGolden\aGoldenForFluxer` içindedir.
 
 Fluxer'ın kendi dosyaları olduğu gibi kalır: eklentiler içerideyken yalnızca `app.asar` başka bir ad taşır.
+
+### Masaüstü uygulamasına elle, .cmd dosyaları olmadan (Windows)
+
+1. Fluxer'dan çıkın: saatin yanındaki simgesine sağ tıklayıp Çıkış'ı seçin.
+2. Kullanıcı klasörünüzde `aGolden\aGoldenForFluxer` klasörünü oluşturun ve çıkarılan klasördeki her şeyi içine kopyalayın.
+3. Dosya Gezgini'nin adres çubuğuna `%LOCALAPPDATA%\fluxer_desktop\current\resources` yapıştırın ve indirmenin `desktop` klasöründeki `app` klasörünü açılan klasöre kopyalayın. Orada zaten bir `app` klasörü varsa durun: başka bir eklenti onu kullanıyor.
+4. Aynı klasörde `app.asar` dosyasının adını `_app.asar`, `app.asar.unpacked` klasörünün adını `_app.asar.unpacked` yapın.
+5. Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. **İlk adımlar** ne istediğinizi seçmenizi sağlar.
+
+Bir Fluxer güncellemesinden sonra Fluxer'dan çıkın ve 3. ve 4. adımları yeniden yapın. Eklentileri elle çıkarmak için: Fluxer'dan çıkın, o `app` klasörünü silin ve `_app.asar` ile `_app.asar.unpacked` için eski adlarını geri verin.
 
 ### Tarayıcıda
 

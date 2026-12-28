@@ -1,4 +1,4 @@
-<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
+<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
 
 # aGolden for Fluxer
 
@@ -46,6 +46,16 @@ Download **`aGolden-for-Fluxer-….zip`** van de [nieuwste versie](https://githu
 Een Fluxer-update haalt de plug-ins er weer uit. `Open Fluxer with plugins.cmd` zet ze terug en opent Fluxer: maak er een snelkoppeling naar en open Fluxer daarmee. Het staat in `aGolden\aGoldenForFluxer` in je gebruikersmap.
 
 De eigen bestanden van Fluxer blijven zoals ze zijn: alleen `app.asar` heet anders zolang de plug-ins erin zitten.
+
+### In de desktopapp met de hand, zonder de .cmd-bestanden (Windows)
+
+1. Sluit Fluxer af: klik met rechts op het pictogram naast de klok en kies Afsluiten.
+2. Maak de map `aGolden\aGoldenForFluxer` in je gebruikersmap en kopieer alles uit de uitgepakte map erin.
+3. Plak `%LOCALAPPDATA%\fluxer_desktop\current\resources` in de adresbalk van Verkenner en kopieer de map `app` uit de map `desktop` van de download naar de map die opengaat. Staat er al een map `app`, stop dan: een andere add-on gebruikt die.
+4. Hernoem in diezelfde map het bestand `app.asar` naar `_app.asar` en de map `app.asar.unpacked` naar `_app.asar.unpacked`.
+5. Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij **Eerste stappen** kies je wat je wilt.
+
+Na een Fluxer-update: sluit Fluxer af en doe stap 3 en 4 opnieuw. De plug-ins er met de hand uithalen: sluit Fluxer af, verwijder die map `app` en geef `_app.asar` en `_app.asar.unpacked` hun oude naam terug.
 
 ### In een browser
 

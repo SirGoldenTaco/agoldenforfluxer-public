@@ -1,4 +1,4 @@
-<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
+<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
 
 # aGolden for Fluxer
 
@@ -46,6 +46,16 @@ Fluxerのデスクトップアプリとブラウザーで使えるプラグイ�
 Fluxerが更新されるとプラグインは外れます。`Open Fluxer with plugins.cmd` を使うと、入れ直してからFluxerを開きます。ショートカットを作り、それでFluxerを起動してください。場所はユーザーフォルダーの `aGolden\aGoldenForFluxer` です。
 
 Fluxer自身のファイルはそのままです。プラグインが入っている間、`app.asar` の名前だけが変わります。
+
+### デスクトップアプリに手作業で入れる（.cmdファイルを使わない、Windows）
+
+1. Fluxerを終了します：時計の横のアイコンを右クリックして終了を選びます。
+2. ユーザーフォルダーに `aGolden\aGoldenForFluxer` フォルダーを作り、展開したフォルダーの中身をすべてコピーします。
+3. エクスプローラーのアドレスバーに `%LOCALAPPDATA%\fluxer_desktop\current\resources` を貼り付けて開き、ダウンロードの `desktop` フォルダーにある `app` フォルダーをそこへコピーします。すでに `app` フォルダーがある場合は、別のアドオンが使っているので中止してください。
+4. 同じフォルダーで、ファイル `app.asar` の名前を `_app.asar` に、フォルダー `app.asar.unpacked` の名前を `_app.asar.unpacked` に変えます。
+5. Fluxerを開くか再読み込みし、メッセージ欄の横にある金色のaGボタンを押します。**最初の手順**で欲しいものを選べます。
+
+Fluxerが更新されたら、Fluxerを終了して手順3と4をもう一度行います。手作業で外すには：Fluxerを終了し、その `app` フォルダーを消して、`_app.asar` と `_app.asar.unpacked` を元の名前に戻します。
 
 ### ブラウザー
 

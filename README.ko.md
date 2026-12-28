@@ -1,4 +1,4 @@
-<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
+<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
 
 # aGolden for Fluxer
 
@@ -46,6 +46,16 @@ Fluxer 데스크톱 앱과 브라우저에서 쓰는 플러그인입니다. 더 
 Fluxer가 업데이트되면 플러그인이 다시 빠집니다. `Open Fluxer with plugins.cmd` 는 플러그인을 다시 넣고 Fluxer를 엽니다. 바로 가기를 만들어 그것으로 Fluxer를 여세요. 위치는 사용자 폴더의 `aGolden\aGoldenForFluxer` 입니다.
 
 Fluxer 자체 파일은 그대로입니다. 플러그인이 들어 있는 동안 `app.asar` 의 이름만 바뀝니다.
+
+### 데스크톱 앱에 직접 넣기, .cmd 파일 없이 (Windows)
+
+1. Fluxer를 종료합니다: 시계 옆 아이콘을 오른쪽 클릭하고 종료를 고릅니다.
+2. 사용자 폴더에 `aGolden\aGoldenForFluxer` 폴더를 만들고 압축을 푼 폴더의 내용을 모두 그 안에 복사합니다.
+3. 파일 탐색기의 주소 표시줄에 `%LOCALAPPDATA%\fluxer_desktop\current\resources` 를 붙여 넣어 열고, 내려받은 파일의 `desktop` 폴더에 있는 `app` 폴더를 그곳에 복사합니다. 이미 `app` 폴더가 있으면 다른 추가 기능이 쓰는 것이니 멈추세요.
+4. 같은 폴더에서 파일 `app.asar` 의 이름을 `_app.asar` 로, 폴더 `app.asar.unpacked` 의 이름을 `_app.asar.unpacked` 로 바꿉니다.
+5. Fluxer를 열거나 새로 고친 뒤 메시지 입력란 옆의 금색 aG 버튼을 누릅니다. **첫 단계** 화면에서 원하는 것을 고릅니다.
+
+Fluxer가 업데이트된 뒤에는 Fluxer를 종료하고 3단계와 4단계를 다시 하세요. 직접 빼려면: Fluxer를 종료하고 그 `app` 폴더를 지운 다음 `_app.asar` 와 `_app.asar.unpacked` 의 이름을 원래대로 돌려놓습니다.
 
 ### 브라우저
 
