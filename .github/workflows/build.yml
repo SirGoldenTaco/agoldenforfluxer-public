@@ -1,0 +1,98 @@
+name: Build the extension
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+defaults:
+  run:
+    shell: bash
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0       # the whole history, for the release's list of changed files
+      - name: Version from CHANGELOG.md
+        run: |
+          v=$(grep -m1 -E '^## ' CHANGELOG.md | grep -oE '[0-9]+(\.[0-9]+){1,2}[[:space:]]*$' | tr -d '[:space:]')
+          m=$(python3 -c "import json;print(json.load(open('extension/manifest.json'))['version'])")
+          [ -n "$v" ] && [ "$v" = "$m" ] || { echo "CHANGELOG.md says '$v', the extension '$m'"; exit 1; }
+          echo "APP_VERSION=$v" >> "$GITHUB_ENV"
+          echo "ZIP=aGolden-for-Fluxer-$v.zip" >> "$GITHUB_ENV"
+      - name: The store's list matches its files
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, sys
+          bad = 0
+          for p in json.load(open("store/list.json", encoding="utf8"))["plugins"]:
+              b = open("store/plugins/%s.js" % p["id"], "rb").read()
+              if hashlib.sha256(b).hexdigest() != p["sha256"] or b != open("extension/plugins/%s.js" % p["id"], "rb").read():
+                  print(p["id"], "isn't the file in the list"); bad = 1
+          sys.exit(bad)
+          PY
+      - name: Zip the extension
+        run: |
+          mkdir -p "out/aGolden for Fluxer" && cp -r extension/. "out/aGolden for Fluxer/" && cp LICENSE "out/aGolden for Fluxer/"
+          (cd out && find . -type f | LC_ALL=C sort | zip -X -q "../$ZIP" -@)
+      - name: Release page (what changed, SHA-256, VirusTotal, attestation)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VT_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
+        run: |
+          set +e
+          R="${{ github.repository }}"; NEW="v$APP_VERSION"; RUN="${{ github.server_url }}/$R/actions/runs/${{ github.run_id }}"; SUM=$(sha256sum "$ZIP" | cut -d' ' -f1)
+          PREV=$(gh release list -R "$R" -L 1 --exclude-drafts --json tagName -q '.[0].tagName' 2>/dev/null)
+          VT=""
+          if [ -n "$VT_KEY" ]; then
+            code=""
+            for t in 1 2 3 4 5 6; do
+              code=$(curl -s -o /dev/null -w "%{http_code}" -H "x-apikey: $VT_KEY" -F "file=@$ZIP" https://www.virustotal.com/api/v3/files)
+              [ "$code" = "200" ] && break
+              echo "VirusTotal busy (try $t), waiting a minute"; sleep 65
+            done
+            echo "VirusTotal upload: $code"; [ "$code" = "200" ] && VT=1
+          else echo "::warning::No VIRUSTOTAL_API_KEY secret: the file was not sent to VirusTotal."; fi
+          {
+            if [ -f RELEASE-NOTES.md ]; then cat RELEASE-NOTES.md; echo; fi
+            if [ -n "$PREV" ]; then
+              echo "**Files changed since ${PREV#v} (from the code itself):**"
+              echo '```'
+              if git diff --numstat "$PREV" "$GITHUB_SHA" > numstat.txt 2>/dev/null; then awk -F'\t' '{ if ($1 == "-") print $3 " | binary file"; else print $3 " | +" $1 " -" $2 }' numstat.txt; else echo "(couldn't list them)"; fi
+              echo '```'
+              echo "Line by line: ${{ github.server_url }}/$R/compare/$PREV...$NEW"
+              echo
+            fi
+            echo "## Download"
+            echo
+            echo "- **Chrome, Edge, Brave, Opera, Vivaldi:** download \`$ZIP\`, unzip it, and load the folder on your browser's extensions page. The [README](${{ github.server_url }}/$R#install) shows each step."
+            echo
+            echo "It was built by GitHub from commit \`${GITHUB_SHA:0:7}\` ([the build]($RUN))."
+            echo
+            echo "SHA-256: \`$ZIP\`: \`$SUM\`"
+            echo
+            echo "**Check that a download is really from this code:**"
+            echo '```'
+            echo "gh attestation verify $ZIP -R $R"
+            echo '```'
+            echo
+            if [ -n "$VT" ]; then echo "**Virus scan (VirusTotal, about 70 engines):** https://www.virustotal.com/gui/file/$SUM"; else echo "**Virus scan:** not sent to VirusTotal for this release; you can check the file yourself at https://www.virustotal.com."; fi
+          } > release-body.md
+          cat release-body.md
+          exit 0
+      - uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: aGolden-for-Fluxer-*.zip
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$APP_VERSION" "$ZIP" -R "${{ github.repository }}" --title "aGolden for Fluxer $APP_VERSION" --draft --notes-file release-body.md

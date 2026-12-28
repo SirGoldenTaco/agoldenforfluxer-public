@@ -1,0 +1,397 @@
+{
+ "extension": "1.0.0",
+ "plugins": [
+  {
+   "id": "gif-picker",
+   "v": "1.0.0",
+   "size": 74,
+   "sha256": "56d65e9616b34a6cbd395f4504ad7d06f246b0d2acff072ebd9dc7b16e6f0eb1",
+   "name": "GIF Picker",
+   "group": "pics",
+   "about": "A bigger GIF picker.",
+   "features": [
+    "Fluxer's own GIFs, GIPHY, Klipy, Imgur and Reddit, one row per site (GIPHY, Klipy and Imgur with your own free key)",
+    "Favourites with folders, as many as you want; back up and restore them",
+    "Recently sent, a size slider, a safety rating",
+    "Describe the GIF you want (Claude, with your own key)"
+   ],
+   "keeps": "Your favourites, folders and what you sent lately",
+   "net": [
+    "gifs",
+    "claude"
+   ]
+  },
+  {
+   "id": "media-viewer",
+   "v": "1.0.0",
+   "size": 67,
+   "sha256": "d02ac551469642779676224f5a29de87d305545e98d4daca2c2a466c7a164078",
+   "name": "Media Viewer",
+   "group": "pics",
+   "about": "Every picture, GIF, video and file of a channel or server in one grid.",
+   "features": [
+    "Filter by kind, person or words; oldest or newest first",
+    "Video controls and keys; avatars and banners full size",
+    "Describe a picture to find it (Claude, with your own key)"
+   ],
+   "keeps": "Nothing",
+   "net": [
+    "claude"
+   ]
+  },
+  {
+   "id": "agolden-reverse",
+   "v": "1.0.0",
+   "size": 42,
+   "sha256": "5d4e6f7077dafa2e73850a7497993782158f03b0edc454cb8da8196bc182d78e",
+   "name": "Reverse",
+   "group": "pics",
+   "about": "A GIF played backwards, or forwards then back.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "petpet",
+   "v": "1.0.0",
+   "size": 39,
+   "sha256": "7d405bef6dde7aa3dff0f09ed66a6c278843c67f9a4d17544e8c467218b87311",
+   "name": "PetPet",
+   "group": "pics",
+   "about": "A petting-hand GIF of someone's avatar or a picture.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "tomatomato",
+   "v": "1.0.0",
+   "size": 46,
+   "sha256": "2b65b033b5146130df473fc829a6790d600a4c392f4370316b2bf5259580cc70",
+   "name": "TomaTomato",
+   "group": "pics",
+   "about": "Tomatoes thrown at someone's avatar or a picture.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-bonk",
+   "v": "1.0.0",
+   "size": 43,
+   "sha256": "29adc1c4fe429bdcc1a28dcfda94810a17b60585759e61b5f5a2a34ce7b06f99",
+   "name": "Bonk",
+   "group": "pics",
+   "about": "A wooden mallet bonks someone's avatar or a picture.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-jail",
+   "v": "1.0.0",
+   "size": 40,
+   "sha256": "09bb2e2691d0455489b8172a74e238a3947aac0be6cdc622ee0bcd71949e9f23",
+   "name": "Jail",
+   "group": "pics",
+   "about": "Prison bars slam down over someone's avatar or a picture.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-party",
+   "v": "1.0.0",
+   "size": 40,
+   "sha256": "1c1f3bce1ff26d1693aad18b3b32c858dbbc593a3988d1f5fa4e522e9d08b798",
+   "name": "Party",
+   "group": "pics",
+   "about": "Someone's avatar or a picture bounces through every colour with confetti.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-bubble",
+   "v": "1.0.0",
+   "size": 40,
+   "sha256": "e06ad0f48c7a521c995cd52852cabf1bf497a401503e57e8eafcc311bf5f2bf0",
+   "name": "Speech Bubble",
+   "group": "pics",
+   "about": "The speech-bubble meme: a see-through bubble cut out of a picture.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-triggered",
+   "v": "1.0.0",
+   "size": 40,
+   "sha256": "10a287169c69a6fab31b04e344de9ad9801badbcf0cbd19765ca411ffc823b02",
+   "name": "Triggered",
+   "group": "pics",
+   "about": "Someone's avatar or a picture shakes over a red TRIGGERED bar.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-spin",
+   "v": "1.0.0",
+   "size": 40,
+   "sha256": "dc73c78406554e125bc8a49cae8144a1076d0afa6e1aa8e2b30c82aa102684a6",
+   "name": "Spin",
+   "group": "pics",
+   "about": "Someone's avatar or a picture, cut round, spins in a loop.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-wanted",
+   "v": "1.0.0",
+   "size": 41,
+   "sha256": "c9815aa8789ca6b91876fcd0923b41e0795e8521aa7504592d3eea16df75a17d",
+   "name": "Wanted",
+   "group": "pics",
+   "about": "An old wanted poster with someone's avatar or a picture.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send",
+    "You pick the reward"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-rip",
+   "v": "1.0.0",
+   "size": 41,
+   "sha256": "800a7cec1e14e6e8275141a4778743179cfea59732a0b2e9b7a4524f6f72fbd6",
+   "name": "RIP",
+   "group": "pics",
+   "about": "Someone's avatar or a picture on a gravestone.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-emoji",
+   "v": "1.0.0",
+   "size": 35,
+   "sha256": "a8c3b507dfde3648079bdf9bc614aa88f95012a8b8661e44fd05ffc2bd603128",
+   "name": "Emoji",
+   "group": "emoji",
+   "about": "Every server's emoji in one picker.",
+   "features": [
+    "Every server on one rail, favourites with folders, used lately",
+    "Search over all your servers",
+    "Add an emoji to a server you manage, with a name check and the slots left"
+   ],
+   "keeps": "Your favourites and folders"
+  },
+  {
+   "id": "agolden-stickers",
+   "v": "1.0.0",
+   "size": 35,
+   "sha256": "ee697db912168d40cdfa0644cca43154d025818207688fdc77f6b48bc6fa38f5",
+   "name": "Stickers",
+   "group": "emoji",
+   "about": "Every server's stickers in one picker.",
+   "features": [
+    "Favourites with folders, search over all your servers",
+    "Add a sticker to a server you manage"
+   ],
+   "keeps": "Your favourites and folders"
+  },
+  {
+   "id": "emoji-downloader",
+   "v": "1.0.0",
+   "size": 31,
+   "sha256": "47c7efcaf116b749244dddc7e34e3e7dac050a8649f63b68a968e5470b819f2d",
+   "name": "Emoji Downloader",
+   "group": "emoji",
+   "about": "Save a server's emoji and stickers.",
+   "features": [
+    "Right-click an emoji, a reaction or a sticker to save it",
+    "A whole server as one zip"
+   ],
+   "keeps": "Nothing"
+  },
+  {
+   "id": "chat-summary",
+   "v": "1.0.0",
+   "size": 31,
+   "sha256": "bfc62e9939c24161e9a58a7db7316a30273bc193c5248a536ef8706499c39cb2",
+   "name": "Chat Summary",
+   "group": "chat",
+   "about": "Claude sums up the chat since your last message.",
+   "features": [
+    "Only you see it",
+    "From a message to now, in parts, or the last hours",
+    "The messages it reads go to Claude with your own key"
+   ],
+   "keeps": "Your last summaries' cost",
+   "net": [
+    "claude"
+   ]
+  },
+  {
+   "id": "image-finder",
+   "v": "1.0.0",
+   "size": 17,
+   "sha256": "066870171ac2ad512c0c1f6a36819664d877e751425376b497a1c06fb00a06d6",
+   "name": "Image Finder",
+   "group": "chat",
+   "about": "Describe a picture and Claude finds it in the channel.",
+   "features": [
+    "Links to the messages it found",
+    "Small copies of the channel's pictures go to Claude with your own key"
+   ],
+   "keeps": "Nothing",
+   "net": [
+    "claude"
+   ]
+  },
+  {
+   "id": "auto-translate",
+   "v": "1.0.0",
+   "size": 43,
+   "sha256": "51d5b470ef7ddebecb747b2cb0df79f8e415911bc8e942286c24ffbd0eb3ab2a",
+   "name": "Auto Translate",
+   "group": "chat",
+   "about": "Messages in other languages, translated under them.",
+   "features": [
+    "A person, a channel, or everything",
+    "Your own messages in someone's language before you send them",
+    "The message's text goes to Google Translate, no names"
+   ],
+   "keeps": "Who and what you chose to translate",
+   "net": [
+    "translate"
+   ]
+  },
+  {
+   "id": "agolden-messages",
+   "v": "1.0.0",
+   "size": 34,
+   "sha256": "a4c9ee593d04c5ba52a5c00b232cafe37108e726e6e427be9030879b49b9654b",
+   "name": "Messages",
+   "group": "chat",
+   "about": "Deleted and edited messages stay readable, for you only.",
+   "features": [
+    "Deleted messages marked in the chat and in a list you can search",
+    "What an edited message said before; right-click to dismiss it",
+    "Links to posts are rewritten so their videos play",
+    "Not in the channels, servers or for the people you leave out"
+   ],
+   "keeps": "Deleted and edited messages, and their pictures if you want"
+  },
+  {
+   "id": "agolden-people",
+   "v": "1.0.0",
+   "size": 38,
+   "sha256": "3e5027b24f1d6d89038f6e75799a10986ec19cc77c34390180d47f7e28227da5",
+   "name": "People",
+   "group": "people",
+   "about": "Role colours, who reacted, member count, time zones.",
+   "features": [
+    "Role colours on mentions, in voice channels and the reactions list",
+    "Small avatars of who reacted on each reaction",
+    "When you first saw someone, and the names they had",
+    "Someone's own time next to their messages"
+   ],
+   "keeps": "When you first saw someone, their old names, time zones you set"
+  },
+  {
+   "id": "agolden-voice",
+   "v": "1.0.0",
+   "size": 32,
+   "sha256": "b4a63822e213abc71abfd12eeadc6fc81f420bb417e0c6e4b8d3fb2d2cdceecf",
+   "name": "Voice",
+   "group": "people",
+   "about": "Who is in your voice channel, and buttons for it.",
+   "features": [
+    "Move, mute, deafen or disconnect people where you may",
+    "Move or mute everyone at once",
+    "Fake deafen, Don't move me",
+    "A log of who came and went, until you close Fluxer"
+   ],
+   "keeps": "Nothing"
+  },
+  {
+   "id": "agolden-privacy",
+   "v": "1.0.0",
+   "size": 23,
+   "sha256": "a2e884d0f1d7c9848bddbf99a38e511b3fd0788481e8bc2fe6896e809e756898",
+   "name": "Privacy",
+   "group": "people",
+   "about": "Silent typing, clean links, clean pictures.",
+   "features": [
+    "Others don't see “is typing…”",
+    "Tracking bits are taken out of links you send",
+    "Location, camera and dates are taken out of pictures before they upload; random file names"
+   ],
+   "keeps": "Nothing"
+  },
+  {
+   "id": "agolden-audit",
+   "v": "1.0.0",
+   "size": 23,
+   "sha256": "6b28c8b4fe51936d12e21639e3ab7cb3205267218972ce055fad1cc151ce97c7",
+   "name": "Audit Log",
+   "group": "people",
+   "about": "A server's audit log you can read, search and export.",
+   "features": [
+    "Who did what, when and why, with before and after",
+    "Filter by person, kind and date; save it as a file",
+    "Only on servers where you may see it"
+   ],
+   "keeps": "Nothing"
+  },
+  {
+   "id": "agolden-menus",
+   "v": "1.0.0",
+   "size": 17,
+   "sha256": "4c478ede09d735a35814c3a88ea4a4250c2e20516f1eae554ddf868a2627e099",
+   "name": "Menus",
+   "group": "app",
+   "about": "Hide, fold or rename right-click options.",
+   "features": [
+    "Each line: Show, In More, Hidden, or your own name",
+    "Per menu: person, message, channel, server"
+   ],
+   "keeps": "The options you chose"
+  }
+ ]
+}

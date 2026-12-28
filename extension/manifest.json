@@ -1,0 +1,107 @@
+{
+  "manifest_version": 3,
+  "name": "aGolden for Fluxer",
+  "version": "1.0.0",
+  "description": "A menu and 25 plugins for Fluxer in your browser. Everything is off until you switch it on.",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "aGolden for Fluxer",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "options_ui": {
+    "page": "page.html",
+    "open_in_tab": true
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "scripting",
+    "userScripts"
+  ],
+  "host_permissions": [
+    "https://fluxer.com/*",
+    "https://web.fluxer.app/*"
+  ],
+  "optional_host_permissions": [
+    "https://api.giphy.com/*",
+    "https://*.giphy.com/*",
+    "https://api.klipy.com/*",
+    "https://static.klipy.com/*",
+    "https://api.imgur.com/*",
+    "https://i.imgur.com/*",
+    "https://www.reddit.com/*",
+    "https://i.redd.it/*",
+    "https://preview.redd.it/*",
+    "https://external-preview.redd.it/*",
+    "https://translate.googleapis.com/*",
+    "https://api.anthropic.com/*",
+    "https://raw.githubusercontent.com/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://fluxer.com/*",
+        "https://web.fluxer.app/*"
+      ],
+      "js": [
+        "core/bridge.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://fluxer.com/*",
+        "https://web.fluxer.app/*"
+      ],
+      "js": [
+        "core/compat.js",
+        "core/menu.js",
+        "core/favourites.js",
+        "plugins/chat-bar.js",
+        "plugins/gif-picker.js",
+        "plugins/media-viewer.js",
+        "plugins/agolden-reverse.js",
+        "plugins/petpet.js",
+        "plugins/tomatomato.js",
+        "plugins/agolden-bonk.js",
+        "plugins/agolden-jail.js",
+        "plugins/agolden-party.js",
+        "plugins/agolden-bubble.js",
+        "plugins/agolden-triggered.js",
+        "plugins/agolden-spin.js",
+        "plugins/agolden-wanted.js",
+        "plugins/agolden-rip.js",
+        "plugins/agolden-emoji.js",
+        "plugins/agolden-stickers.js",
+        "plugins/emoji-downloader.js",
+        "plugins/chat-summary.js",
+        "plugins/image-finder.js",
+        "plugins/auto-translate.js",
+        "plugins/agolden-messages.js",
+        "plugins/agolden-people.js",
+        "plugins/agolden-voice.js",
+        "plugins/agolden-privacy.js",
+        "plugins/agolden-audit.js",
+        "plugins/agolden-menus.js"
+      ],
+      "css": [
+        "core/compat.css"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    }
+  ]
+}
