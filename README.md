@@ -41,7 +41,7 @@ Download **`aGolden-for-Fluxer-….zip`** from the [latest release](https://gith
 2. Double-click `Install in Fluxer.cmd` in that folder. Windows may ask first, because the file came from the internet; it is plain text, so you can read it before you run it.
 3. Open or reload Fluxer and press the gold aG button beside the message box. **First steps** lets you pick what you want.
 
-A Fluxer update takes the plugins out again. `Open Fluxer with plugins.cmd` puts them back and opens Fluxer: make a shortcut to it and start Fluxer with that. It is in `aGolden\aGoldenForFluxer` in your user folder.
+A Fluxer update takes the plugins out again. `Open Fluxer with plugins.cmd` puts them back and opens Fluxer: make a shortcut to it and start Fluxer with that. It is in `aGolden\aGoldenForFluxer` in your user folder. Or switch on **Put the plugins back after a Fluxer update** in **Settings**, in the aG menu.
 
 Fluxer's own files stay as they are: only its `app.asar` gets another name while the plugins are in.
 

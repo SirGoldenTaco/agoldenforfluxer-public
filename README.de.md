@@ -1,4 +1,4 @@
-<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
+<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@ Lade **`aGolden-for-Fluxer-….zip`** von der [neuesten Version](https://github.
 2. Doppelklicke `Install in Fluxer.cmd` in dem Ordner. Windows fragt vielleicht erst nach, weil die Datei aus dem Internet kommt; sie ist reiner Text, du kannst sie also vorher lesen.
 3. Öffne Fluxer oder lade es neu und drücke den goldenen aG-Knopf neben dem Nachrichtenfeld. Unter **Erste Schritte** wählst du, was du möchtest.
 
-Ein Fluxer-Update nimmt die Plugins wieder heraus. `Open Fluxer with plugins.cmd` setzt sie wieder ein und öffnet Fluxer: Lege eine Verknüpfung dazu an und starte Fluxer damit. Die Datei liegt in `aGolden\aGoldenForFluxer` in deinem Benutzerordner.
+Ein Fluxer-Update nimmt die Plugins wieder heraus. `Open Fluxer with plugins.cmd` setzt sie wieder ein und öffnet Fluxer: Lege eine Verknüpfung dazu an und starte Fluxer damit. Die Datei liegt in `aGolden\aGoldenForFluxer` in deinem Benutzerordner. Oder schalte im aG-Menü unter **Einstellungen** den Schalter **Plugins nach einem Fluxer-Update wieder einsetzen** ein.
 
 Fluxers eigene Dateien bleiben, wie sie sind: Nur `app.asar` heißt anders, solange die Plugins drin sind.
 

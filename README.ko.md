@@ -1,4 +1,4 @@
-<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
+<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@ Fluxer 데스크톱 앱과 브라우저에서 쓰는 플러그인입니다. 더 
 2. 그 폴더의 `Install in Fluxer.cmd` 를 두 번 클릭합니다. 인터넷에서 온 파일이라 Windows가 먼저 물을 수 있습니다. 일반 텍스트이므로 실행하기 전에 읽어 볼 수 있습니다.
 3. Fluxer를 열거나 새로 고친 뒤 메시지 입력란 옆의 금색 aG 버튼을 누릅니다. **첫 단계** 화면에서 원하는 것을 고릅니다.
 
-Fluxer가 업데이트되면 플러그인이 다시 빠집니다. `Open Fluxer with plugins.cmd` 는 플러그인을 다시 넣고 Fluxer를 엽니다. 바로 가기를 만들어 그것으로 Fluxer를 여세요. 위치는 사용자 폴더의 `aGolden\aGoldenForFluxer` 입니다.
+Fluxer가 업데이트되면 플러그인이 다시 빠집니다. `Open Fluxer with plugins.cmd` 는 플러그인을 다시 넣고 Fluxer를 엽니다. 바로 가기를 만들어 그것으로 Fluxer를 여세요. 위치는 사용자 폴더의 `aGolden\aGoldenForFluxer` 입니다. 또는 aG 메뉴의 **설정** 에서 **Fluxer 업데이트 후 플러그인 다시 넣기** 를 켜세요.
 
 Fluxer 자체 파일은 그대로입니다. 플러그인이 들어 있는 동안 `app.asar` 의 이름만 바뀝니다.
 

@@ -1,4 +1,4 @@
-<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
+<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@
 2. 双击该文件夹里的 `Install in Fluxer.cmd`。文件来自互联网，Windows 可能会先询问；它是纯文本，您可以先读一遍再运行。
 3. 打开或刷新 Fluxer，点按消息框旁边的金色 aG 按钮。在**第一步**里选择您想要的内容。
 
-Fluxer 更新后会把插件去掉。`Open Fluxer with plugins.cmd` 会把它们放回去并打开 Fluxer：请为它建一个快捷方式，用它打开 Fluxer。它在您用户文件夹的 `aGolden\aGoldenForFluxer` 里。
+Fluxer 更新后会把插件去掉。`Open Fluxer with plugins.cmd` 会把它们放回去并打开 Fluxer：请为它建一个快捷方式，用它打开 Fluxer。它在您用户文件夹的 `aGolden\aGoldenForFluxer` 里。或者在 aG 菜单的 **设置** 中打开 **Fluxer 更新后把插件放回去**。
 
 Fluxer 自己的文件保持原样：只有 `app.asar` 在插件装入期间换了名字。
 

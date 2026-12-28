@@ -1,7 +1,7 @@
 (() => {
     "use strict";
     if (window.__agFluxer) return;
-    const VERSION = "1.0.1";
+    const VERSION = "1.1.0";
     const KEY = "rspackChunkfluxer_app";
     const AG = window.__agFluxer = { version: VERSION, modules: new Map(), factories: new Map(), req: null, defs: new Map(), running: new Map(), errors: [] };
     const log = (...a) => console.log("%c[aGolden for Fluxer]", "color:#e3b341;font-weight:bold", ...a);
@@ -48,9 +48,10 @@
     const late = () => !!AG.lateMode || AG.factories.size === 0;
     function ids() { if (!late()) return [...AG.factories.keys()]; const r = getReq(); return r && r.m ? Object.keys(r.m) : []; }
     function srcOf(id) { const f = late() ? (getReq() || { m: {} }).m[id] : AG.factories.get(id); return f ? fnSrc(f.__agOrig || f) : ""; }
+    const drawn = () => !!document.querySelector("[data-flx]"), mayRun = () => !!AG.started || (late() && drawn());
     function exportsOf(id, run) {
         const m = AG.modules.get(id); if (m) return m.exports;
-        if (late() && run) { try { return getReq()(id); } catch (e) { return undefined; } }
+        if (late() && run && mayRun()) { try { return getReq()(id); } catch (e) { return undefined; } }
         return undefined;
     }
     function* values(e) {
@@ -113,7 +114,7 @@
         const sig = STORE_SIGS[name]; if (!sig) return null;
         const isIt = (x) => x && typeof x === "object" && sig.every((k) => k in x);
         let v = search(isIt, sig.slice(0, 2), false);
-        if (!v && !late()) {
+        if (!v && !late() && mayRun()) {
             const r = getReq(); let n = 0;
             if (r) for (const id of ids()) {
                 if (AG.modules.has(id) || TRIED.has(id)) continue;

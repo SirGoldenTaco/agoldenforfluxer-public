@@ -75,5 +75,18 @@ exports.install = (electron, home) => {
     const done = new WeakSet(), preload = path.join(__dirname, "preload.cjs");
     const add = (s) => { if (done.has(s)) return; done.add(s); try { if (s.registerPreloadScript) s.registerPreloadScript({ type: "frame", id: "agolden-for-fluxer", filePath: preload }); else s.setPreloads([...s.getPreloads(), preload]); } catch (x) { problem(x); } };
     app.on("session-created", add); app.whenReady().then(() => add(session.defaultSession));
+    // ---- a Fluxer update takes the plugins out. If you switched that on in the menu, desktop\after-update.bat waits for the update to be
+    // done, puts them back and opens Fluxer when Fluxer wanted to come back by itself. It is started only when Fluxer hands its update over
+    if (process.platform === "win32") try {
+        const { UpdateManager } = require(path.join(process.resourcesPath, "_app.asar", "node_modules", "velopack")), apply = UpdateManager.prototype.waitExitThenApplyUpdate;
+        UpdateManager.prototype.waitExitThenApplyUpdate = function (update, silent, restart, ...rest) {
+            let on = false; try { on = (all()["s:agolden-fluxer"] || {}).putBack === true; } catch (x) { }
+            const r = apply.call(this, update, silent, on ? false : restart, ...rest);
+            // the first cmd has no window and only starts the waiting one, which shares its hidden console and outlives Fluxer. Waited for
+            // (a blink): Fluxer is about to be gone, and Windows would end a first cmd that is still starting
+            if (on) try { const c = require("node:child_process").spawnSync(path.join(process.env.SystemRoot || "C:\\Windows", "System32", "cmd.exe"), ["/d", "/c", "start \"\" /b cmd /d /c .\\after-update.bat " + (restart ? "open" : "quiet")], { cwd: __dirname, windowsHide: true, windowsVerbatimArguments: true, stdio: "ignore", timeout: 10000 }); if (c.error) problem(c.error); } catch (x) { problem(x); }
+            return r;
+        };
+    } catch (x) { /* another way of updating: "Open Fluxer with plugins.cmd" still puts them back */ }
     back.AGFX.reregister().catch(problem);      // the newer plugins you took from the store
 };

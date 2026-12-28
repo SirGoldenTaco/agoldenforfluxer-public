@@ -53,12 +53,12 @@ jobs:
               for name in sorted(files):
                   i = zipfile.ZipInfo(top + name, (2026, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; i.external_attr = 0o644 << 16
                   data = open(files[name], "rb").read()
-                  if name.endswith(".cmd"): data = data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")      # Windows line endings
+                  if name.endswith((".cmd", ".bat")): data = data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")      # Windows line endings
                   z.writestr(i, data)
           print(len(files), "files,", os.path.getsize(os.environ["ZIP"]), "bytes")
           PY
           python3 -m zipfile -t "$ZIP" && sha256sum "$ZIP"
-          for f in "How to install.html" desktop/app/index.cjs desktop/app/package.json "Install in Fluxer.cmd" "Open Fluxer with plugins.cmd" "Remove from Fluxer.cmd" desktop/setup.cjs extension/manifest.json; do unzip -l "$ZIP" "aGolden for Fluxer/$f" >/dev/null || { echo "::error::$f is missing in the zip"; exit 1; }; done
+          for f in "How to install.html" desktop/app/index.cjs desktop/app/package.json "Install in Fluxer.cmd" "Open Fluxer with plugins.cmd" "Remove from Fluxer.cmd" desktop/setup.cjs desktop/after-update.bat extension/manifest.json; do unzip -l "$ZIP" "aGolden for Fluxer/$f" >/dev/null || { echo "::error::$f is missing in the zip"; exit 1; }; done
       - name: Release page (what changed, SHA-256, VirusTotal, attestation)
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,4 +1,4 @@
-<!-- source-sha256: f5d19d87da2a4b4038b83d640c0f0ac35fd19b936fda68eeb1e188ad32d467c4 -->
+<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@ Download **`aGolden-for-Fluxer-….zip`** van de [nieuwste versie](https://githu
 2. Dubbelklik op `Install in Fluxer.cmd` in die map. Windows vraagt misschien eerst iets, omdat het bestand van internet komt; het is gewone tekst, dus je kunt het eerst lezen.
 3. Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij **Eerste stappen** kies je wat je wilt.
 
-Een Fluxer-update haalt de plug-ins er weer uit. `Open Fluxer with plugins.cmd` zet ze terug en opent Fluxer: maak er een snelkoppeling naar en open Fluxer daarmee. Het staat in `aGolden\aGoldenForFluxer` in je gebruikersmap.
+Een Fluxer-update haalt de plug-ins er weer uit. `Open Fluxer with plugins.cmd` zet ze terug en opent Fluxer: maak er een snelkoppeling naar en open Fluxer daarmee. Het staat in `aGolden\aGoldenForFluxer` in je gebruikersmap. Of zet **Plug-ins terugzetten na een Fluxer-update** aan in **Instellingen**, in het aG-menu.
 
 De eigen bestanden van Fluxer blijven zoals ze zijn: alleen `app.asar` heet anders zolang de plug-ins erin zitten.
 
