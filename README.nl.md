@@ -1,8 +1,8 @@
-<!-- source-sha256: fc0513c6323fed2c5b0225ad7894a0366a2ff4845cbd28ce4c557fca1990bc15 -->
+<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
 
 # aGolden for Fluxer
 
-Plug-ins voor Fluxer in je browser: een grotere GIF-kiezer, een mediaviewer, vertaling, samenvattingen van de chat, de emoji en stickers van al je servers op één plek, servergereedschap en leuke GIF's. Een gouden aG-knop naast het berichtvak opent het menu.
+Plug-ins voor Fluxer voor de desktopapp en voor je browser: een grotere GIF-kiezer, een mediaviewer, vertaling, samenvattingen van de chat, de emoji en stickers van al je servers op één plek, servergereedschap en leuke GIF's. Een gouden aG-knop naast het berichtvak opent het menu.
 
 Gratis en open source. GitHub bouwt de download uit de code in deze repository, en dat kun je zelf controleren (zie [Zelf controleren](#check)).
 
@@ -12,7 +12,7 @@ Gratis en open source. GitHub bouwt de download uit de code in deze repository, 
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-15 talen: het menu, de plug-inwinkel en de pagina van de extensie. De eigen schermen van de plug-ins zijn voorlopig in het Engels. Alles behalve Engels is met een AI vertaald, dus een regel kan wat stijf klinken: verbeteringen zijn welkom (open een issue).
+15 talen: het menu, de plug-inwinkel en de instellingenpagina. De eigen schermen van de plug-ins zijn voorlopig in het Engels. Alles behalve Engels is met een AI vertaald, dus een regel kan wat stijf klinken: verbeteringen zijn welkom (open een issue).
 
 ## Speciale dank
 
@@ -33,20 +33,33 @@ Gratis en open source. GitHub bouwt de download uit de code in deze repository, 
 
 ## Installeren
 
-Werkt in Chrome, Edge, Brave, Opera en Vivaldi op een computer (Chromium 120 of nieuwer). Niet in Firefox, en niet in de eigen desktop- of telefoonapp van Fluxer.
+Werkt in de **Fluxer-desktopapp op Windows** en in **Chrome, Edge, Brave, Opera en Vivaldi** op een computer (Chromium 120 of nieuwer). Eén download voor allebei. Niet in Firefox of de telefoonapp, en niet geprobeerd in de desktopapp op een Mac of Linux.
 
-1. Download **`aGolden-for-Fluxer-….zip`** van de [nieuwste versie](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) en pak het uit in een map die je bewaart.
-2. Open `chrome://extensions` (Edge: `edge://extensions`) en zet de **Ontwikkelaarsmodus** aan.
-3. Druk op **Uitgepakte extensie laden** en kies de map met `manifest.json` erin.
-4. Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij **Eerste stappen** kies je wat je wilt.
+Download **`aGolden-for-Fluxer-….zip`** van de [nieuwste versie](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) en pak het uit in een map die je bewaart.
+
+### In de Fluxer-desktopapp (Windows)
+
+1. Sluit Fluxer af: klik met rechts op het pictogram naast de klok en kies Afsluiten.
+2. Dubbelklik op `Install in Fluxer.cmd` in die map. Windows vraagt misschien eerst iets, omdat het bestand van internet komt; het is gewone tekst, dus je kunt het eerst lezen.
+3. Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij **Eerste stappen** kies je wat je wilt.
+
+Een Fluxer-update haalt de plug-ins er weer uit. `Open Fluxer with plugins.cmd` zet ze terug en opent Fluxer: maak er een snelkoppeling naar en open Fluxer daarmee. Het staat in `aGolden\aGoldenForFluxer` in je gebruikersmap.
+
+De eigen bestanden van Fluxer blijven zoals ze zijn: alleen `app.asar` heet anders zolang de plug-ins erin zitten.
+
+### In een browser
+
+1. Open `chrome://extensions` (Edge: `edge://extensions`) en zet de **Ontwikkelaarsmodus** aan.
+2. Druk op **Uitgepakte extensie laden** en kies de map met `manifest.json` erin.
+3. Open of herlaad Fluxer en druk op de gouden aG-knop naast het berichtvak. Bij **Eerste stappen** kies je wat je wilt.
 
 Het werkt op fluxer.com. Voor je eigen Fluxer-server: klik met rechts op het pictogram van de extensie → Opties → **Je eigen server toevoegen**; je browser vraagt het eerst.
 
-Bijwerken: pak de nieuwe versie uit in dezelfde map en druk op ⟳ op de extensiepagina. Je instellingen blijven.
+Bijwerken: doe hetzelfde met de nieuwe versie (in een browser: pak die uit in dezelfde map en druk op ⟳ op de extensiepagina). Je instellingen blijven.
 
 ## De plug-ins
 
-Er zijn 25 plug-ins in de winkel in het menu. Ze komen met de extensie mee, dus er een toevoegen vraagt geen internet, en elke begint met zijn opties uit.
+Er zijn 25 plug-ins in de winkel in het menu. Ze komen met de download mee, dus er een toevoegen vraagt geen internet, en elke begint met zijn opties uit.
 
 ### Afbeeldingen en gifs
 
@@ -130,7 +143,11 @@ Er zijn 25 plug-ins in de winkel in het menu. Ze komen met de extensie mee, dus 
   - Elke regel: Tonen, In Meer, Verborgen of je eigen naam
   - Per menu: persoon, bericht, kanaal, server
 
-Een nieuwere kopie van een plug-in komt alleen als je op **Zoeken naar updates** drukt, en alleen als het precies het bestand uit de lijst van deze repository is (SHA-256). Je browser wil daarvoor nog één schakelaar, **Gebruikersscripts toestaan** (Allow user scripts) op de pagina van de extensie.
+Een nieuwere kopie van een plug-in komt alleen als je op **Zoeken naar updates** drukt, en alleen als het precies het bestand uit de lijst van deze repository is (SHA-256). Een browser wil daarvoor en voor je eigen plug-ins nog één schakelaar, **Gebruikersscripts toestaan** (Allow user scripts) op de pagina van de extensie.
+
+### Je eigen plug-ins
+
+Je kunt plug-ins toevoegen die jij of anderen schreven: aG-menu → **Plug-inwinkel** → **Je eigen plug-ins…** → **Plug-inbestand toevoegen…**. Je ziet eerst de naam en de code, en hij begint uitgeschakeld. Zo’n plug-in kan lezen wat je in Fluxer ziet, daar namens jou handelen en zelf online gaan, dus voeg alleen toe wat je vertrouwt. [PLUGINS.md](PLUGINS.md) (in het Engels) laat zien hoe je er een maakt.
 
 ## Goed om te weten
 
@@ -140,13 +157,13 @@ Een nieuwere kopie van een plug-in komt alleen als je op **Zoeken naar updates**
 
 ## Waar het dingen bewaart
 
-In deze browser, in de eigen opslag van de extensie: instellingen, favorieten, bewaarde berichten en je sleutels. De sleutels zijn daar niet versleuteld, dus wie je browserprofiel kan gebruiken, zou ze kunnen lezen.
+In de desktopapp: het bestand `settings.json` in `aGolden\aGoldenForFluxer` in je gebruikersmap. In een browser: de eigen opslag van de extensie. Daarin staan instellingen, favorieten, bewaarde berichten, je eigen plug-ins en je sleutels. De sleutels zijn daar niet versleuteld, dus wie je computeraccount of browserprofiel kan gebruiken, zou ze kunnen lezen.
 
 **Instellingen → Kopie maken en terugzetten** zet alles behalve de sleutels in één bestand in je Downloads.
 
 ## Wat het via internet verstuurt
 
-Uit zichzelf niets. Elke plek hieronder staat uit tot je die toestaat, en je browser vraagt het ook:
+Uit zichzelf niets. Elke plek hieronder staat uit tot je die toestaat, en het wordt je nog een keer gevraagd:
 
 | | | |
 |---|---|---|
@@ -157,13 +174,13 @@ Uit zichzelf niets. Elke plek hieronder staat uit tot je die toestaat, en je bro
 
 Wat een plug-in in Fluxer doet (de afbeeldingen van een kanaal lezen, het auditlogboek openen, iemand in spraak verplaatsen, een emoji toevoegen) gaat namens jou naar de Fluxer-server waar je op zit, als je erom vraagt of als een optie die je aanzette het nodig heeft.
 
-Je instellingen, favorieten en sleutels blijven in deze extensie op deze computer. Er gaat niets naar de maker en er zijn geen logboeken, advertenties of statistieken.
+Je instellingen, favorieten en sleutels blijven op deze computer. Er gaat niets naar de maker en er zijn geen logboeken, advertenties of statistieken.
 
 <a id="check"></a>
 
 ## Zelf controleren
 
-- **De code** staat hier helemaal: `extension/` is precies wat je laadt, `store/` is wat de plug-inwinkel leest.
+- **De code** staat hier helemaal: `extension/` is precies wat je laadt, `desktop/` zet het in de desktopapp, `store/` is wat de plug-inwinkel leest.
 
 - **Gebouwd door GitHub:** GitHub Actions maakt elke versie uit deze code ([`build.yml`](.github/workflows/build.yml)); niets wordt met de hand geüpload. Het ondertekent ook een bewijs, dat de [GitHub CLI](https://cli.github.com) controleert:
 
@@ -175,7 +192,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 ## Het verwijderen
 
-**Instellingen → Gevarenzone → Alles vergeten** maakt leeg wat het bewaart. Druk daarna op **Verwijderen** op de extensiepagina van je browser en verwijder de map.
+**Instellingen → Gevarenzone → Alles vergeten** maakt leeg wat het bewaart. Daarna, in de desktopapp: sluit Fluxer af, dubbelklik op `Remove from Fluxer.cmd` en verwijder de map `aGolden\aGoldenForFluxer`. In een browser: druk op **Verwijderen** op de extensiepagina en verwijder de map.
 
 ## Opmerkingen
 

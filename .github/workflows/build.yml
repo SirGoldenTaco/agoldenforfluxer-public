@@ -39,10 +39,26 @@ jobs:
                   print(p["id"], "isn't the file in the list"); bad = 1
           sys.exit(bad)
           PY
-      - name: Zip the extension
+      - name: Zip it (one download for the desktop app and for a browser)
         run: |
-          mkdir -p "out/aGolden for Fluxer" && cp -r extension/. "out/aGolden for Fluxer/" && cp LICENSE "out/aGolden for Fluxer/"
-          (cd out && find . -type f | LC_ALL=C sort | zip -X -q "../$ZIP" -@)
+          python3 - <<'PY'
+          import os, zipfile
+          top, files = "aGolden for Fluxer/", {"LICENSE": "LICENSE"}
+          for d in ("extension", "desktop"):
+              for at, _, names in os.walk(d):
+                  for n in names:
+                      p = os.path.join(at, n).replace(os.sep, "/")
+                      files[n if n.endswith(".cmd") else p] = p      # the .cmd files stand beside the two folders
+          with zipfile.ZipFile(os.environ["ZIP"], "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+              for name in sorted(files):
+                  i = zipfile.ZipInfo(top + name, (2026, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; i.external_attr = 0o644 << 16
+                  data = open(files[name], "rb").read()
+                  if name.endswith(".cmd"): data = data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")      # Windows line endings
+                  z.writestr(i, data)
+          print(len(files), "files,", os.path.getsize(os.environ["ZIP"]), "bytes")
+          PY
+          python3 -m zipfile -t "$ZIP" && sha256sum "$ZIP"
+          for f in "Install in Fluxer.cmd" "Open Fluxer with plugins.cmd" "Remove from Fluxer.cmd" desktop/setup.cjs extension/manifest.json; do unzip -l "$ZIP" "aGolden for Fluxer/$f" >/dev/null || { echo "::error::$f is missing in the zip"; exit 1; }; done
       - name: Release page (what changed, SHA-256, VirusTotal, attestation)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -73,7 +89,10 @@ jobs:
             fi
             echo "## Download"
             echo
-            echo "- **Chrome, Edge, Brave, Opera, Vivaldi:** download \`$ZIP\`, unzip it, and load the folder on your browser's extensions page. The [README](${{ github.server_url }}/$R#install) shows each step."
+            echo "One file for both: download \`$ZIP\` and unzip it. The [README](${{ github.server_url }}/$R#install) shows each step."
+            echo
+            echo "- **Fluxer desktop app (Windows):** quit Fluxer, then double-click \`Install in Fluxer.cmd\`."
+            echo "- **Chrome, Edge, Brave, Opera, Vivaldi:** load the \`extension\` folder on your browser's extensions page."
             echo
             echo "It was built by GitHub from commit \`${GITHUB_SHA:0:7}\` ([the build]($RUN))."
             echo

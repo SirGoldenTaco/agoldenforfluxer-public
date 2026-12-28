@@ -1,8 +1,8 @@
-<!-- source-sha256: fc0513c6323fed2c5b0225ad7894a0366a2ff4845cbd28ce4c557fca1990bc15 -->
+<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
 
 # aGolden for Fluxer
 
-在浏览器里使用的 Fluxer 插件：更大的 GIF 选择器、媒体查看器、翻译、聊天摘要、集中显示所有服务器的表情和贴纸、服务器工具和趣味 GIF。点按消息框旁边的金色 aG 按钮即可打开菜单。
+用于 Fluxer 桌面应用和浏览器的插件：更大的 GIF 选择器、媒体查看器、翻译、聊天摘要、集中显示所有服务器的表情和贴纸、服务器工具和趣味 GIF。点按消息框旁边的金色 aG 按钮即可打开菜单。
 
 免费且开源。下载文件由 GitHub 用本仓库的代码构建，您可以自行验证（见[自行验证](#check)）。
 
@@ -12,7 +12,7 @@
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-15 种语言：菜单、插件商店和扩展的页面。插件自己的界面目前是英文。除英文外都由 AI 翻译，个别句子可能有些生硬：欢迎指正（请提交 issue）。
+15 种语言：菜单、插件商店和设置页面。插件自己的界面目前是英文。除英文外都由 AI 翻译，个别句子可能有些生硬：欢迎指正（请提交 issue）。
 
 ## 特别鸣谢
 
@@ -33,20 +33,33 @@
 
 ## 安装
 
-适用于电脑上的 Chrome、Edge、Brave、Opera 和 Vivaldi（Chromium 120 或更新）。不适用于 Firefox，也不适用于 Fluxer 自己的桌面或手机应用。
+适用于 **Windows 上的 Fluxer 桌面应用**，以及电脑上的 **Chrome、Edge、Brave、Opera 和 Vivaldi**（Chromium 120 或更新）。两者用同一个下载。不适用于 Firefox 和手机应用；未在 Mac 或 Linux 的桌面应用中试过。
 
-1. 从[最新版本](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest)下载 **`aGolden-for-Fluxer-….zip`**，解压到一个您会保留的文件夹。
-2. 打开 `chrome://extensions`（Edge：`edge://extensions`），开启**开发者模式**。
-3. 点按**加载已解压的扩展程序**，选择包含 `manifest.json` 的文件夹。
-4. 打开或刷新 Fluxer，点按消息框旁边的金色 aG 按钮。在**第一步**里选择您想要的内容。
+从[最新版本](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest)下载 **`aGolden-for-Fluxer-….zip`**，解压到一个您会保留的文件夹。
+
+### 在 Fluxer 桌面应用中（Windows）
+
+1. 退出 Fluxer：右键点按时钟旁的图标，选择退出。
+2. 双击该文件夹里的 `Install in Fluxer.cmd`。文件来自互联网，Windows 可能会先询问；它是纯文本，您可以先读一遍再运行。
+3. 打开或刷新 Fluxer，点按消息框旁边的金色 aG 按钮。在**第一步**里选择您想要的内容。
+
+Fluxer 更新后会把插件去掉。`Open Fluxer with plugins.cmd` 会把它们放回去并打开 Fluxer：请为它建一个快捷方式，用它打开 Fluxer。它在您用户文件夹的 `aGolden\aGoldenForFluxer` 里。
+
+Fluxer 自己的文件保持原样：只有 `app.asar` 在插件装入期间换了名字。
+
+### 在浏览器中
+
+1. 打开 `chrome://extensions`（Edge：`edge://extensions`），开启**开发者模式**。
+2. 点按**加载已解压的扩展程序**，选择包含 `manifest.json` 的文件夹。
+3. 打开或刷新 Fluxer，点按消息框旁边的金色 aG 按钮。在**第一步**里选择您想要的内容。
 
 可在 fluxer.com 使用。如果是您自己的 Fluxer 服务器：右键点按扩展图标 → 选项 → **添加你自己的服务器**；浏览器会先询问。
 
-更新方法：把新版本解压到同一个文件夹，在扩展页面点按 ⟳。您的设置会保留。
+更新方法：用新版本再做一遍同样的步骤（在浏览器中：解压到同一个文件夹，在扩展页面点按 ⟳）。您的设置会保留。
 
 ## 插件
 
-菜单里的插件商店有 25 个插件。它们随扩展一起提供，添加时不需要联网，每个插件开始时选项都是关闭的。
+菜单里的插件商店有 25 个插件。它们随下载一起提供，添加时不需要联网，每个插件开始时选项都是关闭的。
 
 ### 图片和 GIF
 
@@ -130,7 +143,11 @@
   - 每一项：显示、放入“更多”、隐藏，或自定义名称
   - 每个菜单：成员、消息、频道、服务器
 
-只有当您点按**检查更新**，并且文件与本仓库清单中的完全一致（SHA-256）时，才会取得插件的新版本。为此浏览器还需要您在扩展页面打开**允许运行用户脚本**（Allow user scripts）。
+只有当您点按**检查更新**，并且文件与本仓库清单中的完全一致（SHA-256）时，才会取得插件的新版本。为此以及为了您自己的插件，浏览器还需要您在扩展页面打开**允许运行用户脚本**（Allow user scripts）。
+
+### 你自己的插件
+
+您可以添加自己或别人写的插件：aG 菜单 → **插件商店** → **你自己的插件…** → **添加插件文件…**。您会先看到它的名称和代码，它开始时是关闭的。这样的插件可以读取您在 Fluxer 中看到的内容、以您的身份操作并自行联网，所以请只添加您信任的。[PLUGINS.md](PLUGINS.md)（英文）介绍如何制作。
 
 ## 须知
 
@@ -140,13 +157,13 @@
 
 ## 数据存储位置
 
-保存在此浏览器中扩展自己的存储空间：设置、收藏、保留的消息和您的密钥。密钥在那里没有加密，能使用您浏览器个人资料的人可能读到它们。
+在桌面应用中：您用户文件夹 `aGolden\aGoldenForFluxer` 里的 `settings.json` 文件。在浏览器中：扩展自己的存储空间。其中有设置、收藏、保留的消息、您自己的插件和您的密钥。密钥在那里没有加密，能使用您电脑账户或浏览器个人资料的人可能读到它们。
 
 **设置 → 备份和恢复**会把除密钥外的所有内容保存为下载文件夹中的一个文件。
 
 ## 它通过互联网发送的内容
 
-不会自行发送任何内容。以下每一处在您允许之前都是关闭的，浏览器也会询问：
+不会自行发送任何内容。以下每一处在您允许之前都是关闭的，允许时会再询问一次：
 
 | | | |
 |---|---|---|
@@ -157,13 +174,13 @@
 
 插件在 Fluxer 中做的事（读取频道的图片、打开审核日志、在语音中移动某人、添加表情）会在您要求时，或您打开的选项需要时，以您的身份发送到您所在的 Fluxer 服务器。
 
-你的设置、收藏和密钥都保留在这台电脑的此扩展中。不会向制作者发送任何内容，也没有日志、广告或统计。
+你的设置、收藏和密钥都保留在这台电脑上。不会向制作者发送任何内容，也没有日志、广告或统计。
 
 <a id="check"></a>
 
 ## 自行验证
 
-- **代码**全部在这里：`extension/` 就是您加载的内容，`store/` 是插件商店读取的内容。
+- **代码**全部在这里：`extension/` 就是您加载的内容，`desktop/` 是把它放进桌面应用的部分，`store/` 是插件商店读取的内容。
 
 - **由 GitHub 构建：** 每个版本都由 GitHub Actions 用这些代码制作（[`build.yml`](.github/workflows/build.yml)）；没有任何手动上传。它还会签署一份记录，可用 [GitHub CLI](https://cli.github.com) 验证：
 
@@ -175,7 +192,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 ## 移除它
 
-**设置 → 危险区域 → 清除全部**会清空它保存的内容。然后在浏览器的扩展页面点按**移除**，并删除该文件夹。
+**设置 → 危险区域 → 清除全部**会清空它保存的内容。然后，在桌面应用中：退出 Fluxer，双击 `Remove from Fluxer.cmd`，并删除 `aGolden\aGoldenForFluxer` 文件夹。在浏览器中：在扩展页面点按**移除**，并删除该文件夹。
 
 ## 备注
 

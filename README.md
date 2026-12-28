@@ -1,6 +1,6 @@
 # aGolden for Fluxer
 
-Plugins for Fluxer in your browser: a bigger GIF picker, a media viewer, translation, chat summaries, every server's emoji and stickers in one place, server tools and fun GIFs. A gold aG button beside the message box opens the menu.
+Plugins for Fluxer for its desktop app and for your browser: a bigger GIF picker, a media viewer, translation, chat summaries, every server's emoji and stickers in one place, server tools and fun GIFs. A gold aG button beside the message box opens the menu.
 
 Free and open source. The download is built from the code in this repository by GitHub, and you can check that yourself (see [Checking it yourself](#check)).
 
@@ -10,7 +10,7 @@ Free and open source. The download is built from the code in this repository by 
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-15 languages: the menu, the plugin store and the extension's page. The plugins' own screens are in English for now. All but English were translated with an AI, so a line may read a little stiffly: corrections welcome (open an issue).
+15 languages: the menu, the plugin store and the settings page. The plugins' own screens are in English for now. All but English were translated with an AI, so a line may read a little stiffly: corrections welcome (open an issue).
 
 ## Special thanks
 
@@ -31,20 +31,33 @@ Free and open source. The download is built from the code in this repository by 
 
 ## Install
 
-Works in Chrome, Edge, Brave, Opera and Vivaldi on a computer (Chromium 120 or newer). Not in Firefox, and not in Fluxer's own desktop or phone app.
+Works in the **Fluxer desktop app on Windows**, and in **Chrome, Edge, Brave, Opera and Vivaldi** on a computer (Chromium 120 or newer). It is one download for both. Not in Firefox or the phone app, and not tried in the desktop app on a Mac or Linux.
 
-1. Download **`aGolden-for-Fluxer-….zip`** from the [latest release](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) and unzip it into a folder you keep.
-2. Open `chrome://extensions` (Edge: `edge://extensions`) and switch on **Developer mode**.
-3. Press **Load unpacked** and choose the folder that has `manifest.json` in it.
-4. Open or reload Fluxer and press the gold aG button beside the message box. **First steps** lets you pick what you want.
+Download **`aGolden-for-Fluxer-….zip`** from the [latest release](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) and unzip it into a folder you keep.
+
+### In the Fluxer desktop app (Windows)
+
+1. Quit Fluxer: right-click its icon beside the clock and choose Quit.
+2. Double-click `Install in Fluxer.cmd` in that folder. Windows may ask first, because the file came from the internet; it is plain text, so you can read it before you run it.
+3. Open or reload Fluxer and press the gold aG button beside the message box. **First steps** lets you pick what you want.
+
+A Fluxer update takes the plugins out again. `Open Fluxer with plugins.cmd` puts them back and opens Fluxer: make a shortcut to it and start Fluxer with that. It is in `aGolden\aGoldenForFluxer` in your user folder.
+
+Fluxer's own files stay as they are: only its `app.asar` gets another name while the plugins are in.
+
+### In a browser
+
+1. Open `chrome://extensions` (Edge: `edge://extensions`) and switch on **Developer mode**.
+2. Press **Load unpacked** and choose the folder that has `manifest.json` in it.
+3. Open or reload Fluxer and press the gold aG button beside the message box. **First steps** lets you pick what you want.
 
 It works on fluxer.com. For your own Fluxer server: right-click the extension's icon → Options → **Add your own server**; your browser asks first.
 
-To update: unzip the new version over the same folder and press ⟳ on the extensions page. Your settings stay.
+To update: do the same with the new version (in a browser: unzip it over the same folder and press ⟳ on the extensions page). Your settings stay.
 
 ## The plugins
 
-25 plugins are in the plugin store inside the menu. They come with the extension, so adding one needs no internet, and each starts with its options switched off.
+25 plugins are in the plugin store inside the menu. They come with the download, so adding one needs no internet, and each starts with its options switched off.
 
 ### Pictures and GIFs
 
@@ -128,7 +141,11 @@ To update: unzip the new version over the same folder and press ⟳ on the exten
   - Each line: Show, In More, Hidden, or your own name
   - Per menu: person, message, channel, server
 
-A newer copy of a plugin comes only when you press **Check for updates**, and only if it is exactly the file in this repository's list (SHA-256). Your browser wants one more switch for that, **Allow user scripts** on the extension's page.
+A newer copy of a plugin comes only when you press **Check for updates**, and only if it is exactly the file in this repository's list (SHA-256). A browser wants one more switch for that and for your own plugins, **Allow user scripts** on the extension's page.
+
+### Your own plugins
+
+You can add plugins that you or others wrote: aG menu → **Plugin store** → **Your own plugins…** → **Add a plugin file…**. You see its name and its code first, and it starts switched off. Such a plugin can read what you see in Fluxer, act as you there and go online by itself, so add only what you trust. [PLUGINS.md](PLUGINS.md) (in English) shows how to make one.
 
 ## Good to know
 
@@ -138,13 +155,13 @@ A newer copy of a plugin comes only when you press **Check for updates**, and on
 
 ## Where it keeps things
 
-In this browser, in the extension's own storage: settings, favourites, kept messages and your keys. The keys aren't encrypted there, so anyone who can use your browser profile could read them.
+In the desktop app: the file `settings.json` in `aGolden\aGoldenForFluxer` in your user folder. In a browser: the extension's own storage. It holds settings, favourites, kept messages, your own plugins and your keys. The keys aren't encrypted there, so anyone who can use your computer account or browser profile could read them.
 
 **Settings → Back up and restore** puts everything except the keys in one file in your Downloads.
 
 ## What it sends over the internet
 
-By itself, nothing. Each place below is switched off until you allow it, and your browser asks too:
+By itself, nothing. Each place below is switched off until you allow it, and you are asked once more:
 
 | | | |
 |---|---|---|
@@ -155,13 +172,13 @@ By itself, nothing. Each place below is switched off until you allow it, and you
 
 What a plugin does in Fluxer (read a channel's pictures, open the audit log, move someone in voice, add an emoji) goes to the Fluxer server you are on, as you, when you ask for it or when an option you switched on needs it.
 
-Your settings, favourites and keys stay in this extension on this computer. Nothing is sent to the maker, and there are no logs, ads or statistics.
+Your settings, favourites and keys stay on this computer. Nothing is sent to the maker, and there are no logs, ads or statistics.
 
 <a id="check"></a>
 
 ## Checking it yourself
 
-- **The code** is all here: `extension/` is exactly what you load, `store/` is what the plugin store reads.
+- **The code** is all here: `extension/` is exactly what you load, `desktop/` is what puts it into the desktop app, `store/` is what the plugin store reads.
 
 - **Built by GitHub:** GitHub Actions makes every release from this code ([`build.yml`](.github/workflows/build.yml)); nothing is uploaded by hand. It also signs a record of it, which the [GitHub CLI](https://cli.github.com) checks:
 
@@ -173,7 +190,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 ## Removing it
 
-**Settings → Danger zone → Forget everything** empties what it keeps. Then press **Remove** on your browser's extensions page and delete the folder.
+**Settings → Danger zone → Forget everything** empties what it keeps. Then, in the desktop app: quit Fluxer, double-click `Remove from Fluxer.cmd` and delete the `aGolden\aGoldenForFluxer` folder. In a browser: press **Remove** on the extensions page and delete the folder.
 
 ## Notes
 

@@ -1,8 +1,8 @@
-<!-- source-sha256: fc0513c6323fed2c5b0225ad7894a0366a2ff4845cbd28ce4c557fca1990bc15 -->
+<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
 
 # aGolden for Fluxer
 
-Tarayıcınızda Fluxer için eklentiler: daha büyük bir GIF seçici, medya görüntüleyici, çeviri, sohbet özetleri, tüm sunucularınızın emojileri ve çıkartmaları tek yerde, sunucu araçları ve eğlenceli GIF'ler. Mesaj kutusunun yanındaki altın renkli aG düğmesi menüyü açar.
+Fluxer'ın masaüstü uygulaması ve tarayıcınız için eklentiler: daha büyük bir GIF seçici, medya görüntüleyici, çeviri, sohbet özetleri, tüm sunucularınızın emojileri ve çıkartmaları tek yerde, sunucu araçları ve eğlenceli GIF'ler. Mesaj kutusunun yanındaki altın renkli aG düğmesi menüyü açar.
 
 Ücretsiz ve açık kaynak. İndirilen dosyayı GitHub bu depodaki koddan oluşturur ve bunu kendiniz kontrol edebilirsiniz (bkz. [Kendiniz kontrol edin](#check)).
 
@@ -12,7 +12,7 @@ Tarayıcınızda Fluxer için eklentiler: daha büyük bir GIF seçici, medya g�
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-15 dil: menü, eklenti mağazası ve uzantının sayfası. Eklentilerin kendi ekranları şimdilik İngilizce. İngilizce dışındakiler bir yapay zekâ ile çevrildi, bir satır biraz katı gelebilir: düzeltmeler memnuniyetle karşılanır (bir sorun kaydı açın).
+15 dil: menü, eklenti mağazası ve ayarlar sayfası. Eklentilerin kendi ekranları şimdilik İngilizce. İngilizce dışındakiler bir yapay zekâ ile çevrildi, bir satır biraz katı gelebilir: düzeltmeler memnuniyetle karşılanır (bir sorun kaydı açın).
 
 ## Özel teşekkürler
 
@@ -33,20 +33,33 @@ Tarayıcınızda Fluxer için eklentiler: daha büyük bir GIF seçici, medya g�
 
 ## Kurulum
 
-Bilgisayarda Chrome, Edge, Brave, Opera ve Vivaldi'de çalışır (Chromium 120 veya daha yeni). Firefox'ta ve Fluxer'ın kendi masaüstü ya da telefon uygulamasında çalışmaz.
+**Windows'taki Fluxer masaüstü uygulamasında** ve bilgisayarda **Chrome, Edge, Brave, Opera ve Vivaldi**'de çalışır (Chromium 120 veya daha yeni). İkisi için tek indirme. Firefox'ta ve telefon uygulamasında çalışmaz; Mac veya Linux masaüstü uygulamasında denenmedi.
 
-1. [En son sürümden](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) **`aGolden-for-Fluxer-….zip`** dosyasını indirin ve saklayacağınız bir klasöre çıkarın.
-2. `chrome://extensions` (Edge: `edge://extensions`) sayfasını açın ve **Geliştirici modu**nu açın.
-3. **Paketlenmemiş öğe yükle**ye basın ve içinde `manifest.json` olan klasörü seçin.
-4. Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. **İlk adımlar** ne istediğinizi seçmenizi sağlar.
+[En son sürümden](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) **`aGolden-for-Fluxer-….zip`** dosyasını indirin ve saklayacağınız bir klasöre çıkarın.
+
+### Fluxer masaüstü uygulamasında (Windows)
+
+1. Fluxer'dan çıkın: saatin yanındaki simgesine sağ tıklayıp Çıkış'ı seçin.
+2. O klasördeki `Install in Fluxer.cmd` dosyasına çift tıklayın. Dosya internetten geldiği için Windows önce sorabilir; düz metindir, çalıştırmadan önce okuyabilirsiniz.
+3. Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. **İlk adımlar** ne istediğinizi seçmenizi sağlar.
+
+Bir Fluxer güncellemesi eklentileri yeniden çıkarır. `Open Fluxer with plugins.cmd` onları geri koyar ve Fluxer'ı açar: ona bir kısayol yapın ve Fluxer'ı onunla açın. Kullanıcı klasörünüzdeki `aGolden\aGoldenForFluxer` içindedir.
+
+Fluxer'ın kendi dosyaları olduğu gibi kalır: eklentiler içerideyken yalnızca `app.asar` başka bir ad taşır.
+
+### Tarayıcıda
+
+1. `chrome://extensions` (Edge: `edge://extensions`) sayfasını açın ve **Geliştirici modu**nu açın.
+2. **Paketlenmemiş öğe yükle**ye basın ve içinde `manifest.json` olan klasörü seçin.
+3. Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. **İlk adımlar** ne istediğinizi seçmenizi sağlar.
 
 fluxer.com'da çalışır. Kendi Fluxer sunucunuz için: uzantının simgesine sağ tıklayın → Seçenekler → **Kendi sunucunu ekle**; tarayıcınız önce sorar.
 
-Güncellemek için: yeni sürümü aynı klasöre çıkarın ve uzantılar sayfasında ⟳ düğmesine basın. Ayarlarınız kalır.
+Güncellemek için: yeni sürümle aynısını yapın (tarayıcıda: aynı klasöre çıkarın ve uzantılar sayfasında ⟳ düğmesine basın). Ayarlarınız kalır.
 
 ## Eklentiler
 
-Menüdeki eklenti mağazasında 25 eklenti var. Uzantıyla birlikte gelirler, bu yüzden eklemek internet gerektirmez ve her biri seçenekleri kapalı başlar.
+Menüdeki eklenti mağazasında 25 eklenti var. İndirmeyle birlikte gelirler, bu yüzden eklemek internet gerektirmez ve her biri seçenekleri kapalı başlar.
 
 ### Resimler ve GIF'ler
 
@@ -130,7 +143,11 @@ Menüdeki eklenti mağazasında 25 eklenti var. Uzantıyla birlikte gelirler, bu
   - Her satır: Göster, Diğer'de, Gizli ya da kendi verdiğin ad
   - Her menü için: kişi, mesaj, kanal, sunucu
 
-Bir eklentinin daha yeni kopyası yalnızca **Güncellemeleri denetle** düğmesine bastığınızda ve yalnızca bu deponun listesindeki dosyanın tam olarak aynısıysa (SHA-256) gelir. Tarayıcınız bunun için uzantının sayfasında bir anahtar daha ister: **Kullanıcı komut dosyalarına izin ver** (Allow user scripts).
+Bir eklentinin daha yeni kopyası yalnızca **Güncellemeleri denetle** düğmesine bastığınızda ve yalnızca bu deponun listesindeki dosyanın tam olarak aynısıysa (SHA-256) gelir. Bir tarayıcı bunun ve kendi eklentileriniz için uzantının sayfasında bir anahtar daha ister: **Kullanıcı komut dosyalarına izin ver** (Allow user scripts).
+
+### Kendi eklentilerin
+
+Sizin veya başkalarının yazdığı eklentileri ekleyebilirsiniz: aG menüsü → **Eklenti mağazası** → **Kendi eklentilerin…** → **Eklenti dosyası ekle…**. Önce adını ve kodunu görürsünüz ve kapalı başlar. Böyle bir eklenti Fluxer'da gördüklerinizi okuyabilir, orada sizin adınıza davranabilir ve kendisi internete bağlanabilir; bu yüzden yalnızca güvendiğinizi ekleyin. Nasıl yapılacağını [PLUGINS.md](PLUGINS.md) (İngilizce) gösterir.
 
 ## Bilmekte fayda var
 
@@ -140,13 +157,13 @@ Bir eklentinin daha yeni kopyası yalnızca **Güncellemeleri denetle** düğmes
 
 ## Verileri nerede saklar
 
-Bu tarayıcıda, uzantının kendi alanında: ayarlar, favoriler, saklanan mesajlar ve anahtarlarınız. Anahtarlar orada şifrelenmez; tarayıcı profilinizi kullanabilen biri onları okuyabilir.
+Masaüstü uygulamasında: kullanıcı klasörünüzdeki `aGolden\aGoldenForFluxer` içinde `settings.json` dosyası. Tarayıcıda: uzantının kendi alanı. Ayarlar, favoriler, saklanan mesajlar, kendi eklentileriniz ve anahtarlarınız oradadır. Anahtarlar orada şifrelenmez; bilgisayar hesabınızı veya tarayıcı profilinizi kullanabilen biri onları okuyabilir.
 
 **Ayarlar → Yedekle ve geri yükle** anahtarlar dışındaki her şeyi İndirilenler klasöründe tek bir dosyaya koyar.
 
 ## İnternet üzerinden ne gönderir
 
-Kendiliğinden hiçbir şey. Aşağıdaki her yer siz izin verene kadar kapalıdır ve tarayıcınız da sorar:
+Kendiliğinden hiçbir şey. Aşağıdaki her yer siz izin verene kadar kapalıdır ve size bir kez daha sorulur:
 
 | | | |
 |---|---|---|
@@ -157,13 +174,13 @@ Kendiliğinden hiçbir şey. Aşağıdaki her yer siz izin verene kadar kapalıd
 
 Bir eklentinin Fluxer'da yaptığı şey (bir kanalın resimlerini okumak, denetim kaydını açmak, birini seste taşımak, emoji eklemek), siz istediğinizde veya açtığınız bir seçenek gerektirdiğinde, sizin adınıza bulunduğunuz Fluxer sunucusuna gider.
 
-Ayarların, favorilerin ve anahtarların bu bilgisayarda, bu uzantıda kalır. Yapımcıya hiçbir şey gönderilmez; günlük, reklam ya da istatistik yoktur.
+Ayarların, favorilerin ve anahtarların bu bilgisayarda kalır. Yapımcıya hiçbir şey gönderilmez; günlük, reklam ya da istatistik yoktur.
 
 <a id="check"></a>
 
 ## Kendiniz kontrol edin
 
-- **Kod** tümüyle burada: `extension/` tam olarak yüklediğiniz şeydir, `store/` eklenti mağazasının okuduğu şeydir.
+- **Kod** tümüyle burada: `extension/` tam olarak yüklediğiniz şeydir, `desktop/` onu masaüstü uygulamasına koyan kısımdır, `store/` eklenti mağazasının okuduğu şeydir.
 
 - **GitHub tarafından oluşturulur:** GitHub Actions her sürümü bu koddan yapar ([`build.yml`](.github/workflows/build.yml)); hiçbir şey elle yüklenmez. Ayrıca [GitHub CLI](https://cli.github.com) ile kontrol edilen bir kaydı imzalar:
 
@@ -175,7 +192,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 ## Kaldırma
 
-**Ayarlar → Tehlikeli bölge → Her şeyi unut** sakladıklarını boşaltır. Sonra tarayıcınızın uzantılar sayfasında **Kaldır**a basın ve klasörü silin.
+**Ayarlar → Tehlikeli bölge → Her şeyi unut** sakladıklarını boşaltır. Sonra masaüstü uygulamasında: Fluxer'dan çıkın, `Remove from Fluxer.cmd` dosyasına çift tıklayın ve `aGolden\aGoldenForFluxer` klasörünü silin. Tarayıcıda: uzantılar sayfasında **Kaldır**a basın ve klasörü silin.
 
 ## Notlar
 

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "aGolden for Fluxer",
   "version": "1.0.0",
-  "description": "A menu and 25 plugins for Fluxer in your browser. Everything is off until you switch it on.",
+  "description": "A menu and 25 plugins for Fluxer . Everything is off until you switch it on.",
   "minimum_chrome_version": "120",
   "icons": {
     "16": "icons/16.png",

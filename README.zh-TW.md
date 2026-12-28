@@ -1,8 +1,8 @@
-<!-- source-sha256: fc0513c6323fed2c5b0225ad7894a0366a2ff4845cbd28ce4c557fca1990bc15 -->
+<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
 
 # aGolden for Fluxer
 
-在瀏覽器裡使用的 Fluxer 外掛：更大的 GIF 選擇器、媒體檢視器、翻譯、聊天摘要、集中顯示所有伺服器的表情符號和貼圖、伺服器工具和趣味 GIF。按訊息框旁邊的金色 aG 按鈕即可開啟選單。
+用於 Fluxer 桌面應用程式和瀏覽器的外掛：更大的 GIF 選擇器、媒體檢視器、翻譯、聊天摘要、集中顯示所有伺服器的表情符號和貼圖、伺服器工具和趣味 GIF。按訊息框旁邊的金色 aG 按鈕即可開啟選單。
 
 免費且開源。下載檔案由 GitHub 以本儲存庫的程式碼建置，您可以自行驗證（見[自行驗證](#check)）。
 
@@ -12,7 +12,7 @@
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-15 種語言：選單、外掛商店和擴充功能的頁面。外掛自己的畫面目前是英文。除英文外都由 AI 翻譯，個別句子可能有些生硬：歡迎指正（請開 issue）。
+15 種語言：選單、外掛商店和設定頁面。外掛自己的畫面目前是英文。除英文外都由 AI 翻譯，個別句子可能有些生硬：歡迎指正（請開 issue）。
 
 ## 特別感謝
 
@@ -33,20 +33,33 @@
 
 ## 安裝
 
-適用於電腦上的 Chrome、Edge、Brave、Opera 和 Vivaldi（Chromium 120 或更新）。不適用於 Firefox，也不適用於 Fluxer 自己的桌面或手機應用程式。
+適用於 **Windows 上的 Fluxer 桌面應用程式**，以及電腦上的 **Chrome、Edge、Brave、Opera 和 Vivaldi**（Chromium 120 或更新）。兩者用同一個下載。不適用於 Firefox 和手機應用程式；未在 Mac 或 Linux 的桌面應用程式中試過。
 
-1. 從[最新版本](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest)下載 **`aGolden-for-Fluxer-….zip`**，解壓縮到一個您會保留的資料夾。
-2. 開啟 `chrome://extensions`（Edge：`edge://extensions`），開啟**開發人員模式**。
-3. 按**載入未封裝項目**，選擇包含 `manifest.json` 的資料夾。
-4. 開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在**第一步**裡選擇您想要的內容。
+從[最新版本](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest)下載 **`aGolden-for-Fluxer-….zip`**，解壓縮到一個您會保留的資料夾。
+
+### 在 Fluxer 桌面應用程式中（Windows）
+
+1. 結束 Fluxer：在時鐘旁的圖示上按右鍵，選擇結束。
+2. 按兩下該資料夾裡的 `Install in Fluxer.cmd`。檔案來自網際網路，Windows 可能會先詢問；它是純文字，您可以先讀一遍再執行。
+3. 開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在**第一步**裡選擇您想要的內容。
+
+Fluxer 更新後會把外掛去掉。`Open Fluxer with plugins.cmd` 會把它們放回去並開啟 Fluxer：請為它建立捷徑，用它開啟 Fluxer。它在您使用者資料夾的 `aGolden\aGoldenForFluxer` 裡。
+
+Fluxer 自己的檔案保持原樣：只有 `app.asar` 在外掛裝入期間換了名字。
+
+### 在瀏覽器中
+
+1. 開啟 `chrome://extensions`（Edge：`edge://extensions`），開啟**開發人員模式**。
+2. 按**載入未封裝項目**，選擇包含 `manifest.json` 的資料夾。
+3. 開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在**第一步**裡選擇您想要的內容。
 
 可在 fluxer.com 使用。如果是您自己的 Fluxer 伺服器：在擴充功能圖示上按右鍵 → 選項 → **新增你自己的伺服器**；瀏覽器會先詢問。
 
-更新方法：把新版本解壓縮到同一個資料夾，在擴充功能頁面按 ⟳。您的設定會保留。
+更新方法：用新版本再做一遍同樣的步驟（在瀏覽器中：解壓縮到同一個資料夾，在擴充功能頁面按 ⟳）。您的設定會保留。
 
 ## 外掛
 
-選單裡的外掛商店有 25 個外掛。它們隨擴充功能一起提供，新增時不需要連線，每個外掛開始時選項都是關閉的。
+選單裡的外掛商店有 25 個外掛。它們隨下載一起提供，新增時不需要連線，每個外掛開始時選項都是關閉的。
 
 ### 圖片與 GIF
 
@@ -130,7 +143,11 @@
   - 每一項：顯示、放入「更多」、隱藏，或自訂名稱
   - 每個選單：成員、訊息、頻道、伺服器
 
-只有當您按下**檢查更新**，而且檔案與本儲存庫清單中的完全一致（SHA-256）時，才會取得外掛的新版本。為此瀏覽器還需要您在擴充功能頁面開啟**允許使用者指令碼**（Allow user scripts）。
+只有當您按下**檢查更新**，而且檔案與本儲存庫清單中的完全一致（SHA-256）時，才會取得外掛的新版本。為此以及為了您自己的外掛，瀏覽器還需要您在擴充功能頁面開啟**允許使用者指令碼**（Allow user scripts）。
+
+### 你自己的外掛
+
+您可以新增自己或別人寫的外掛：aG 選單 → **外掛商店** → **你自己的外掛…** → **新增外掛檔案…**。您會先看到它的名稱和程式碼，它開始時是關閉的。這樣的外掛可以讀取您在 Fluxer 中看到的內容、以您的身分操作並自行連線，所以請只新增您信任的。[PLUGINS.md](PLUGINS.md)（英文）介紹如何製作。
 
 ## 須知
 
@@ -140,13 +157,13 @@
 
 ## 資料存放位置
 
-存放在此瀏覽器中擴充功能自己的儲存空間：設定、收藏、保留的訊息和您的金鑰。金鑰在那裡沒有加密，能使用您瀏覽器設定檔的人可能讀到它們。
+在桌面應用程式中：您使用者資料夾 `aGolden\aGoldenForFluxer` 裡的 `settings.json` 檔案。在瀏覽器中：擴充功能自己的儲存空間。其中有設定、收藏、保留的訊息、您自己的外掛和您的金鑰。金鑰在那裡沒有加密，能使用您電腦帳戶或瀏覽器設定檔的人可能讀到它們。
 
 **設定 → 備份與還原**會把除金鑰外的所有內容存成下載資料夾中的一個檔案。
 
 ## 它透過網路傳送什麼
 
-不會自行傳送任何內容。以下每一處在您允許之前都是關閉的，瀏覽器也會詢問：
+不會自行傳送任何內容。以下每一處在您允許之前都是關閉的，允許時會再詢問一次：
 
 | | | |
 |---|---|---|
@@ -157,13 +174,13 @@
 
 外掛在 Fluxer 中做的事（讀取頻道的圖片、開啟稽核記錄、在語音中移動某人、新增表情符號）會在您要求時，或您開啟的選項需要時，以您的身分傳送到您所在的 Fluxer 伺服器。
 
-你的設定、收藏和金鑰都留在這台電腦的此擴充功能中。不會傳送任何內容給製作者，也沒有記錄、廣告或統計。
+你的設定、收藏和金鑰都留在這台電腦上。不會傳送任何內容給製作者，也沒有記錄、廣告或統計。
 
 <a id="check"></a>
 
 ## 自行驗證
 
-- **程式碼**全部在這裡：`extension/` 就是您載入的內容，`store/` 是外掛商店讀取的內容。
+- **程式碼**全部在這裡：`extension/` 就是您載入的內容，`desktop/` 是把它放進桌面應用程式的部分，`store/` 是外掛商店讀取的內容。
 
 - **由 GitHub 建置：** 每個版本都由 GitHub Actions 以這些程式碼製作（[`build.yml`](.github/workflows/build.yml)）；沒有任何手動上傳。它還會簽署一份記錄，可用 [GitHub CLI](https://cli.github.com) 驗證：
 
@@ -175,7 +192,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 ## 移除它
 
-**設定 → 危險區域 → 清除全部**會清空它保存的內容。然後在瀏覽器的擴充功能頁面按**移除**，並刪除該資料夾。
+**設定 → 危險區域 → 清除全部**會清空它保存的內容。然後，在桌面應用程式中：結束 Fluxer，按兩下 `Remove from Fluxer.cmd`，並刪除 `aGolden\aGoldenForFluxer` 資料夾。在瀏覽器中：在擴充功能頁面按**移除**，並刪除該資料夾。
 
 ## 備註
 

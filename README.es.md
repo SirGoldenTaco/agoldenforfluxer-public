@@ -1,8 +1,8 @@
-<!-- source-sha256: fc0513c6323fed2c5b0225ad7894a0366a2ff4845cbd28ce4c557fca1990bc15 -->
+<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
 
 # aGolden for Fluxer
 
-Plugins para Fluxer en tu navegador: un selector de GIF más grande, un visor de medios, traducción, resúmenes del chat, los emojis y stickers de todos tus servidores en un solo lugar, herramientas de servidor y GIF divertidos. Un botón dorado aG junto al cuadro de mensaje abre el menú.
+Plugins para Fluxer para su aplicación de escritorio y para tu navegador: un selector de GIF más grande, un visor de medios, traducción, resúmenes del chat, los emojis y stickers de todos tus servidores en un solo lugar, herramientas de servidor y GIF divertidos. Un botón dorado aG junto al cuadro de mensaje abre el menú.
 
 Gratis y de código abierto. GitHub crea la descarga a partir del código de este repositorio, y puedes comprobarlo tú mismo (ver [Compruébalo tú mismo](#check)).
 
@@ -12,7 +12,7 @@ Gratis y de código abierto. GitHub crea la descarga a partir del código de est
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-15 idiomas: el menú, la tienda de plugins y la página de la extensión. Las pantallas propias de los plugins están en inglés por ahora. Todo menos el inglés se tradujo con una IA, así que alguna línea puede sonar algo rígida: se agradecen correcciones (abre una incidencia).
+15 idiomas: el menú, la tienda de plugins y la página de ajustes. Las pantallas propias de los plugins están en inglés por ahora. Todo menos el inglés se tradujo con una IA, así que alguna línea puede sonar algo rígida: se agradecen correcciones (abre una incidencia).
 
 ## Agradecimientos especiales
 
@@ -33,20 +33,33 @@ Gratis y de código abierto. GitHub crea la descarga a partir del código de est
 
 ## Instalar
 
-Funciona en Chrome, Edge, Brave, Opera y Vivaldi en un ordenador (Chromium 120 o posterior). No en Firefox, ni en la aplicación de escritorio o de móvil de Fluxer.
+Funciona en la **aplicación de escritorio de Fluxer en Windows** y en **Chrome, Edge, Brave, Opera y Vivaldi** en un ordenador (Chromium 120 o posterior). Es una sola descarga para ambos. No en Firefox ni en la aplicación de móvil, y sin probar en la de escritorio en Mac o Linux.
 
-1. Descarga **`aGolden-for-Fluxer-….zip`** de la [última versión](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) y descomprímelo en una carpeta que vayas a conservar.
-2. Abre `chrome://extensions` (Edge: `edge://extensions`) y activa el **Modo de desarrollador**.
-3. Pulsa **Cargar descomprimida** y elige la carpeta que contiene `manifest.json`.
-4. Abre o recarga Fluxer y pulsa el botón dorado aG junto al cuadro de mensaje. **Primeros pasos** te deja elegir lo que quieres.
+Descarga **`aGolden-for-Fluxer-….zip`** de la [última versión](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) y descomprímelo en una carpeta que vayas a conservar.
+
+### En la aplicación de escritorio de Fluxer (Windows)
+
+1. Cierra Fluxer: clic derecho en su icono junto al reloj y elige Salir.
+2. Haz doble clic en `Install in Fluxer.cmd` en esa carpeta. Puede que Windows pregunte antes, porque el archivo viene de internet; es texto simple, así que puedes leerlo antes de ejecutarlo.
+3. Abre o recarga Fluxer y pulsa el botón dorado aG junto al cuadro de mensaje. **Primeros pasos** te deja elegir lo que quieres.
+
+Una actualización de Fluxer vuelve a quitar los plugins. `Open Fluxer with plugins.cmd` los pone otra vez y abre Fluxer: crea un acceso directo y abre Fluxer con él. Está en `aGolden\aGoldenForFluxer`, en tu carpeta de usuario.
+
+Los archivos de Fluxer se quedan como están: solo `app.asar` tiene otro nombre mientras los plugins están puestos.
+
+### En un navegador
+
+1. Abre `chrome://extensions` (Edge: `edge://extensions`) y activa el **Modo de desarrollador**.
+2. Pulsa **Cargar descomprimida** y elige la carpeta que contiene `manifest.json`.
+3. Abre o recarga Fluxer y pulsa el botón dorado aG junto al cuadro de mensaje. **Primeros pasos** te deja elegir lo que quieres.
 
 Funciona en fluxer.com. Para tu propio servidor de Fluxer: clic derecho en el icono de la extensión → Opciones → **Añadir tu propio servidor**; tu navegador pregunta antes.
 
-Para actualizar: descomprime la nueva versión en la misma carpeta y pulsa ⟳ en la página de extensiones. Tus ajustes se quedan.
+Para actualizar: haz lo mismo con la nueva versión (en un navegador: descomprímela en la misma carpeta y pulsa ⟳ en la página de extensiones). Tus ajustes se quedan.
 
 ## Los plugins
 
-Hay 25 plugins en la tienda, dentro del menú. Vienen con la extensión, así que añadir uno no necesita internet, y cada uno empieza con sus opciones desactivadas.
+Hay 25 plugins en la tienda, dentro del menú. Vienen con la descarga, así que añadir uno no necesita internet, y cada uno empieza con sus opciones desactivadas.
 
 ### Imágenes y GIF
 
@@ -130,7 +143,11 @@ Hay 25 plugins en la tienda, dentro del menú. Vienen con la extensión, así qu
   - Cada línea: Mostrar, En Más, Oculta o tu propio nombre
   - Por menú: persona, mensaje, canal, servidor
 
-Una copia más nueva de un plugin solo llega cuando pulsas **Buscar actualizaciones**, y solo si es exactamente el archivo de la lista de este repositorio (SHA-256). Tu navegador pide para eso un interruptor más, **Permitir scripts de usuario** (Allow user scripts), en la página de la extensión.
+Una copia más nueva de un plugin solo llega cuando pulsas **Buscar actualizaciones**, y solo si es exactamente el archivo de la lista de este repositorio (SHA-256). Un navegador pide para eso, y para tus propios plugins, un interruptor más, **Permitir scripts de usuario** (Allow user scripts), en la página de la extensión.
+
+### Tus propios plugins
+
+Puedes añadir plugins escritos por ti o por otros: menú aG → **Tienda de plugins** → **Tus propios plugins…** → **Añadir un archivo de plugin…**. Primero ves su nombre y su código, y empieza desactivado. Un plugin así puede leer lo que ves en Fluxer, actuar allí como si fueras tú y conectarse por su cuenta, así que añade solo lo que te merezca confianza. [PLUGINS.md](PLUGINS.md) (en inglés) explica cómo hacer uno.
 
 ## Conviene saber
 
@@ -140,13 +157,13 @@ Una copia más nueva de un plugin solo llega cuando pulsas **Buscar actualizacio
 
 ## Dónde guarda las cosas
 
-En este navegador, en el espacio propio de la extensión: ajustes, favoritos, mensajes guardados y tus claves. Las claves no están cifradas ahí, así que quien pueda usar tu perfil del navegador podría leerlas.
+En la aplicación de escritorio: el archivo `settings.json` en `aGolden\aGoldenForFluxer`, en tu carpeta de usuario. En un navegador: el espacio propio de la extensión. Guarda ajustes, favoritos, mensajes guardados, tus propios plugins y tus claves. Las claves no están cifradas ahí, así que quien pueda usar tu cuenta del ordenador o tu perfil del navegador podría leerlas.
 
 **Ajustes → Copia y restauración** pone todo menos las claves en un solo archivo en tus Descargas.
 
 ## Lo que envía por internet
 
-Por sí solo, nada. Cada lugar de abajo está desactivado hasta que lo permitas, y tu navegador también pregunta:
+Por sí solo, nada. Cada lugar de abajo está desactivado hasta que lo permitas, y se te pregunta una vez más:
 
 | | | |
 |---|---|---|
@@ -157,13 +174,13 @@ Por sí solo, nada. Cada lugar de abajo está desactivado hasta que lo permitas,
 
 Lo que un plugin hace en Fluxer (leer las imágenes de un canal, abrir el registro de auditoría, mover a alguien en voz, añadir un emoji) va al servidor de Fluxer en el que estás, en tu nombre, cuando lo pides o cuando lo necesita una opción que activaste.
 
-Tus ajustes, favoritos y claves se quedan en esta extensión, en este ordenador. No se envía nada al creador, y no hay registros, anuncios ni estadísticas.
+Tus ajustes, favoritos y claves se quedan en este ordenador. No se envía nada al creador, y no hay registros, anuncios ni estadísticas.
 
 <a id="check"></a>
 
 ## Compruébalo tú mismo
 
-- **El código** está todo aquí: `extension/` es exactamente lo que cargas, `store/` es lo que lee la tienda de plugins.
+- **El código** está todo aquí: `extension/` es exactamente lo que cargas, `desktop/` es lo que lo pone en la aplicación de escritorio, `store/` es lo que lee la tienda de plugins.
 
 - **Creado por GitHub:** GitHub Actions hace cada versión a partir de este código ([`build.yml`](.github/workflows/build.yml)); nada se sube a mano. También firma un registro, que se comprueba con la [CLI de GitHub](https://cli.github.com):
 
@@ -175,7 +192,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 ## Eliminarlo
 
-**Ajustes → Zona de peligro → Olvidar todo** vacía lo que guarda. Después pulsa **Quitar** en la página de extensiones de tu navegador y borra la carpeta.
+**Ajustes → Zona de peligro → Olvidar todo** vacía lo que guarda. Después, en la aplicación de escritorio: cierra Fluxer, haz doble clic en `Remove from Fluxer.cmd` y borra la carpeta `aGolden\aGoldenForFluxer`. En un navegador: pulsa **Quitar** en la página de extensiones y borra la carpeta.
 
 ## Notas
 

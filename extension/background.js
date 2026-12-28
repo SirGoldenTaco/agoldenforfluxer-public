@@ -2,7 +2,7 @@
  * search, a translation), and only what you switched on: each site is a browser permission of its own, off at first. */
 "use strict";
 self.AGFX = { native: {} };
-importScripts("native/shared.js", "native/plugins.js", "native/store.js");
+importScripts("native/shared.js", "native/plugins.js", "native/store.js", "native/own.js");
 
 const OWN_SITES = ["https://fluxer.com", "https://web.fluxer.app"];
 chrome.runtime.onMessage.addListener((msg, sender, send) => {
@@ -30,6 +30,8 @@ async function handle({ kind, payload }, page) {
     }
     // only the extension's own page: your own Fluxer servers
     if (kind === "servers" && page) return await AGFX.servers(payload || {});
+    // and your own plugins: a file is added there, never from Fluxer's page
+    if (kind === "own" && page) return await AGFX.own(payload || {});
     throw new Error("unknown request");
 }
 

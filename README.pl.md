@@ -1,8 +1,8 @@
-<!-- source-sha256: fc0513c6323fed2c5b0225ad7894a0366a2ff4845cbd28ce4c557fca1990bc15 -->
+<!-- source-sha256: fe7a200c410313ad4f9ad60f7bddb001bf7987b8da3d353d52be63210bdf6b1d -->
 
 # aGolden for Fluxer
 
-Wtyczki do Fluxera w Twojej przeglądarce: większy wybór GIF-ów, przeglądarka multimediów, tłumaczenie, streszczenia czatu, emoji i naklejki ze wszystkich Twoich serwerów w jednym miejscu, narzędzia serwerowe i zabawne GIF-y. Złoty przycisk aG obok pola wiadomości otwiera menu.
+Wtyczki do Fluxera w jego aplikacji na komputer i w Twojej przeglądarce: większy wybór GIF-ów, przeglądarka multimediów, tłumaczenie, streszczenia czatu, emoji i naklejki ze wszystkich Twoich serwerów w jednym miejscu, narzędzia serwerowe i zabawne GIF-y. Złoty przycisk aG obok pola wiadomości otwiera menu.
 
 Darmowe i open source. GitHub buduje plik do pobrania z kodu w tym repozytorium i możesz to sam sprawdzić (zobacz [Sprawdź to samodzielnie](#check)).
 
@@ -12,7 +12,7 @@ Darmowe i open source. GitHub buduje plik do pobrania z kodu w tym repozytorium 
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-15 języków: menu, sklep z wtyczkami i strona rozszerzenia. Własne ekrany wtyczek są na razie po angielsku. Wszystko poza angielskim przetłumaczyła AI, więc jakiś wiersz może brzmieć trochę sztywno: poprawki mile widziane (otwórz zgłoszenie).
+15 języków: menu, sklep z wtyczkami i strona ustawień. Własne ekrany wtyczek są na razie po angielsku. Wszystko poza angielskim przetłumaczyła AI, więc jakiś wiersz może brzmieć trochę sztywno: poprawki mile widziane (otwórz zgłoszenie).
 
 ## Specjalne podziękowania
 
@@ -33,20 +33,33 @@ Darmowe i open source. GitHub buduje plik do pobrania z kodu w tym repozytorium 
 
 ## Instalacja
 
-Działa w Chrome, Edge, Brave, Operze i Vivaldi na komputerze (Chromium 120 lub nowszy). Nie działa w Firefoksie ani we własnej aplikacji Fluxera na komputer lub telefon.
+Działa w **aplikacji Fluxer na Windows** oraz w **Chrome, Edge, Brave, Operze i Vivaldi** na komputerze (Chromium 120 lub nowszy). Jeden plik do pobrania dla obu. Nie działa w Firefoksie ani w aplikacji na telefon, a w aplikacji na Maca i Linuksa nie było sprawdzane.
 
-1. Pobierz **`aGolden-for-Fluxer-….zip`** z [najnowszego wydania](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) i rozpakuj do folderu, który zachowasz.
-2. Otwórz `chrome://extensions` (Edge: `edge://extensions`) i włącz **Tryb dewelopera**.
-3. Naciśnij **Załaduj rozpakowane** i wybierz folder, w którym jest `manifest.json`.
-4. Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. **Pierwsze kroki** pozwala wybrać, co chcesz.
+Pobierz **`aGolden-for-Fluxer-….zip`** z [najnowszego wydania](https://github.com/SirGoldenTaco/agoldenforfluxer-public/releases/latest) i rozpakuj do folderu, który zachowasz.
+
+### W aplikacji Fluxer (Windows)
+
+1. Zamknij Fluxera: kliknij prawym przyciskiem jego ikonę obok zegara i wybierz Zakończ.
+2. Kliknij dwukrotnie `Install in Fluxer.cmd` w tym folderze. Windows może najpierw zapytać, bo plik pochodzi z internetu; to zwykły tekst, więc możesz go przeczytać przed uruchomieniem.
+3. Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. **Pierwsze kroki** pozwala wybrać, co chcesz.
+
+Aktualizacja Fluxera wyjmuje wtyczki. `Open Fluxer with plugins.cmd` wkłada je z powrotem i otwiera Fluxera: utwórz do niego skrót i otwieraj nim Fluxera. Plik jest w `aGolden\aGoldenForFluxer` w Twoim folderze użytkownika.
+
+Pliki samego Fluxera zostają bez zmian: tylko `app.asar` ma inną nazwę, dopóki wtyczki są włożone.
+
+### W przeglądarce
+
+1. Otwórz `chrome://extensions` (Edge: `edge://extensions`) i włącz **Tryb dewelopera**.
+2. Naciśnij **Załaduj rozpakowane** i wybierz folder, w którym jest `manifest.json`.
+3. Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. **Pierwsze kroki** pozwala wybrać, co chcesz.
 
 Działa na fluxer.com. Dla własnego serwera Fluxera: kliknij prawym ikonę rozszerzenia → Opcje → **Dodaj własny serwer**; przeglądarka najpierw zapyta.
 
-Aktualizacja: rozpakuj nową wersję do tego samego folderu i naciśnij ⟳ na stronie rozszerzeń. Twoje ustawienia zostają.
+Aktualizacja: zrób to samo z nową wersją (w przeglądarce: rozpakuj ją do tego samego folderu i naciśnij ⟳ na stronie rozszerzeń). Twoje ustawienia zostają.
 
 ## Wtyczki
 
-W sklepie w menu jest 25 wtyczek. Są już w rozszerzeniu, więc dodanie nie wymaga internetu, a każda zaczyna z wyłączonymi opcjami.
+W sklepie w menu jest 25 wtyczek. Są już w pobranym pliku, więc dodanie nie wymaga internetu, a każda zaczyna z wyłączonymi opcjami.
 
 ### Obrazy i GIF-y
 
@@ -130,7 +143,11 @@ W sklepie w menu jest 25 wtyczek. Są już w rozszerzeniu, więc dodanie nie wym
   - Każda pozycja: Pokaż, W Więcej, Ukryta lub własna nazwa
   - Dla każdego menu: osoba, wiadomość, kanał, serwer
 
-Nowsza kopia wtyczki przychodzi tylko po naciśnięciu **Sprawdź aktualizacje** i tylko wtedy, gdy jest dokładnie plikiem z listy tego repozytorium (SHA-256). Przeglądarka wymaga do tego jeszcze jednego przełącznika, **Zezwalaj na skrypty użytkownika** (Allow user scripts) na stronie rozszerzenia.
+Nowsza kopia wtyczki przychodzi tylko po naciśnięciu **Sprawdź aktualizacje** i tylko wtedy, gdy jest dokładnie plikiem z listy tego repozytorium (SHA-256). Przeglądarka wymaga do tego i do własnych wtyczek jeszcze jednego przełącznika, **Zezwalaj na skrypty użytkownika** (Allow user scripts) na stronie rozszerzenia.
+
+### Twoje własne wtyczki
+
+Możesz dodać wtyczki napisane przez Ciebie lub innych: menu aG → **Sklep z wtyczkami** → **Twoje własne wtyczki…** → **Dodaj plik wtyczki…**. Najpierw widzisz nazwę i kod, a wtyczka zaczyna wyłączona. Taka wtyczka może czytać to, co widzisz w Fluxerze, działać tam w Twoim imieniu i sama łączyć się z internetem, więc dodawaj tylko to, czemu ufasz. [PLUGINS.md](PLUGINS.md) (po angielsku) pokazuje, jak ją zrobić.
 
 ## Warto wiedzieć
 
@@ -140,13 +157,13 @@ Nowsza kopia wtyczki przychodzi tylko po naciśnięciu **Sprawdź aktualizacje**
 
 ## Gdzie przechowuje dane
 
-W tej przeglądarce, we własnej pamięci rozszerzenia: ustawienia, ulubione, zachowane wiadomości i Twoje klucze. Klucze nie są tam szyfrowane, więc ktoś, kto może używać Twojego profilu przeglądarki, mógłby je odczytać.
+W aplikacji na komputer: plik `settings.json` w `aGolden\aGoldenForFluxer` w Twoim folderze użytkownika. W przeglądarce: własna pamięć rozszerzenia. Są tam ustawienia, ulubione, zachowane wiadomości, Twoje własne wtyczki i Twoje klucze. Klucze nie są tam szyfrowane, więc ktoś, kto może używać Twojego konta na komputerze lub profilu przeglądarki, mógłby je odczytać.
 
 **Ustawienia → Kopia i przywracanie** zapisuje wszystko oprócz kluczy w jednym pliku w Pobranych.
 
 ## Co wysyła przez internet
 
-Samo z siebie nic. Każde miejsce poniżej jest wyłączone, dopóki na nie nie pozwolisz, a przeglądarka też pyta:
+Samo z siebie nic. Każde miejsce poniżej jest wyłączone, dopóki na nie nie pozwolisz, a zostaniesz zapytany jeszcze raz:
 
 | | | |
 |---|---|---|
@@ -157,13 +174,13 @@ Samo z siebie nic. Każde miejsce poniżej jest wyłączone, dopóki na nie nie 
 
 To, co wtyczka robi we Fluxerze (czyta obrazy z kanału, otwiera dziennik zdarzeń, przenosi kogoś na kanale głosowym, dodaje emoji), trafia w Twoim imieniu do serwera Fluxera, na którym jesteś, gdy o to poprosisz albo gdy potrzebuje tego włączona opcja.
 
-Twoje ustawienia, ulubione i klucze zostają w tym rozszerzeniu na tym komputerze. Nic nie trafia do autora i nie ma dzienników, reklam ani statystyk.
+Twoje ustawienia, ulubione i klucze zostają na tym komputerze. Nic nie trafia do autora i nie ma dzienników, reklam ani statystyk.
 
 <a id="check"></a>
 
 ## Sprawdź to samodzielnie
 
-- **Kod** jest tu w całości: `extension/` to dokładnie to, co ładujesz, `store/` to, co czyta sklep z wtyczkami.
+- **Kod** jest tu w całości: `extension/` to dokładnie to, co ładujesz, `desktop/` to część, która wkłada je do aplikacji na komputer, `store/` to, co czyta sklep z wtyczkami.
 
 - **Budowane przez GitHub:** GitHub Actions tworzy każde wydanie z tego kodu ([`build.yml`](.github/workflows/build.yml)); nic nie jest wgrywane ręcznie. Podpisuje też zapis, który sprawdza [GitHub CLI](https://cli.github.com):
 
@@ -175,7 +192,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 ## Usuwanie
 
-**Ustawienia → Strefa zagrożenia → Zapomnij wszystko** czyści to, co przechowuje. Potem naciśnij **Usuń** na stronie rozszerzeń przeglądarki i usuń folder.
+**Ustawienia → Strefa zagrożenia → Zapomnij wszystko** czyści to, co przechowuje. Potem w aplikacji na komputer: zamknij Fluxera, kliknij dwukrotnie `Remove from Fluxer.cmd` i usuń folder `aGolden\aGoldenForFluxer`. W przeglądarce: naciśnij **Usuń** na stronie rozszerzeń i usuń folder.
 
 ## Uwagi
 

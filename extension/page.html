@@ -13,22 +13,25 @@ header{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header img{width:
 h2{margin:0 0 4px;font-size:16px;color:var(--gold)}p{margin:0}.dim{color:var(--dim);font-size:13.5px}
 .ln{display:flex;gap:12px;align-items:center;padding:10px 2px;border-top:1px solid var(--line)}.ln>div{flex:1;min-width:0;overflow-wrap:anywhere}.ln b{display:block;font-weight:600}
 .sw{all:unset;flex:none;width:40px;height:22px;border-radius:11px;background:#2a2d33;cursor:pointer;position:relative}.sw i{position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#c9ccd2}.sw.on{background:var(--gold)}.sw.on i{left:21px;background:#1a1406}
-button.b,select{background:#141414;color:inherit;border:1px solid var(--line);border-radius:7px;padding:8px 14px;font:inherit;cursor:pointer}button.b.g{background:var(--gold);border-color:var(--gold);color:#1a1406;font-weight:700}
+.bs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}a.b{text-decoration:none}#ask b{display:block}#ask:not(:empty){border:1px solid var(--gold);border-radius:8px;padding:12px;margin-top:10px}pre{margin:8px 0;max-height:260px;overflow:auto;background:#0b0b0b;border:1px solid var(--line);border-radius:7px;padding:10px;font:12.5px/1.45 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer}
+:is(button,a).b,select{background:#141414;color:inherit;border:1px solid var(--line);border-radius:7px;padding:8px 14px;font:inherit;cursor:pointer}button.b.g{background:var(--gold);border-color:var(--gold);color:#1a1406;font-weight:700}
 input{flex:1 1 220px;min-width:0;background:#0b0b0b;color:inherit;border:1px solid var(--line);border-radius:7px;padding:8px 10px;font:inherit}form{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-:is(.sw,button,input,select):focus-visible{outline:2px solid var(--gold);outline-offset:2px}.here{outline:1px solid var(--gold);outline-offset:6px;border-radius:8px}#say:empty{display:none}#say{color:var(--gold)}ol{margin:6px 0 0;padding-inline-start:20px}
+:is(.sw,button,input,select):focus-visible{outline:2px solid var(--gold);outline-offset:2px}.here{outline:1px solid var(--gold);outline-offset:6px;border-radius:8px}#say:empty,.inapp .web,body:not(.inapp) .app{display:none}#say{color:var(--gold)}ol{margin:6px 0 0;padding-inline-start:20px}
 </style>
 </head>
 <body>
 <main>
 <header><img src="icons/128.png" alt=""><h1>aGolden for Fluxer <small id="ver"></small></h1><select id="lang" aria-label="Language"></select></header>
-<p>Plugins for Fluxer in your browser. Open Fluxer and press the gold aG button beside the message box: everything is off until you switch it on there.</p>
+<p>Plugins for Fluxer. Open Fluxer and press the gold aG button beside the message box: everything is off until you switch it on there.</p>
 <p id="say" role="status"></p>
-<section id="net"><h2>Where it may go online</h2><p class="dim">Each is switched off until you allow it here; your browser asks too. Without it, nothing goes there.</p><div id="nets"></div></section>
-<section id="servers"><h2>Where it works</h2><div class="ln"><div><b>fluxer.com</b><span class="dim">Always</span></div></div><div id="own"></div>
-<form id="add"><input id="addr" type="url" placeholder="https://chat.example.com" aria-label="Your own Fluxer server's address" required><button class="b g">Add your own server</button></form></section>
-<section id="scripts"><h2>Newer plugins from the store</h2><p class="dim">Only needed to use a plugin that is newer than this extension. Your browser keeps this switch itself:</p>
+<section id="net"><h2>Where it may go online</h2><p class="dim">Each is switched off until you allow it here; you are asked once more. Without it, nothing goes there.</p><div id="nets"></div></section>
+<section id="servers"><h2>Where it works</h2><div class="ln app"><div><b>This Fluxer app</b><span class="dim">With every server you use in it</span></div></div><div class="ln web"><div><b>fluxer.com</b><span class="dim">Always</span></div></div><div id="own" class="web"></div>
+<form id="add" class="web"><input id="addr" type="url" placeholder="https://chat.example.com" aria-label="Your own Fluxer server's address" required><button class="b g">Add your own server</button></form></section>
+<section id="mine"><h2>Your own plugins</h2><p class="dim">Add a plugin you wrote, or one from someone you trust: a .js file. A plugin can read what you see in Fluxer and act as you there, so leave out a file you aren't sure about.</p><div id="plugs"></div><div id="ask"></div>
+<div class="bs"><button class="b g" id="pick">Add a plugin file…</button><button class="b" id="ex">Save an example to start from</button><a class="b" id="guide" href="https://github.com/SirGoldenTaco/agoldenforfluxer-public/blob/main/PLUGINS.md" target="_blank" rel="noopener">How to make one</a></div></section>
+<section id="scripts" class="web"><h2>The switch for your own and newer plugins</h2><p class="dim">Only needed for your own plugins, and for a plugin from the store that is newer than this extension. Your browser keeps this switch itself:</p>
 <ol><li>Right-click the aGolden for Fluxer icon and choose Manage extension.</li><li>Switch on “Allow user scripts”.</li><li>Reload Fluxer.</li></ol><p class="dim" id="us"></p></section>
-<section><h2>Privacy</h2><p>Your settings, favourites and keys stay in this extension on this computer. Nothing is sent to the maker, and there are no logs, ads or statistics.</p></section>
+<section><h2>Privacy</h2><p>Your settings, favourites and keys stay on this computer. Nothing is sent to the maker, and there are no logs, ads or statistics.</p></section>
 </main>
 <script src="page.js"></script>
 </body>
