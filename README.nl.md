@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Bijwerken: doe hetzelfde met de nieuwe versie (in een browser: pak die uit in de
 
 ## De plug-ins
 
-Er zijn 25 plug-ins in de winkel in het menu. Ze komen met de download mee, dus er een toevoegen vraagt geen internet, en elke begint met zijn opties uit.
+Er zijn 26 plug-ins in de winkel in het menu. Ze komen met de download mee, dus er een toevoegen vraagt geen internet, en elke begint met zijn opties uit.
 
 ### Afbeeldingen en gifs
 
@@ -86,6 +88,7 @@ Er zijn 25 plug-ins in de winkel in het menu. Ze komen met de download mee, dus 
 - **PetPet:** Een gif van een hand die iemands avatar of een afbeelding aait.
 - **TomaTomato:** Tomaten gegooid naar iemands avatar of een afbeelding.
 - **Bonk:** Een houten hamer mept op iemands avatar of een afbeelding.
+- **Slap:** Een reusachtige klap met de rug van de hand voor iemands avatar of een afbeelding.
 - **Jail:** Tralies vallen voor iemands avatar of een afbeelding.
 - **Party:** Iemands avatar of een afbeelding stuitert door alle kleuren met confetti.
 - **Speech Bubble:** De spraakballonmeme: een doorzichtige ballon uit een afbeelding geknipt.

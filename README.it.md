@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Per aggiornare: fai lo stesso con la nuova versione (in un browser: estraila nel
 
 ## I plugin
 
-25 plugin sono nel negozio, dentro il menu. Arrivano con il download, quindi aggiungerne uno non richiede internet, e ognuno parte con le opzioni spente.
+26 plugin sono nel negozio, dentro il menu. Arrivano con il download, quindi aggiungerne uno non richiede internet, e ognuno parte con le opzioni spente.
 
 ### Immagini e GIF
 
@@ -86,6 +88,7 @@ Per aggiornare: fai lo stesso con la nuova versione (in un browser: estraila nel
 - **PetPet:** Una GIF di una mano che accarezza l'avatar di qualcuno o un'immagine.
 - **TomaTomato:** Pomodori lanciati sull'avatar di qualcuno o su un'immagine.
 - **Bonk:** Un martello di legno colpisce l'avatar di qualcuno o un'immagine.
+- **Slap:** Un gigantesco manrovescio per l'avatar di qualcuno o un'immagine.
 - **Jail:** Sbarre di prigione calano sull'avatar di qualcuno o su un'immagine.
 - **Party:** L'avatar di qualcuno o un'immagine rimbalza in tutti i colori, con coriandoli.
 - **Speech Bubble:** Il meme del fumetto: una nuvoletta trasparente ritagliata da un'immagine.

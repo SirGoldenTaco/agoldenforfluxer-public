@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Para actualizar: haz lo mismo con la nueva versión (en un navegador: descomprí
 
 ## Los plugins
 
-Hay 25 plugins en la tienda, dentro del menú. Vienen con la descarga, así que añadir uno no necesita internet, y cada uno empieza con sus opciones desactivadas.
+Hay 26 plugins en la tienda, dentro del menú. Vienen con la descarga, así que añadir uno no necesita internet, y cada uno empieza con sus opciones desactivadas.
 
 ### Imágenes y GIF
 
@@ -86,6 +88,7 @@ Hay 25 plugins en la tienda, dentro del menú. Vienen con la descarga, así que 
 - **PetPet:** Un GIF de una mano que acaricia el avatar de alguien o una imagen.
 - **TomaTomato:** Tomates lanzados al avatar de alguien o a una imagen.
 - **Bonk:** Un mazo de madera golpea el avatar de alguien o una imagen.
+- **Slap:** Una bofetada gigante de revés para el avatar de alguien o una imagen.
 - **Jail:** Unos barrotes caen sobre el avatar de alguien o una imagen.
 - **Party:** El avatar de alguien o una imagen rebota por todos los colores con confeti.
 - **Speech Bubble:** El meme del bocadillo: una burbuja transparente recortada de una imagen.

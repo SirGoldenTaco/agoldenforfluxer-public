@@ -1,5 +1,5 @@
 {
- "extension": "1.1.1",
+ "extension": "1.2.0",
  "plugins": [
   {
    "id": "gif-picker",
@@ -92,6 +92,21 @@
    "name": "Bonk",
    "group": "pics",
    "about": "A wooden mallet bonks someone's avatar or a picture.",
+   "features": [
+    "From a person, a message with a picture, a file or a link",
+    "Made on your computer; it lands in the message box, ready to send"
+   ],
+   "keeps": "Nothing",
+   "fun": 1
+  },
+  {
+   "id": "agolden-slap",
+   "v": "1.0.0",
+   "size": 48,
+   "sha256": "1be0dc23f39d70d49a24630a32253d5dd9d447fd7892467821ac9820cd0034b1",
+   "name": "Slap",
+   "group": "pics",
+   "about": "A giant backhand slap for someone's avatar or a picture.",
    "features": [
     "From a person, a message with a picture, a file or a link",
     "Made on your computer; it lands in the message box, ready to send"
@@ -285,9 +300,9 @@
   },
   {
    "id": "auto-translate",
-   "v": "1.0.0",
+   "v": "1.0.1",
    "size": 43,
-   "sha256": "51d5b470ef7ddebecb747b2cb0df79f8e415911bc8e942286c24ffbd0eb3ab2a",
+   "sha256": "d7d7ce9e3241172c42d5347ffc35e60914c7087e2bba234e8605ff64bc76e6ce",
    "name": "Auto Translate",
    "group": "chat",
    "about": "Messages in other languages, translated under them.",

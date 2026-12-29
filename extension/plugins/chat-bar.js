@@ -1,4 +1,4 @@
-window.__agFluxer && window.__agFluxer.define("chat-bar", {"id":"chat-bar","name":"aGolden Bar","version":"1.0.0","description":"One aG button beside the message box: your plugins, the plugin store and every setting."}, function (require, module, exports, indexedDB) {
+window.__agFluxer && window.__agFluxer.define("chat-bar", {"id":"chat-bar","name":"aGolden Bar","version":"1.0.1","description":"One aG button beside the message box: your plugins, the plugin store and every setting."}, function (require, module, exports, indexedDB) {
 "use strict";
 function agWait(id, ctx, go) {
     const W = window, ok = () => { try { return !!require("@agolden/api").getWreq(); } catch (e) { return true; } };
@@ -27,6 +27,7 @@ const PLUGINS = [
     ["tomatomato", "aGolden TomaTomato", P('<circle cx="12" cy="13.5" r="7"/><path d="M12 6.5V4M9 7.2 7.5 5.5M15 7.2l1.5-1.7M9.5 7c1.5.8 3.5.8 5 0"/>'), "/tomatomato "],
     ["agolden-reverse", "aGolden Reverse", P('<path d="M4 8h11a5 5 0 0 1 0 10H8"/><path d="M8 4 4 8l4 4"/><path d="M11 14.5v-3h1.6a1 1 0 0 1 0 2H11m2.2 1L12 13.5"/>'), "/reversegif "],
     ["agolden-bonk", "aGolden Bonk", P('<rect x="12" y="3" width="6" height="9" rx="1.5" transform="rotate(40 15 7.5)"/><path d="m12.5 10-7 7.5"/><path d="M4 21h8M7.5 18.5l-1-1.5M10 18.5l1-1.5"/>'), "/bonk "],
+    ["agolden-slap", "aGolden Slap", P('<path d="M9 13V6.5a1.4 1.4 0 0 1 2.8 0V11M11.8 10.5V5a1.4 1.4 0 0 1 2.8 0v6M14.6 11V6.5a1.4 1.4 0 0 1 2.8 0V15a6 6 0 0 1-6 6 6 6 0 0 1-4.8-2.4L4.4 15a1.4 1.4 0 0 1 2.2-1.7L9 15.5"/><path d="M20 5l1.5-1M20.5 9H22"/>'), "/slap "],
     ["agolden-jail", "aGolden Jail", P('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8.5 3v18M12 3v18M15.5 3v18M4 8h16M4 16h16"/>'), "/jail "],
     ["agolden-party", "aGolden Party", P('<path d="M4 20 9 7l8 8z"/><path d="M13 4v2M18 6l-1.5 1.5M20 11h-2M15.5 3.5l.5 1M21 8l-1 .5"/>'), "/party "],
     ["agolden-bubble", "aGolden Speech Bubble", P('<path d="M3 4h18v8a3 3 0 0 1-3 3h-7l-4 4v-4H6a3 3 0 0 1-3-3z"/>'), "/bubble "],
@@ -47,13 +48,13 @@ const PLUGINS = [
 ];
 
 const GROUPS = [
-    ["pics", "Pictures and GIFs", P('<rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 10.5v3M11 10.5l2 3M13 10.5l-2 3M16 10.5v3"/>'), ["gif-picker", "media-viewer", "agolden-reverse", "petpet", "tomatomato", "agolden-bonk", "agolden-jail", "agolden-party", "agolden-bubble", "agolden-triggered", "agolden-spin", "agolden-wanted", "agolden-rip"]],
+    ["pics", "Pictures and GIFs", P('<rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 10.5v3M11 10.5l2 3M13 10.5l-2 3M16 10.5v3"/>'), ["gif-picker", "media-viewer", "agolden-reverse", "petpet", "tomatomato", "agolden-bonk", "agolden-slap", "agolden-jail", "agolden-party", "agolden-bubble", "agolden-triggered", "agolden-spin", "agolden-wanted", "agolden-rip"]],
     ["emoji", "Emoji and stickers", P('<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14a4.5 4.5 0 0 0 7 0M9.5 9.5h.01M14.5 9.5h.01"/>'), ["agolden-emoji", "agolden-stickers", "emoji-downloader"]],
     ["chat", "Chat", P('<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 9.5h7M8.5 12.5h4"/>'), ["chat-summary", "image-finder", "auto-translate", "agolden-messages"]],
     ["people", "People and voice", P('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/>'), ["agolden-people", "agolden-voice", "agolden-privacy", "agolden-audit"]],
     ["discord", "Fluxer itself", P('<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>'), ["agolden-menus"]],
 ];
-const FUN = ["agolden-reverse", "petpet", "tomatomato", "agolden-bonk", "agolden-jail", "agolden-party", "agolden-bubble", "agolden-triggered", "agolden-spin", "agolden-wanted", "agolden-rip"];
+const FUN = ["agolden-reverse", "petpet", "tomatomato", "agolden-bonk", "agolden-slap", "agolden-jail", "agolden-party", "agolden-bubble", "agolden-triggered", "agolden-spin", "agolden-wanted", "agolden-rip"];
 const ABOUT = {
     "gif-picker": ["A bigger GIF picker.", [["Open aGolden GIF Picker", "run"]]],
     "chat-summary": ["Claude sums up the chat since your last message.", [["Summarize this channel", "/summary"]]],
@@ -63,6 +64,7 @@ const ABOUT = {
     "tomatomato": ["Tomatoes thrown at someone's avatar or a picture.", [["Make one…", "/tomatomato "]]],
     "agolden-reverse": ["A GIF played backwards, or forwards then back.", [["Reverse a GIF…", "/reversegif "]]],
     "agolden-bonk": ["A wooden mallet bonks someone's avatar or a picture.", [["Make one…", "/bonk "]]],
+    "agolden-slap": ["A giant backhand slap for someone's avatar or a picture.", [["Make one…", "/slap "]]],
     "agolden-jail": ["Prison bars slam down over someone's avatar or a picture.", [["Make one…", "/jail "]]],
     "agolden-party": ["Someone's avatar or a picture bounces through every colour with confetti.", [["Make one…", "/party "]]],
     "agolden-bubble": ["The speech-bubble meme: a see-through bubble cut out of a picture.", [["Make one…", "/bubble "]]],
@@ -87,7 +89,8 @@ const settings = Object.assign(
     Object.fromEntries(PLUGINS.filter(([id]) => window.__agFluxer.defs.has(id)).map(([id, n]) => ["leave:" + id, { type: "boolean", label: "Leave out " + n, description: "While each plugin has its own icon", default: false }])),
     { gold: { type: "boolean", label: "Gold when the mouse is over an icon", description: "Off: Fluxer's own white", default: false } },
     { ownIcons: { type: "boolean", label: "An icon for each plugin instead of one aG icon", description: "Off: the aG icon opens the menu. On: every plugin you added has its own icon in the message bar", default: false } },
-    { look: { type: "select", label: "Look", description: "For the menu and the plugins' windows", default: "amoled", options: [{ label: "AMOLED (black and gold)", value: "amoled" }, { label: "Fluxer's own colours", value: "discord" }] } },
+    { motion: { type: "select", label: "Motion", description: "In the aG menu: buttons light up near the mouse, the gold tab glides, pages slide. Off by itself while your system's own animations are off", default: "off", options: [{ label: "Full", value: "full" }, { label: "Calm", value: "calm" }, { label: "Off", value: "off" }] },
+      look: { type: "select", label: "Look", description: "For the menu and the plugins' windows", default: "amoled", options: [{ label: "AMOLED (black and gold)", value: "amoled" }, { label: "Fluxer's own colours", value: "discord" }] } },
     { pinned: { type: "string", label: "Pinned in the message bar", description: "Plugins with their own icon beside the aG icon, for a one-click open. Right-click a tile in the aG menu → Pin to the message bar (right-click a pinned icon to unpin it). Comma-separated ids", default: "" } },
     { hubWidth: { type: "number", label: "aGolden pop-up width", description: "In pixels (never wider than the window)", default: 820, min: 520, max: 1200, step: 20 } },
 );
@@ -126,6 +129,11 @@ html:not([data-ag-theme="discord"]) #aghub .agcb-q,html:not([data-ag-theme="disc
 #aghub .now{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}#aghub .card,#aghub .det{border:1px solid var(--background-modifier-accent,#3f4147);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;min-width:0}#aghub .ct{display:flex;gap:8px;align-items:center;min-width:0}#aghub .ct b{flex:1;min-width:0;overflow-wrap:anywhere;font-size:14px}#aghub .card small{color:var(--text-muted,#949ba4);overflow-wrap:anywhere}#aghub .pin{display:inline-flex;gap:6px;align-items:center}
 #aghub .plugs{display:flex;flex-direction:column;gap:10px;min-width:0}#aghub .plugs.mid{display:grid;grid-template-columns:165px minmax(0,1fr);align-items:start}#aghub .plugs.big{display:grid;grid-template-columns:165px minmax(0,1fr) 270px;align-items:start}#aghub .rail{display:flex;flex-direction:column;gap:2px;min-width:0}#aghub .plugs:not(.mid):not(.big) .rail{flex-direction:row;flex-wrap:wrap}#aghub .rail button{all:unset;display:flex;gap:8px;align-items:center;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:13.5px;box-sizing:border-box}#aghub .rail button span{flex:1}#aghub .rail button small{color:var(--text-muted,#949ba4)}#aghub .rail button:hover{background:rgba(227,179,65,.07)}#aghub .rail button.on{background:rgba(227,179,65,.13);color:#e3b341;font-weight:700}#aghub .det .about{font-size:13px;color:var(--text-muted,#949ba4)}#aghub .num{width:84px}#aghub select.agcb-sel{max-width:210px}
 html:not([data-ag-theme="discord"]) #aghub :is(.ln,.card,.det,.seg){border-color:#1f1f1f}html:not([data-ag-theme="discord"]) #aghub .sw:not(.on){background:#26282d}
+
+#aghub .seg button{position:relative;z-index:0}#aghub .seg button.on{background:none}#aghub .seg button.on::before{content:"";position:absolute;inset:0;z-index:-1;background:#e3b341;border-radius:5px}
+#aghub[data-mo] :is(.hb,.sw,.seg button,.rail button,.ln.go){transition:transform .12s,box-shadow .16s}#aghub[data-mo] :is(.hb,.seg button,.rail button):active{transform:scale(.96)}
+#aghub[data-mo] .agnear{box-shadow:0 0 0 1px rgba(227,179,65,calc(var(--n,0)*.7)),inset 0 0 0 100px rgba(227,179,65,calc(var(--n,0)*.12))}
+#aghub[data-mo] .sw i{transition:left .18s cubic-bezier(.3,1.35,.5,1),transform .18s cubic-bezier(.3,1.35,.5,1)}
 
 html:not([data-ag-theme="discord"]) #aghub,html:not([data-ag-theme="discord"]) .agcb-menu{background:#000!important;border-color:#1f1f1f!important;color:#ececee}
 html:not([data-ag-theme="discord"]) #aghub .hh{border-color:#1a1a1a}html:not([data-ag-theme="discord"]) #aghub .hh b{color:#fff}
@@ -266,6 +274,26 @@ module.exports = definePlugin({
             hub.style.width = Math.max(320, Math.min(Number(S.get("hubWidth")) || 820, innerWidth - 24, (r && r.width ? r.right : innerWidth) - 12)) + "px"; hub.style.maxHeight = Math.max(240, bottomEdge - topLimit) + "px";
             hub.style.right = (r && r.width ? Math.max(12, innerWidth - r.right) : 16) + "px"; hub.style.bottom = Math.max(12, innerHeight - bottomEdge) + "px";
         }
+        const motion = () => { const v = S.get("motion"); return v === "off" || v === "calm" ? (v === "off" || matchMedia("(prefers-reduced-motion:reduce)").matches ? "" : "calm") : matchMedia("(prefers-reduced-motion:reduce)").matches ? "" : "full"; };
+        const EASE = "cubic-bezier(.2,.9,.25,1)", quick = (ms) => (motion() === "calm" ? ms * .55 : ms);
+        function hubNear(box) {
+            let q = 0, pt = null, lit = [];
+            const clear = () => { for (const b of lit) { b.classList.remove("agnear"); b.style.removeProperty("--n"); } lit = []; };
+            box.addEventListener("pointerleave", () => { pt = null; clear(); });
+            box.addEventListener("pointermove", (e) => { if (e.pointerType === "touch" || !motion()) return; pt = e; if (!q) q = requestAnimationFrame(() => {
+                q = 0; clear(); if (!pt || !box.isConnected) return; const near = [];
+                for (const b of box.querySelectorAll(".hb,.sw,.seg button,.rail button,.ln.go")) { const r = b.getBoundingClientRect(); if (!r.width || r.bottom < 0 || r.top > innerHeight) continue; const d = Math.hypot(Math.max(r.left - pt.clientX, 0, pt.clientX - r.right), Math.max(r.top - pt.clientY, 0, pt.clientY - r.bottom)); if (d < 70) near.push([1 - d / 70, b]); }
+                near.sort((a, b) => b[0] - a[0]); for (const [n, b] of near.slice(0, 6)) { b.classList.add("agnear"); b.style.setProperty("--n", n.toFixed(2)); lit.push(b); }
+            }); }, { passive: true });
+        }
+        function hubMove(was, first) {
+            const mo = motion(); if (mo) hub.dataset.mo = mo; else return void delete hub.dataset.mo;
+            if (first) { hub.style.transformOrigin = "100% 100%"; hub.animate([{ opacity: 0, transform: mo === "full" ? "translateY(10px) scale(.94)" : "translateY(4px)" }, { opacity: 1, transform: "none" }], { duration: quick(200), easing: mo === "full" ? "cubic-bezier(.3,1.3,.5,1)" : EASE }); return; }
+            const on = hub.querySelector(".seg .on"), body = hub.querySelector(".hbody"); if (was.view === hubView) return;
+            const by = on && was.tab ? was.tab.left - on.getBoundingClientRect().left : 0;
+            if (by) on.animate([{ transform: "translateX(" + by + "px)", width: was.tab.width + "px" }, { transform: "none", width: on.offsetWidth + "px" }], { duration: quick(260), easing: EASE, pseudoElement: "::before" });
+            if (body) body.animate([{ opacity: 0, transform: "translateX(" + (by > 0 || isPage(hubView) && !isPage(was.view) ? -20 : 20) + "px)" }, { opacity: 1, transform: "none" }], { duration: quick(220), easing: EASE });
+        }
         function hubClose() { if (hubLeave) { try { hubLeave(); } catch (e) { } hubLeave = null; } if (hub) { hub.remove(); hub = null; } }
         const hiddenTiles = () => String(S.get("hiddenTiles") || "").split(",").filter(Boolean);
         function oneAction(id) {
@@ -347,10 +375,11 @@ module.exports = definePlugin({
         }
         function hubOpen(view) { applyLook();
             const one = view && view !== "home" && oneAction(view); if (one) return one();
-            if (!hub) { hub = el("div"); hub.id = "aghub"; document.body.appendChild(hub); }
+            const first = !hub, tab = hub && hub.querySelector(".seg .on"), was = { view: hubView, tab: tab ? tab.getBoundingClientRect() : null };
+            if (!hub) { hub = el("div"); hub.id = "aghub"; document.body.appendChild(hub); hubNear(hub); }
             if (hubLeave) { try { hubLeave(); } catch (e) { } hubLeave = null; }
             let v = view || "home"; if (v === "set:chat-bar") v = "settings"; if (String(v).startsWith("grp:")) { plugGrp = v.slice(4); v = "plugins"; }
-            if (isPage(hubView)) hubParent = hubView; hubView = v; hubPlace(); hubDraw();
+            if (isPage(hubView)) hubParent = hubView; hubView = v; hubPlace(); hubDraw(); try { if (hub) hubMove(was, first); } catch (e) { }
         }
         let hubParent = "home", homeQ = "", plugGrp = "", plugSel = "", quickEdit = false;
         const PAGES = () => [["home", "Home"], ["plugins", "Plugins"], ...(window.agPages || []).map((p) => [p.id, p.name]), ["settings", "Settings"]];
@@ -516,7 +545,7 @@ module.exports = definePlugin({
         const rowOf = (r) => typeof r.open === "function" ? line(r.label, typeof r.desc === "function" ? r.desc() : r.desc, null, r.open) : line(r.label, typeof r.desc === "function" ? r.desc() : r.desc, sw(r.label, r.get(), (v) => { r.set(v); hubDraw(); }));
         function setsView(body) {
             const own = (k) => prefLine("chat-bar", k, settings[k]), ai = Object.entries(window.agPrefs || {}).filter(([, p]) => p && p.schema && p.schema.model).map(([id, p]) => line(short(p.name || id), "Its Claude model", null, () => hubOpen("set:" + id)));
-            const G = [["AI and internet", ai], ["Where it works", []], ["Looks", ["ownIcons", "look", "gold", "hubWidth"].filter((k) => settings[k]).map(own)], ["Buttons in the message bar", Object.keys(settings).filter((k) => /^hide[A-Z]/.test(k) || (S.get("ownIcons") === true && /^leave:/.test(k) && pluginOn(k.slice(6)))).map(own)], ["Copies and updates", []], ["How they do", []], ["Danger zone", []]];
+            const G = [["AI and internet", ai], ["Where it works", []], ["Looks", ["ownIcons", "look", "motion", "gold", "hubWidth"].filter((k) => settings[k]).map(own)], ["Buttons in the message bar", Object.keys(settings).filter((k) => /^hide[A-Z]/.test(k) || (S.get("ownIcons") === true && /^leave:/.test(k) && pluginOn(k.slice(6)))).map(own)], ["Copies and updates", []], ["How they do", []], ["Danger zone", []]];
             for (const r of window.agSettings || []) { let g = G.find((x) => x[0] === r.group); if (!g) G.push(g = [r.group, []]); if (r.first) g[1].unshift(rowOf(r)); else g[1].push(rowOf(r)); }
             const cols = [el("div")]; if (wide(640)) cols.push(el("div")); const box = el("div", cols.length > 1 ? "two" : ""); box.append(...cols); body.appendChild(box);
             for (const [t, rows] of G) { if (!rows.length) continue; const s = el("div", "sec"); s.append(head6(t), ...rows); cols.reduce((a, b) => (b.offsetHeight < a.offsetHeight ? b : a)).appendChild(s); }

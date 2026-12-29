@@ -1,7 +1,7 @@
 (() => {
     "use strict";
     if (window.__agFluxer) return;
-    const VERSION = "1.1.1";
+    const VERSION = "1.2.0";
     const KEY = "rspackChunkfluxer_app";
     const AG = window.__agFluxer = { version: VERSION, modules: new Map(), factories: new Map(), req: null, defs: new Map(), running: new Map(), errors: [] };
     const log = (...a) => console.log("%c[aGolden for Fluxer]", "color:#e3b341;font-weight:bold", ...a);
@@ -107,6 +107,7 @@
         Uploads: ["createAndStartUploads", "getTextareaAttachments"],
         StickerPicker: ["favoriteStickers", "getFrecentStickers"],
         MessageReply: ["getReplyingMessage", "stopReply", "startReply"],
+        Box: ["mounted", "focusedChannelId", "accepts", "resolve", "target"],
     };
     function fl(name) {
         if (FL[name]) return FL[name];
@@ -183,7 +184,12 @@
         setTimeout(() => { if (AG.openKey) AG.openKey(); }, 50);
         return "⚠️ This needs your own Claude key. Its box is in the aG menu: Settings → One Claude key for all plugins.";
     };
-    const routeIds = () => { const m = location.pathname.match(/^\/channels\/([^/]+)\/?([^/]*)/); if (!m) return { guildId: null, channelId: null }; const c = m[2] || null; let g = /^\d+$/.test(m[1]) ? m[1] : null; if (!g && c && m[1] !== "@me") { try { const ch = fl("Channels")?.getChannel?.(c); g = (ch && (ch.guildId || ch.guild_id) && String(ch.guildId || ch.guild_id)) || null; } catch (e) { } } return { guildId: g, channelId: c }; };
+    const boxChannel = (c, t) => {
+        if (!t && boxes().length < 2) return c;
+        let to = null; try { const B = fl("Box"); to = B && B.mounted.size ? B.target() : null; } catch (e) { }
+        return /^\d+$/.test(String(to)) ? String(to) : t || c;
+    };
+    const routeIds = () => { const m = location.pathname.match(/^\/channels\/([^/]+)\/?([^/]*)(?:\/threads\/(\d+))?/); if (!m) return { guildId: null, channelId: null }; const c = boxChannel(m[2] || null, m[3] || null); let g = /^\d+$/.test(m[1]) ? m[1] : null; if (!g && c && m[1] !== "@me") { try { const ch = fl("Channels")?.getChannel?.(c); g = (ch && (ch.guildId || ch.guild_id) && String(ch.guildId || ch.guild_id)) || null; } catch (e) { } } return { guildId: g, channelId: c }; };
     AG.route = routeIds;
     const STORES = {
         UserStore: () => ({ getUser: (id) => wrapUser(fl("Users")?.getUser?.(id)), getCurrentUser: () => wrapUser(fl("Users")?.getCurrentUser?.()), getUsers: () => (fl("Users")?.getUsers?.() || []).map(wrapUser) }),
@@ -401,7 +407,12 @@
         }
     }).observe(document.documentElement, { childList: true, subtree: true });
 
-    function composer() { return document.querySelector('[data-flx*="textarea"] [contenteditable="true"]') || document.querySelector('[class*="LexicalMessageComposer"][contenteditable="true"]') || document.querySelector('main [contenteditable="true"]'); }
+    const AREA = '[class*="ChannelChatLayout.module__textareaArea"]';
+    function boxes() { for (const q of ['[data-flx*="textarea"] [contenteditable="true"]', '[class*="LexicalMessageComposer"][contenteditable="true"]', 'main [contenteditable="true"]']) { const l = [...document.querySelectorAll(q)]; if (l.length) return l; } return []; }
+    let lastBox = null;
+    function composer() { const l = boxes(); return l.includes(lastBox) ? lastBox : l[0] || null; }
+    document.addEventListener("focusin", (e) => { const ed = e.target instanceof Element && e.target.closest('[contenteditable="true"]'); if (ed && ed.closest(AREA) && boxes().includes(ed)) lastBox = ed; }, true);
+    document.addEventListener("pointerdown", (e) => { const b = e.target instanceof Element && e.target.closest("button, [role=button], .agcb"), a = b && b.closest(AREA), l = a ? boxes() : []; if (l.length < 2) return; const ed = l.find((x) => a.contains(x)); if (ed && ed !== document.activeElement) ed.focus(); }, true);
     function insertText(text) {
         const ed = composer(); if (!ed) throw new Error("Open a channel first.");
         ed.focus(); const sel = window.getSelection(); if (sel && !ed.contains(sel.anchorNode)) { const r = document.createRange(); r.selectNodeContents(ed); r.collapse(false); sel.removeAllRanges(); sel.addRange(r); }
@@ -603,7 +614,7 @@
             if (o.messageReference) body.message_reference = o.messageReference;
             if (o.allowedMentions) body.allowed_mentions = o.allowedMentions;
             if (Array.isArray(o.stickerIds) && o.stickerIds.length) body.sticker_ids = o.stickerIds;
-            return rest("POST", "/v1/channels/" + cid + "/messages", body).catch((e) => { toast("Fluxer didn't send it: " + (e.message || e), true); throw e; });
+            return rest("POST", "/v1/channels/" + cid + "/messages", body).catch((e) => { toast(e.status === 404 ? "Fluxer can't send it here. Open a post or a channel first." : "Fluxer didn't send it: " + (e.message || e), true); throw e; });
         },
         editMessage() { return Promise.reject(new Error("not in Fluxer")); },
     };
@@ -655,6 +666,7 @@
 
     function toast(msg, bad) {
         let box = document.getElementById("agfx-toasts"); if (!box) { box = document.createElement("div"); box.id = "agfx-toasts"; (document.body || document.documentElement).appendChild(box); }
+        if (bad && [...box.children].some((x) => x.textContent === String(msg) && !x.classList.contains("out"))) return;
         const t = document.createElement("div"); t.className = "agfx-toast" + (bad ? " bad" : ""); t.textContent = String(msg); box.appendChild(t);
         setTimeout(() => { t.classList.add("out"); setTimeout(() => t.remove(), 400); }, bad ? 6000 : 3500);
     }

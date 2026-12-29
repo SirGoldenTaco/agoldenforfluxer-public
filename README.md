@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
+
 # aGolden for Fluxer
 
 Plugins for Fluxer, in its desktop app and in your browser: a bigger GIF picker, a media viewer, translation, chat summaries, every server's emoji and stickers in one place, server tools and fun GIFs. A gold aG button beside the message box opens the menu.
@@ -67,7 +69,7 @@ To update: do the same with the new version (in a browser: unzip it over the sam
 
 ## The plugins
 
-25 plugins are in the plugin store inside the menu. They come with the download, so adding one needs no internet, and each starts with its options switched off.
+26 plugins are in the plugin store inside the menu. They come with the download, so adding one needs no internet, and each starts with its options switched off.
 
 ### Pictures and GIFs
 
@@ -84,6 +86,7 @@ To update: do the same with the new version (in a browser: unzip it over the sam
 - **PetPet:** A petting-hand GIF of someone's avatar or a picture.
 - **TomaTomato:** Tomatoes thrown at someone's avatar or a picture.
 - **Bonk:** A wooden mallet bonks someone's avatar or a picture.
+- **Slap:** A giant backhand slap for someone's avatar or a picture.
 - **Jail:** Prison bars slam down over someone's avatar or a picture.
 - **Party:** Someone's avatar or a picture bounces through every colour with confetti.
 - **Speech Bubble:** The speech-bubble meme: a see-through bubble cut out of a picture.

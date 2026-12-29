@@ -1,4 +1,4 @@
-window.__agFluxer && window.__agFluxer.define("auto-translate", {"id":"auto-translate","name":"Auto Translate","version":"1.0.0","description":"Messages in other languages, translated under them."}, function (require, module, exports, indexedDB) {
+window.__agFluxer && window.__agFluxer.define("auto-translate", {"id":"auto-translate","name":"Auto Translate","version":"1.0.1","description":"Messages in other languages, translated under them."}, function (require, module, exports, indexedDB) {
 "use strict";
 function agWait(id, ctx, go) {
     const W = window, ok = () => { try { return !!require("@agolden/api").getWreq(); } catch (e) { return true; } };
@@ -354,7 +354,7 @@ module.exports = definePlugin({
         });
         ctx.contextMenu("textarea-context", (children, props) => {
             live();
-            const channelId = (props && props.channel && props.channel.id) || (store("SelectedChannelStore") && store("SelectedChannelStore").getChannelId());
+            const channelId = (props && props.channel && props.channel.id) || store("SelectedChannelStore")?.getChannelId?.();
             if (!channelId) return;
             const dm = dmUser(channelId), always = dm ? userPref(dm).out : (rec("channels")[channelId] || {}).out, next = once.get(channelId);
             const chName = () => { try { const c = channels() && channels().getChannel(channelId); return c && c.name ? "#" + c.name : ""; } catch (e) { return ""; } };

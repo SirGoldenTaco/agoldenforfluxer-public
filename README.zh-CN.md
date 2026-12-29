@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Fluxer 更新后，请退出 Fluxer，再做一遍第 3 步和第 4 步。要手
 
 ## 插件
 
-菜单里的插件商店有 25 个插件。它们随下载一起提供，添加时不需要联网，每个插件开始时选项都是关闭的。
+菜单里的插件商店有 26 个插件。它们随下载一起提供，添加时不需要联网，每个插件开始时选项都是关闭的。
 
 ### 图片和 GIF
 
@@ -86,6 +88,7 @@ Fluxer 更新后，请退出 Fluxer，再做一遍第 3 步和第 4 步。要手
 - **PetPet:** 一只手抚摸某人头像或图片的 GIF。
 - **TomaTomato:** 向某人的头像或图片扔番茄。
 - **Bonk:** 木槌敲打某人的头像或图片。
+- **Slap:** 用巨大的手背给某人的头像或图片一记耳光。
 - **Jail:** 铁栏杆落在某人的头像或图片前。
 - **Party:** 某人的头像或图片伴随彩纸变换各种颜色跳动。
 - **Speech Bubble:** 对话气泡梗图：从图片中剪出的透明气泡。

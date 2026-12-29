@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Aktualizacja: zrób to samo z nową wersją (w przeglądarce: rozpakuj ją do te
 
 ## Wtyczki
 
-W sklepie w menu jest 25 wtyczek. Są już w pobranym pliku, więc dodanie nie wymaga internetu, a każda zaczyna z wyłączonymi opcjami.
+W sklepie w menu jest 26 wtyczek. Są już w pobranym pliku, więc dodanie nie wymaga internetu, a każda zaczyna z wyłączonymi opcjami.
 
 ### Obrazy i GIF-y
 
@@ -86,6 +88,7 @@ W sklepie w menu jest 25 wtyczek. Są już w pobranym pliku, więc dodanie nie w
 - **PetPet:** GIF z ręką głaszczącą czyjś awatar lub obraz.
 - **TomaTomato:** Pomidory rzucane w czyjś awatar lub obraz.
 - **Bonk:** Drewniany młotek uderza w czyjś awatar lub obraz.
+- **Slap:** Ogromny policzek wierzchem dłoni dla czyjegoś awatara lub obrazu.
 - **Jail:** Więzienne kraty opadają na czyjś awatar lub obraz.
 - **Party:** Czyjś awatar lub obraz podskakuje we wszystkich kolorach z konfetti.
 - **Speech Bubble:** Mem z dymkiem: przezroczysty dymek wycięty z obrazu.

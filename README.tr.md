@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Güncellemek için: yeni sürümle aynısını yapın (tarayıcıda: aynı klas�
 
 ## Eklentiler
 
-Menüdeki eklenti mağazasında 25 eklenti var. İndirmeyle birlikte gelirler, bu yüzden eklemek internet gerektirmez ve her biri seçenekleri kapalı başlar.
+Menüdeki eklenti mağazasında 26 eklenti var. İndirmeyle birlikte gelirler, bu yüzden eklemek internet gerektirmez ve her biri seçenekleri kapalı başlar.
 
 ### Resimler ve GIF'ler
 
@@ -86,6 +88,7 @@ Menüdeki eklenti mağazasında 25 eklenti var. İndirmeyle birlikte gelirler, b
 - **PetPet:** Birinin avatarını ya da bir resmi okşayan el GIF'i.
 - **TomaTomato:** Birinin avatarına ya da bir resme domates atılır.
 - **Bonk:** Tahta bir tokmak birinin avatarına ya da bir resme vurur.
+- **Slap:** Birinin avatarına ya da bir resme elin tersiyle dev bir tokat.
 - **Jail:** Birinin avatarının ya da bir resmin önüne parmaklıklar iner.
 - **Party:** Birinin avatarı ya da bir resim konfetiyle tüm renklerde zıplar.
 - **Speech Bubble:** Konuşma balonu mimi: bir resimden kesilmiş saydam balon.

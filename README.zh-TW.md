@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Fluxer 更新後，請結束 Fluxer，再做一遍第 3 步和第 4 步。要手
 
 ## 外掛
 
-選單裡的外掛商店有 25 個外掛。它們隨下載一起提供，新增時不需要連線，每個外掛開始時選項都是關閉的。
+選單裡的外掛商店有 26 個外掛。它們隨下載一起提供，新增時不需要連線，每個外掛開始時選項都是關閉的。
 
 ### 圖片與 GIF
 
@@ -86,6 +88,7 @@ Fluxer 更新後，請結束 Fluxer，再做一遍第 3 步和第 4 步。要手
 - **PetPet:** 一隻手撫摸某人頭像或圖片的 GIF。
 - **TomaTomato:** 向某人的頭像或圖片丟番茄。
 - **Bonk:** 木槌敲打某人的頭像或圖片。
+- **Slap:** 用巨大的手背給某人的頭像或圖片一記耳光。
 - **Jail:** 鐵欄杆落在某人的頭像或圖片前。
 - **Party:** 某人的頭像或圖片伴隨彩紙變換各種顏色跳動。
 - **Speech Bubble:** 對話泡泡梗圖：從圖片剪出的透明泡泡。

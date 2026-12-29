@@ -1,4 +1,6 @@
-<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
+<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
 # aGolden for Fluxer
 
@@ -69,7 +71,7 @@ Zum Aktualisieren: Mach dasselbe mit der neuen Version (im Browser: in denselben
 
 ## Die Plugins
 
-25 Plugins sind im Plugin-Store im Menü. Sie kommen mit dem Download, also braucht das Hinzufügen kein Internet, und jedes beginnt mit ausgeschalteten Optionen.
+26 Plugins sind im Plugin-Store im Menü. Sie kommen mit dem Download, also braucht das Hinzufügen kein Internet, und jedes beginnt mit ausgeschalteten Optionen.
 
 ### Bilder und GIFs
 
@@ -86,6 +88,7 @@ Zum Aktualisieren: Mach dasselbe mit der neuen Version (im Browser: in denselben
 - **PetPet:** Ein GIF mit einer Hand, die einen Avatar oder ein Bild streichelt.
 - **TomaTomato:** Tomaten fliegen auf einen Avatar oder ein Bild.
 - **Bonk:** Ein Holzhammer haut auf einen Avatar oder ein Bild.
+- **Slap:** Eine riesige Rückhand-Ohrfeige für einen Avatar oder ein Bild.
 - **Jail:** Gefängnisgitter knallen vor einen Avatar oder ein Bild.
 - **Party:** Ein Avatar oder ein Bild hüpft durch alle Farben, mit Konfetti.
 - **Speech Bubble:** Das Sprechblasen-Meme: eine durchsichtige Blase, aus einem Bild geschnitten.
