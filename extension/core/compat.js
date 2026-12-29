@@ -1,7 +1,7 @@
 (() => {
     "use strict";
     if (window.__agFluxer) return;
-    const VERSION = "1.1.0";
+    const VERSION = "1.1.1";
     const KEY = "rspackChunkfluxer_app";
     const AG = window.__agFluxer = { version: VERSION, modules: new Map(), factories: new Map(), req: null, defs: new Map(), running: new Map(), errors: [] };
     const log = (...a) => console.log("%c[aGolden for Fluxer]", "color:#e3b341;font-weight:bold", ...a);

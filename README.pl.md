@@ -1,4 +1,4 @@
-<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
+<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@ Pobierz **`aGolden-for-Fluxer-….zip`** z [najnowszego wydania](https://github.
 2. Kliknij dwukrotnie `Install in Fluxer.cmd` w tym folderze. Windows może najpierw zapytać, bo plik pochodzi z internetu; to zwykły tekst, więc możesz go przeczytać przed uruchomieniem.
 3. Otwórz lub odśwież Fluxera i naciśnij złoty przycisk aG obok pola wiadomości. **Pierwsze kroki** pozwala wybrać, co chcesz.
 
-Aktualizacja Fluxera wyjmuje wtyczki. `Open Fluxer with plugins.cmd` wkłada je z powrotem i otwiera Fluxera: utwórz do niego skrót i otwieraj nim Fluxera. Plik jest w `aGolden\aGoldenForFluxer` w Twoim folderze użytkownika. Albo włącz **Wkładaj wtyczki z powrotem po aktualizacji Fluxera** w **Ustawienia**, w menu aG.
+Aktualizacja Fluxera wyjmuje wtyczki. `Open Fluxer with plugins.cmd` wkłada je z powrotem i otwiera Fluxera: utwórz do niego skrót i otwieraj nim Fluxera. Plik jest w `aGolden\aGoldenForFluxer` w Twoim folderze użytkownika. Albo włącz **Wkładaj wtyczki z powrotem po aktualizacji Fluxera** w **Ustawienia**, w menu aG. `Install in Fluxer.cmd` zapyta cię o to raz.
 
 Pliki samego Fluxera zostają bez zmian: tylko `app.asar` ma inną nazwę, dopóki wtyczki są włożone.
 

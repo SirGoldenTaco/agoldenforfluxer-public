@@ -1,4 +1,4 @@
-<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
+<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@ Fluxer'ın masaüstü uygulaması ve tarayıcınız için eklentiler: daha büy�
 2. O klasördeki `Install in Fluxer.cmd` dosyasına çift tıklayın. Dosya internetten geldiği için Windows önce sorabilir; düz metindir, çalıştırmadan önce okuyabilirsiniz.
 3. Fluxer'ı açın veya yenileyin ve mesaj kutusunun yanındaki altın renkli aG düğmesine basın. **İlk adımlar** ne istediğinizi seçmenizi sağlar.
 
-Bir Fluxer güncellemesi eklentileri yeniden çıkarır. `Open Fluxer with plugins.cmd` onları geri koyar ve Fluxer'ı açar: ona bir kısayol yapın ve Fluxer'ı onunla açın. Kullanıcı klasörünüzdeki `aGolden\aGoldenForFluxer` içindedir. Ya da aG menüsünde **Ayarlar** içinden **Fluxer güncellemesinden sonra eklentileri geri koy** seçeneğini açın.
+Bir Fluxer güncellemesi eklentileri yeniden çıkarır. `Open Fluxer with plugins.cmd` onları geri koyar ve Fluxer'ı açar: ona bir kısayol yapın ve Fluxer'ı onunla açın. Kullanıcı klasörünüzdeki `aGolden\aGoldenForFluxer` içindedir. Ya da aG menüsünde **Ayarlar** içinden **Fluxer güncellemesinden sonra eklentileri geri koy** seçeneğini açın. `Install in Fluxer.cmd` bunu size bir kez sorar.
 
 Fluxer'ın kendi dosyaları olduğu gibi kalır: eklentiler içerideyken yalnızca `app.asar` başka bir ad taşır.
 

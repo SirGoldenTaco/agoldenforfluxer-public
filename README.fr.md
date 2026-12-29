@@ -1,4 +1,4 @@
-<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
+<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@ Téléchargez **`aGolden-for-Fluxer-….zip`** depuis la [dernière version](htt
 2. Double-cliquez sur `Install in Fluxer.cmd` dans ce dossier. Windows peut d'abord poser une question, car le fichier vient d'Internet ; c'est du texte simple, vous pouvez donc le lire avant de le lancer.
 3. Ouvrez ou rechargez Fluxer et appuyez sur le bouton doré aG à côté de la zone de message. **Premiers pas** vous laisse choisir ce que vous voulez.
 
-Une mise à jour de Fluxer retire à nouveau les plugins. `Open Fluxer with plugins.cmd` les remet et ouvre Fluxer : créez un raccourci vers ce fichier et ouvrez Fluxer avec. Il est dans `aGolden\aGoldenForFluxer`, dans votre dossier utilisateur. Ou activez **Remettre les plugins après une mise à jour de Fluxer** dans **Réglages**, dans le menu aG.
+Une mise à jour de Fluxer retire à nouveau les plugins. `Open Fluxer with plugins.cmd` les remet et ouvre Fluxer : créez un raccourci vers ce fichier et ouvrez Fluxer avec. Il est dans `aGolden\aGoldenForFluxer`, dans votre dossier utilisateur. Ou activez **Remettre les plugins après une mise à jour de Fluxer** dans **Réglages**, dans le menu aG. `Install in Fluxer.cmd` vous le demande une fois.
 
 Les fichiers de Fluxer restent tels quels : seul `app.asar` porte un autre nom tant que les plugins sont en place.
 

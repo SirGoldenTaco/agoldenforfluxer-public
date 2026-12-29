@@ -1,4 +1,4 @@
-<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
+<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@ Fluxerのデスクトップアプリとブラウザーで使えるプラグイ�
 2. そのフォルダーの `Install in Fluxer.cmd` をダブルクリックします。インターネットから来たファイルなので、Windowsが先に確認することがあります。中身はただのテキストなので、実行する前に読めます。
 3. Fluxerを開くか再読み込みし、メッセージ欄の横にある金色のaGボタンを押します。**最初の手順**で欲しいものを選べます。
 
-Fluxerが更新されるとプラグインは外れます。`Open Fluxer with plugins.cmd` を使うと、入れ直してからFluxerを開きます。ショートカットを作り、それでFluxerを起動してください。場所はユーザーフォルダーの `aGolden\aGoldenForFluxer` です。または、aGメニューの **設定** で **Fluxerの更新後にプラグインを入れ直す** をオンにしてください。
+Fluxerが更新されるとプラグインは外れます。`Open Fluxer with plugins.cmd` を使うと、入れ直してからFluxerを開きます。ショートカットを作り、それでFluxerを起動してください。場所はユーザーフォルダーの `aGolden\aGoldenForFluxer` です。または、aGメニューの **設定** で **Fluxerの更新後にプラグインを入れ直す** をオンにしてください。`Install in Fluxer.cmd` でも一度だけ尋ねます。
 
 Fluxer自身のファイルはそのままです。プラグインが入っている間、`app.asar` の名前だけが変わります。
 

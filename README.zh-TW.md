@@ -1,4 +1,4 @@
-<!-- source-sha256: 653cb499aeeaa6464cf9fddc992c23544f4871464c86f9de7fdbc980c22237ed -->
+<!-- source-sha256: a12269215586d1a805621a99941da0a6b3294df9ec87fec87bfc09788ac2de3c -->
 
 # aGolden for Fluxer
 
@@ -43,7 +43,7 @@
 2. 按兩下該資料夾裡的 `Install in Fluxer.cmd`。檔案來自網際網路，Windows 可能會先詢問；它是純文字，您可以先讀一遍再執行。
 3. 開啟或重新整理 Fluxer，按訊息框旁邊的金色 aG 按鈕。在**第一步**裡選擇您想要的內容。
 
-Fluxer 更新後會把外掛去掉。`Open Fluxer with plugins.cmd` 會把它們放回去並開啟 Fluxer：請為它建立捷徑，用它開啟 Fluxer。它在您使用者資料夾的 `aGolden\aGoldenForFluxer` 裡。或者在 aG 選單的 **設定** 中開啟 **Fluxer 更新後把外掛放回去**。
+Fluxer 更新後會把外掛去掉。`Open Fluxer with plugins.cmd` 會把它們放回去並開啟 Fluxer：請為它建立捷徑，用它開啟 Fluxer。它在您使用者資料夾的 `aGolden\aGoldenForFluxer` 裡。或者在 aG 選單的 **設定** 中開啟 **Fluxer 更新後把外掛放回去**。`Install in Fluxer.cmd` 也會問您一次。
 
 Fluxer 自己的檔案保持原樣：只有 `app.asar` 在外掛裝入期間換了名字。
 
