@@ -1,4 +1,4 @@
-<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+<!-- source-sha256: 4a132e334a4f33d79bfea2b3a467315651b01e5bea079f28baa6e3a3af5a7e87 -->
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
@@ -211,7 +211,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 - 业余项目，按原样提供，不作任何保证。
 - GIF 使用 [gifenc](https://github.com/mattdesl/gifenc) 制作，zip 使用 [fflate](https://github.com/101arrowz/fflate) 制作（均为 MIT）；其许可证在 `extension/THIRD-PARTY.txt`。
-- 发现错误？请[提交 issue](../../issues/new/choose)（不要包含个人信息）。安全问题请看 [SECURITY.md](.github/SECURITY.md)。
+- 发现错误？请[提交 issue](../../issues/new/choose)（不要包含个人信息）。安全问题请看 [SECURITY.md](.github/SECURITY.md)。在 aG 菜单中，**设置 → 提出建议或报告错误** 会打开此页面。
 
 ## 变更内容
 

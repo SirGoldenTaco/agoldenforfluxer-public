@@ -209,7 +209,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 - A hobby project, provided as is, without warranty.
 - GIFs are made with [gifenc](https://github.com/mattdesl/gifenc) and zips with [fflate](https://github.com/101arrowz/fflate) (both MIT); their licences are in `extension/THIRD-PARTY.txt`.
-- Found a bug? [Open an issue](../../issues/new/choose) (keep personal details out of it). A security problem? See [SECURITY.md](.github/SECURITY.md).
+- Found a bug? [Open an issue](../../issues/new/choose) (keep personal details out of it). A security problem? See [SECURITY.md](.github/SECURITY.md). In the aG menu: **Settings → Suggest or report a bug** opens this page.
 
 ## What changed
 

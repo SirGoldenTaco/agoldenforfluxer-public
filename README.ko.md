@@ -1,4 +1,4 @@
-<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+<!-- source-sha256: 4a132e334a4f33d79bfea2b3a467315651b01e5bea079f28baa6e3a3af5a7e87 -->
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
@@ -211,7 +211,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 - 취미 프로젝트이며, 있는 그대로 보증 없이 제공합니다.
 - GIF는 [gifenc](https://github.com/mattdesl/gifenc), zip은 [fflate](https://github.com/101arrowz/fflate)로 만듭니다(둘 다 MIT). 라이선스는 `extension/THIRD-PARTY.txt`에 있습니다.
-- 버그를 찾았나요? [이슈를 열어 주세요](../../issues/new/choose)(개인 정보는 빼 주세요). 보안 문제는 [SECURITY.md](.github/SECURITY.md)를 보세요.
+- 버그를 찾았나요? [이슈를 열어 주세요](../../issues/new/choose)(개인 정보는 빼 주세요). 보안 문제는 [SECURITY.md](.github/SECURITY.md)를 보세요. aG 메뉴의 **설정 → 아이디어 제안 또는 버그 신고** 에서도 이 페이지를 열 수 있습니다.
 
 ## 변경 사항
 

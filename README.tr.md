@@ -1,4 +1,4 @@
-<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+<!-- source-sha256: 4a132e334a4f33d79bfea2b3a467315651b01e5bea079f28baa6e3a3af5a7e87 -->
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
@@ -211,7 +211,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 - Bir hobi projesi, olduğu gibi, garantisiz.
 - GIF'ler [gifenc](https://github.com/mattdesl/gifenc), zip dosyaları [fflate](https://github.com/101arrowz/fflate) ile yapılır (ikisi de MIT); lisansları `extension/THIRD-PARTY.txt` içindedir.
-- Hata mı buldunuz? [Sorun kaydı açın](../../issues/new/choose) (kişisel bilgi yazmayın). Güvenlik sorunu mu? Bkz. [SECURITY.md](.github/SECURITY.md).
+- Hata mı buldunuz? [Sorun kaydı açın](../../issues/new/choose) (kişisel bilgi yazmayın). Güvenlik sorunu mu? Bkz. [SECURITY.md](.github/SECURITY.md). aG menüsünde **Ayarlar → Fikir öner veya hata bildir** bu sayfayı açar.
 
 ## Neler değişti
 

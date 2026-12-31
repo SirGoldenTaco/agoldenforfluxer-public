@@ -1,4 +1,4 @@
-<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+<!-- source-sha256: 4a132e334a4f33d79bfea2b3a467315651b01e5bea079f28baa6e3a3af5a7e87 -->
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
@@ -211,7 +211,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 - Un projet de loisir, fourni tel quel, sans garantie.
 - Les GIF sont faits avec [gifenc](https://github.com/mattdesl/gifenc) et les zips avec [fflate](https://github.com/101arrowz/fflate) (tous deux MIT) ; leurs licences sont dans `extension/THIRD-PARTY.txt`.
-- Un bug ? [Ouvrez un ticket](../../issues/new/choose) (sans détails personnels). Un problème de sécurité ? Voir [SECURITY.md](.github/SECURITY.md).
+- Un bug ? [Ouvrez un ticket](../../issues/new/choose) (sans détails personnels). Un problème de sécurité ? Voir [SECURITY.md](.github/SECURITY.md). Dans le menu aG, **Réglages → Proposer une idée ou signaler un bug** ouvre cette page.
 
 ## Ce qui a changé
 

@@ -2,6 +2,12 @@
 
 Newest first. Each release on GitHub also lists the files changed since the one before.
 
+## 1.2.1
+
+- **New: Suggest or report a bug** in the aG menu → Settings. Two buttons open this project's page on GitHub in your browser, with the form ready. The plugins themselves send nothing: you see the text there and post it yourself.
+- The last few lines of the aG menu that were still in English (Motion, two GIF Picker switches, two notes) are translated in all 14 languages.
+- The build waits for the virus scans of its own files and prints their results, so anyone can read them in its log.
+
 ## 1.2.0
 
 - **Fixed: stickers, GIFs and the fun commands in a forum post.** They were sent to the forum instead of the post, and Fluxer answered 404. In a thread beside its channel they could land in the channel. They now go to the post or thread you're writing in, by the message box you used last. If Fluxer refuses something, it is said once, in plain words.

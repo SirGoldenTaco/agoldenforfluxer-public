@@ -1,4 +1,4 @@
-<!-- source-sha256: 79af029dfc77c69d7090a71b51a372009fc430c013d8af453dc1dab3bb8f051e -->
+<!-- source-sha256: 4a132e334a4f33d79bfea2b3a467315651b01e5bea079f28baa6e3a3af5a7e87 -->
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="aGolden for Fluxer" width="100%"></p>
 
@@ -211,7 +211,7 @@ gh attestation verify aGolden-for-Fluxer-*.zip -R SirGoldenTaco/agoldenforfluxer
 
 - Een hobbyproject, zoals het is, zonder garantie.
 - GIF's worden gemaakt met [gifenc](https://github.com/mattdesl/gifenc) en zips met [fflate](https://github.com/101arrowz/fflate) (allebei MIT); de licenties staan in `extension/THIRD-PARTY.txt`.
-- Een fout gevonden? [Open een issue](../../issues/new/choose) (zonder persoonlijke gegevens). Een beveiligingsprobleem? Zie [SECURITY.md](.github/SECURITY.md).
+- Een fout gevonden? [Open een issue](../../issues/new/choose) (zonder persoonlijke gegevens). Een beveiligingsprobleem? Zie [SECURITY.md](.github/SECURITY.md). In het aG-menu opent **Instellingen → Idee voorstellen of bug melden** deze pagina.
 
 ## Wat er veranderd is
 
